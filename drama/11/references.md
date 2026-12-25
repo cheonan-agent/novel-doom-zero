@@ -62,7 +62,7 @@ The same man as in the reference image, bare-headed, black hair flattened with d
 
 ### 하다드
 
-56세. 원고에 성별과 생김새가 나오지 않아 새로 정했다. 배역을 바꾸려면 이 문서와 prompts.md에서 `Levantine woman`과 `gray-haired woman`을 고치고, 목소리 표의 `alto`도 바꾼다. 하다드를 가리키는 대명사는 프롬프트에 쓰지 않았다.
+56세. 원고에 성별과 생김새가 나오지 않아 새로 정했다. 배역을 바꾸려면 이 문서와 prompts.md에서 `Levantine woman`, `gray-haired woman`, `woman's voice`를 고치고, 목소리 표의 `alto`도 바꾼다. 하다드를 가리키는 대명사는 프롬프트에 쓰지 않았다.
 
 ```text
 Character reference sheet, photorealistic. The same fictional person in three full-body views (front, three-quarter, profile) plus one face close-up, plain gray background, soft even light. A Levantine woman of 56, lean, with short iron-gray hair, sharp tired eyes with deep lines, nicotine-stained fingers. Charcoal cardigan under a quilted vest, practical trousers, snow boots. A worn silver cigarette case in one hand.
@@ -136,10 +136,10 @@ Photorealistic location still, no people, 35mm lens, slate-blue and amber palett
 
 ### 발전소
 
-쓰는 곳: 3, 13씬. 강가의 작은 돌집.
+쓰는 곳: 3, 13씬. 강가의 작은 돌집. 창문으로 산 위의 빙하와 그 밑의 작은 호수가 보여야 하고(3-07), 수문 레버는 사람 키만 하다(3-08, 13-06).
 
 ```text
-Photorealistic location still, no people, 35mm lens, slate-blue and amber palette, fine film grain. The inside of a tiny riverside hydropower station: wet stone walls, one green-painted turbine, a swept stone floor, a shelf of tin cups, an old steel control panel with round gauges and three small red lamps in a row, a big iron lever.
+Photorealistic location still, no people, 35mm lens, slate-blue and amber palette, fine film grain. The inside of a tiny riverside hydropower station: wet stone walls, one green-painted turbine, a swept stone floor, a shelf of tin cups, an old steel control panel with round gauges and three small red lamps in a row, a rusty iron floodgate lever as tall as a man. Through one small window a glacier hangs under a white peak, with a small, very blue lake just below the ice.
 ```
 
 ### 마을
@@ -186,15 +186,15 @@ Photorealistic prop still, soft side light, plain dark background, sharp detail.
 
 ### 전구와 종
 
-쓰는 곳: 10, 11, 12, 17, 20, 22씬. 12-01에서 처음 켜진다. 종은 20-12에서 단다.
+쓰는 곳: 10, 11, 12, 17, 20, 22씬. 12-01에서 처음 켜진다. 종은 20-17에서 단다.
 
-20-11까지
+20-16까지
 
 ```text
 Photorealistic prop still, soft side light, plain dark background, sharp detail. An old cast-iron railway signal lamp with a round, deep-red glass lens as big as a watermelon, unlit, hanging from a steel beam.
 ```
 
-20-12부터
+20-17부터
 
 ```text
 Photorealistic prop still, soft side light, plain dark background, sharp detail. An old cast-iron railway signal lamp with a round, deep-red glass lens as big as a watermelon, unlit, hanging from a steel beam. Beside it hangs a small dented brass yak bell on a leather strap, with a wire twisted around it.
@@ -218,8 +218,8 @@ Photorealistic prop still, soft side light, plain dark background, sharp detail.
 | 보리스 | Huge gravelly bass, mid-60s. Heavy Central European accent. Loud even when whispering. | 짧게 끊어 말한다. 1-03이 가장 크다. |
 | 소남 | Bright, quick tenor, 37. Light Himalayan accent. A smile in the voice. | 수다스럽고 줄임말을 쓴다. 15씬에서는 같은 목소리에서 웃음기만 빠진다. |
 | 하다드 | Husky, smoke-worn alto, 56. Light Levantine accent. Blunt, dry, quick. | 무서우냐는 질문은 5, 17, 21씬에서 똑같은 어조로 읽는다. |
-| 신시아 | Pleasant female car-navigation voice, neutral accent, perfectly flat, never emotional. Played through an old horn loudspeaker: narrow band, light crackle. | 주어를 빼고 말한다. 원고의 ‘없음’, ‘있음’을 옮긴 것이고, 18-09에서 빅터가 되묻는 까닭이기도 하다. ‘I’라고 말하는 것은 그 대답 한 번뿐이다. |
-| 벤 | Warm, thick, amused voice, 32. New York accent. Slightly muffled, as if from the next room. | 3-08, 20-05, 20-09의 회상에만 나온다. |
+| 신시아 | Pleasant female car-navigation voice, neutral accent, perfectly flat, never emotional. Played through an old horn loudspeaker: narrow band, light crackle. | 주어를 빼고 말한다. 원고의 ‘없음’, ‘있음’을 옮긴 것이고, 18-11에서 빅터가 되묻는 까닭이기도 하다. ‘I’라고 말하는 것은 그 대답 한 번뿐이다. |
+| 벤 | Warm, thick, amused voice, 32. New York accent. Slightly muffled, as if from the next room. | 3-16, 20-08, 20-13의 회상에만 나온다. |
 
 ## 음악
 
@@ -236,9 +236,9 @@ Short comic march for accordion and plucked strings, 110 BPM, dry and close, sli
 | 쓰는 곳 | 편곡 |
 |---|---|
 | 1-01~2-02 | 기본 |
-| 4-01~4-02 | solo Himalayan lute (dramyin) |
-| 20-01~20-08 | solo Himalayan lute, half speed, sparse |
-| 22-01~22-05 | accordion and lute together, joyful |
+| 4-01~4-03 | solo Himalayan lute (dramyin) |
+| 20-01~20-12 | solo Himalayan lute, half speed, sparse |
+| 22-01~22-09 | accordion and lute together, joyful |
 
 ### 〈식탁〉
 
@@ -250,11 +250,11 @@ Slow, warm theme for solo cello and Himalayan lute (dramyin), 60 BPM, built on o
 
 | 쓰는 곳 | 편곡 |
 |---|---|
-| 2-08, 3-01~3-05 | the four-note phrase alone, solo lute |
+| 2-11, 3-01~3-11 | the four-note phrase alone, solo lute |
 | 6-01~6-03 | 기본 |
 | 9-01~9-04 | solo lute |
 | 15-13~16-03 | solo cello |
-| 20-11 | one held cello note |
+| 20-16 | one held cello note |
 | 21-06~21-09 | solo lute, very slow, cello joining from 21-08 |
 
 ### 〈기계의 숨〉
@@ -267,9 +267,9 @@ Very low sustained string drone tuned to the hum of computer cooling fans, almos
 
 | 쓰는 곳 | 편곡 |
 |---|---|
-| 7-06, 8-01~8-11 | 기본 |
-| 10-06 | one short swell |
-| 18-06~18-12 | 기본 |
+| 7-06, 8-01~8-18 | 기본 |
+| 10-11 | one short swell |
+| 18-07~18-15 | 기본 |
 
 ### 〈종이〉
 
@@ -281,4 +281,4 @@ Minimal repeating string figure locked to the clatter of an old dot-matrix print
 
 | 쓰는 곳 | 편곡 |
 |---|---|
-| 11-01~11-04 | 기본 |
+| 11-01~11-06 | 기본 |

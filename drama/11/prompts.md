@@ -2,8 +2,10 @@
 
 컷마다 상자 안의 글을 통째로 복사해 붙인다. 앞 컷을 모르는 모델도 알아듣도록 인물과 장소와 화풍을 매번 다시 적었다. 컷 번호와 길이, 카메라, 대사는 [script.md](script.md)와 같다.
 
-- 상자 안에는 `Camera`(카메라), `Scene`(컷이 시작할 때의 모습), `Action`(그 뒤에 일어나는 일), `Dialogue`(대사)를 차례로 적었다. 대괄호 안의 시각은 모두 그 컷이 시작한 때부터 센 것이다.
-- 제목의 길이는 완성된 영상에서 쓰는 길이다. 13씬에는 모델이 만들 수 있는 길이보다 짧은 컷이 많아서 **만들 길이**를 따로 적었다. 그 길이로 만들어 앞부분만 잘라 쓴다.
+- 상자 안에는 `Camera`(카메라), `Scene`(영상이 시작할 때의 모습), `Action`(그 뒤에 일어나는 일), `Dialogue`(대사)를 차례로 적었다. 대괄호 안의 시각은 만든 영상의 맨 앞에서부터 센 것이다.
+- 제목의 길이는 완성된 영상에서 쓰는 길이다. 4초, 6초, 8초가 아니거나 말이 앞뒤 컷으로 넘어가는 컷에는 **만들 길이**를 따로 적었다. 그 길이로 만들어 적힌 구간만 쓴다.
+- 제목 끝의 **자리** A, B, C, D는 대본에 적은 카메라 자리다. 한 씬에서 글자가 같은 컷은 같은 카메라로 찍은 것이므로 구도와 배경을 똑같이 맞춘다.
+- 말이 컷을 넘어가면 한 컷에서 그 말을 통째로 만들고, 소리만 앞뒤 컷 위에 깐다. 소리가 깔리는 컷에는 **겹치는 대사**로 어느 컷의 소리인지 적었고, 프롬프트에는 넣지 않았다. 4-04, 10-01, 22-03만은 입을 움직이게 하려고 같은 대사를 넣었다. 이 세 컷에서 나온 목소리는 지우고 겹치는 대사를 깐다.
 - **참조**는 함께 올릴 기준 이미지다. 이름은 [references.md](references.md)의 제목과 같다. 모델이 받는 장수가 모자라면 앞에 적힌 것부터 넣는다.
 - **따로 녹음**으로 적은 대사는 프롬프트에 넣지 않았다. 목소리만 따로 만들어 적힌 시각에 얹는다.
 - **화면 글자**와 **화면 속 글자**도 모델이 자주 틀리므로 프롬프트에 넣지 않았다. 편집에서 적힌 시각에 넣는다. 화면 글자는 장소와 시간을 알리는 큰 글자이고 모양은 [script.md](script.md)의 ‘화면 글자의 규칙’을 따른다. 화면 속 글자는 종이나 모니터에 적힌 글자이므로 그 물건 위에 맞춰 얹는다.
@@ -152,18 +154,18 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 2-05 · 6초
+### 2-05 · 4초 · 자리 A
 
 참조: 소남, 골짜기와 창고
 
 ```text
-Camera: Handheld low-angle shot, 85mm lens, from the ground beside the people below. The camera hunts for the voice: it starts on the top of the open door, then tilts up late and finds Sonam on the roof.
+Camera: Handheld low-angle shot, 85mm lens, from the ground beside the people below, the tin edge of the roof cutting across the lower third of the frame. The camera hunts for the voice: it starts on the top of the open door, then tilts up late and finds Sonam on the roof.
 Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits on the edge of a corrugated-steel roof with his boots dangling and a tin mug in his hand, smiling down. Clear high-altitude sky and white peaks behind him.
 Action:
 [00:00.0-00:01.0] The camera is on the lintel of the open door. A tin roof creaks somewhere above.
 [00:01.0-00:01.5] The camera tilts up and finds Sonam.
 [00:02.0-00:03.4] He calls down.
-[00:03.4-00:06.0] He waits for the answer, swinging one boot.
+[00:03.4-00:04.0] He waits for the answer, swinging one boot.
 Dialogue:
 [00:02.0-00:03.4] SONAM (cheerful, calling down): "Are you the owner?"
 SFX: tin roof creaking under his weight.
@@ -172,49 +174,113 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 2-06 · 4초
+### 2-06 · 3초 · 자리 B
 
-참조: 빅터, 골짜기와 창고
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 빅터, 보리스, 골짜기와 창고
 
 ```text
-Camera: Handheld high-angle shot, 85mm lens, from the edge of the roof above, past a dangling boot blurred in the foreground, looking down at Victor as if through the eyes of whoever is sitting there.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands on the dry grass beside the open warehouse door. A yak's head sticks out of the doorway right next to his shoulder.
+Camera: Handheld high-angle shot, 85mm lens, from the edge of the roof above, past a dangling boot blurred in the foreground, as if through the eyes of whoever is sitting there.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) and BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stand on the dry grass beside the open warehouse door, looking up. The doorway next to Victor's shoulder is dark and empty.
 Setting: outside a long corrugated-steel warehouse on dry brown grass, clear hard daylight at 4,200 meters.
 Action:
-[00:00.0-00:01.2] Victor raises a scarred hand to shade his eyes and looks up.
-[00:01.2-00:02.1] He answers.
-[00:02.1-00:03.9] The yak beside him looks up too.
+[00:00.0-00:01.4] Victor raises a scarred hand to shade his eyes. A yak pushes its head out of the doorway right next to his shoulder.
+[00:01.4-00:02.3] He answers.
+[00:02.3-00:04.0] The yak looks up too.
 Dialogue:
-[00:01.2-00:02.1] VICTOR (flat, exact): "No."
+[00:01.4-00:02.3] VICTOR (flat, exact): "No."
 Ambient noise: steady high-altitude wind, nothing else.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 2-07 · 8초
+### 2-07 · 3초 · 자리 A
+
+만들 길이: 4초. 그림은 앞의 3초만 쓰고, 대사는 3.6초까지 다음 컷 위에 깐다.
 
 참조: 소남, 골짜기와 창고
 
 ```text
-Camera: Handheld low-angle medium shot, 100mm lens, from the ground, drifting as if the operator were one of the listeners. The tin edge of the roof cuts across the lower third of the frame.
-Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) is perched on the edge of a tin roof, boots dangling, a tin mug in his hand. Deep blue sky behind him.
-Setting: the edge of a corrugated-steel roof in a treeless Himalayan valley, white peaks and an empty sky behind.
+Camera: Handheld low-angle shot, 85mm lens, from the ground beside the people below, the tin edge of the roof cutting across the lower third of the frame.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits on the edge of a corrugated-steel roof with his boots dangling and a tin mug in his hand, smiling down. Clear high-altitude sky and white peaks behind him.
 Action:
 [00:00.0-00:00.4] His shoulders drop with relief.
-[00:00.4-00:03.6] He speaks, then takes a sip.
-[00:04.0-00:05.6] He speaks, patting the roof he is sitting on.
-[00:06.0-00:07.7] He tips the mug toward the people below as an invitation.
+[00:00.4-00:03.6] He speaks, swinging both boots.
+[00:03.6-00:04.0] He takes a sip from the mug.
 Dialogue:
 [00:00.4-00:03.6] SONAM (relieved, chatty): "Good. If you were, I'd be asking for my pay."
-[00:04.0-00:05.6] SONAM (cheerful complaint): "It's twenty-eight months late."
-[00:06.0-00:07.7] SONAM (warm): "But since you're not… tea?"
 SFX: tin roof creaking.
 Ambient noise: steady high-altitude wind, nothing else.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 2-08 · 6초
+### 2-08 · 3초 · 자리 B
+
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 빅터, 보리스, 골짜기와 창고
+
+겹치는 대사: 2-07의 소남 [00:00.0-00:00.6] "Good. If you were, I'd be asking for my pay."
+
+```text
+Camera: Handheld high-angle shot, 85mm lens, from the edge of the roof above, past a dangling boot blurred in the foreground, as if through the eyes of whoever is sitting there.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) and BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stand on the dry grass beside the open warehouse door, looking up. A yak's head sticks out of the doorway right next to Victor's shoulder.
+Setting: outside a long corrugated-steel warehouse on dry brown grass, clear hard daylight at 4,200 meters.
+Action:
+[00:00.0-00:01.2] Both men listen with their heads tilted back.
+[00:01.2-00:02.8] The man on the roof names a number. Boris's mouth slowly falls open.
+[00:02.8-00:04.0] Victor does not blink. He is putting the number away in his memory.
+Dialogue:
+[00:01.2-00:02.8] SONAM (off-screen, a bright, quick male voice, cheerful complaint): "It's twenty-eight months late."
+Ambient noise: steady high-altitude wind, nothing else.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 2-09 · 2.75초 · 자리 A
+
+만들 길이: 4초. 앞의 2.75초만 쓴다.
+
+참조: 소남, 골짜기와 창고
+
+```text
+Camera: Handheld low-angle shot, 85mm lens, from the ground beside the people below, the tin edge of the roof cutting across the lower third of the frame.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits on the edge of a corrugated-steel roof with his boots dangling and a tin mug in his hand, smiling down. Clear high-altitude sky and white peaks behind him.
+Action:
+[00:00.0-00:00.5] He looks from one face to the other.
+[00:00.5-00:02.2] He tips the mug toward the people below as an invitation.
+[00:02.2-00:04.0] He waits, eyebrows raised.
+Dialogue:
+[00:00.5-00:02.2] SONAM (warm): "But since you're not… tea?"
+SFX: tin roof creaking.
+Ambient noise: steady high-altitude wind, nothing else.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 2-10 · 2.25초 · 자리 B
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 빅터, 보리스, 골짜기와 창고
+
+```text
+Camera: Handheld high-angle shot, 85mm lens, from the edge of the roof above, past a dangling boot blurred in the foreground, as if through the eyes of whoever is sitting there.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) and BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stand on the dry grass beside the open warehouse door, looking up. A yak's head sticks out of the doorway right next to Victor's shoulder.
+Setting: outside a long corrugated-steel warehouse on dry brown grass, clear hard daylight at 4,200 meters.
+Action:
+[00:00.0-00:01.4] Victor, Boris and the yak stare up side by side. Nobody answers.
+[00:01.4-00:01.9] The yak blinks first.
+[00:01.9-00:04.0] The two men have not moved.
+No spoken words.
+Ambient noise: steady high-altitude wind, nothing else.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 2-11 · 6초
 
 참조: 골짜기와 창고
 
@@ -234,7 +300,9 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ## 3씬. 매형
 
-### 3-01 · 8초
+### 3-01 · 4.5초 · 자리 A
+
+만들 길이: 8초. 그림은 앞의 4.5초만 쓰고, 대사는 7.1초까지 다음 컷 위에 깐다.
 
 참조: 소남, 창고 통로(꺼짐), 빅터, 보리스
 
@@ -242,106 +310,246 @@ No music, no narration, no subtitles, no captions, no titles.
 Camera: Handheld tracking shot, 35mm lens, walking backward ahead of Sonam down the aisle, rack edges and yak horns sliding past the lens.
 Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) leads the way down an aisle between towering racks of dead mining computers. A thin man in a long dark-green coat and a huge man in sheepskin follow behind him in soft focus. Yaks lie along both sides.
 Action:
-[00:00.0-00:00.6] Sonam pushes a yak's rump out of the way with his hip.
-[00:00.6-00:03.2] He speaks over his shoulder as he walks.
-[00:03.2-00:03.7] He slaps a dusty rack like a used-car salesman. It sounds hollow.
-[00:03.7-00:07.3] He keeps talking and keeps walking.
+[00:00.0-00:00.5] Sonam pushes a yak's rump out of the way with his hip.
+[00:00.5-00:03.1] He speaks over his shoulder as he walks.
+[00:03.1-00:03.5] He slaps a dusty rack like a used-car salesman. It sounds hollow.
+[00:03.5-00:07.1] He keeps talking and keeps walking.
+[00:07.1-00:08.0] He squeezes past another yak.
 Dialogue:
-[00:00.6-00:03.2] SONAM (amused tour guide): "Some company flew all this in by helicopter."
-[00:03.7-00:07.3] SONAM (enjoying himself): "Forty thousand machines, to mine coins that don't exist."
+[00:00.5-00:03.1] SONAM (amused tour guide): "Some company flew all this in by helicopter."
+[00:03.5-00:07.1] SONAM (enjoying himself): "Forty thousand machines, to mine coins that don't exist."
 SFX: hollow slap on sheet metal, footsteps in hay.
 Ambient noise: a huge cold hall, dozens of yaks breathing and chewing.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 3-02 · 8초
+### 3-02 · 3초 · 자리 B
+
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 빅터, 보리스, 창고 통로(꺼짐)
+
+겹치는 대사: 3-01의 소남 [00:00.0-00:02.6] "Forty thousand machines, to mine coins that don't exist."
+
+```text
+Camera: Handheld two-shot, 85mm lens, over the blurred mustard-yellow shoulder of the man leading the way.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) walks down a narrow aisle with his head tilted back. Behind him BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) is wedged between two big yaks.
+Setting: a narrow aisle between towering racks of dead black computers in a huge dim steel warehouse, hay on the concrete floor, a shaft of daylight from a far door.
+Action:
+[00:00.0-00:01.6] Victor walks on, looking up at the machines stacked to the ceiling.
+[00:01.2-00:04.0] Behind him Boris struggles to free himself from between two woolly flanks, one arm in the air.
+No spoken words. Nobody on screen moves their lips.
+SFX: yaks snorting, hay rustling.
+Ambient noise: a huge cold hall, dozens of yaks breathing and chewing.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 3-03 · 5초 · 자리 A
+
+만들 길이: 8초. 그림은 앞의 5초만 쓰고, 대사는 6.1초까지 다음 컷 위에 깐다.
 
 참조: 소남, 창고 통로(꺼짐)
 
 ```text
-Camera: Handheld medium shot, 85mm lens, past the dark-green shoulder of a thin man blurred on the right edge, settling a little late as Sonam crouches.
-Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands over a big yak lying comfortably against a computer rack. A thin man in a long dark-green coat stands in the near foreground with his back to the camera.
+Camera: Handheld tracking shot, 35mm lens, walking backward ahead of Sonam down the aisle, rack edges and yak horns sliding past the lens. When Sonam stops and crouches, the camera goes down after him a little late.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) comes up to a big yak lying comfortably against a computer rack.
 Setting: a narrow aisle between towering racks of dead black computers in a huge dim steel warehouse, hay on the concrete floor, a shaft of daylight from a far door.
 Action:
-[00:00.0-00:00.6] Sonam crouches and starts to scratch the yak behind the ear.
-[00:00.6-00:03.6] He speaks without stopping.
-[00:03.6-00:04.5] The yak leans its heavy head into his hand and half closes its eyes.
-[00:04.5-00:06.6] He speaks to the yak rather than to the visitors.
+[00:00.0-00:00.4] He stops and drops into a crouch beside it.
+[00:00.4-00:03.4] He scratches the yak behind the ear as he speaks.
+[00:03.4-00:04.0] The yak leans its heavy head into his hand and half closes its eyes.
+[00:04.0-00:06.1] He speaks to the yak rather than to the visitors.
+[00:06.1-00:08.0] He goes on scratching.
 Dialogue:
-[00:00.6-00:03.6] SONAM (matter-of-fact): "Then the price fell, and they vanished overnight."
-[00:04.5-00:06.6] SONAM (pleased): "Next morning, the yaks moved in."
+[00:00.4-00:03.4] SONAM (matter-of-fact): "Then the price fell, and they vanished overnight."
+[00:04.0-00:06.1] SONAM (pleased): "Next morning, the yaks moved in."
 SFX: a contented yak grunt.
 Ambient noise: a huge cold hall, dozens of yaks breathing and chewing.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 3-03 · 6초
+### 3-04 · 2.25초 · 자리 B
 
-참조: 소남, 보리스, 창고 통로(꺼짐)
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 보리스, 빅터, 창고 통로(꺼짐)
+
+겹치는 대사: 3-03의 소남 [00:00.0-00:01.1] "Next morning, the yaks moved in."
 
 ```text
-Camera: Handheld medium two-shot, 35mm lens. The camera follows Sonam's pointing finger half a beat late, wall, roof, floor, and lands on Boris nodding.
-Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands in the aisle with BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) beside him. Behind them a yak lies against the rack.
+Camera: Handheld two-shot, 85mm lens, over the blurred mustard-yellow shoulder of the man leading the way.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stands face to face with a yak, its muzzle a hand's width from his beard. Beside him VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) looks away down the aisle.
 Setting: a narrow aisle between towering racks of dead black computers in a huge dim steel warehouse, hay on the concrete floor, a shaft of daylight from a far door.
 Action:
-[00:00.6-00:01.4] Sonam starts to speak and points at the wall.
-[00:01.4-00:02.1] He points at the roof.
-[00:02.1-00:02.9] He points at the floor.
-[00:02.9-00:04.0] He shrugs with both hands.
-[00:04.0-00:05.0] Boris looks around and nods in serious agreement.
-[00:05.0-00:06.0] The yak behind them yawns enormously.
+[00:00.0-00:00.9] Boris and the yak look each other in the eye.
+[00:00.9-00:01.8] He dips his head politely, as if to the owner of the house.
+[00:01.8-00:04.0] The yak goes on looking at him.
+No spoken words. Nobody on screen moves their lips.
+Ambient noise: a huge cold hall, dozens of yaks breathing and chewing.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 3-05 · 3.75초 · 자리 A
+
+만들 길이: 4초. 앞의 3.75초만 쓴다.
+
+참조: 소남, 창고 통로(꺼짐)
+
+```text
+Camera: Handheld tracking shot, 35mm lens, walking backward ahead of Sonam down the aisle, rack edges and yak horns sliding past the lens. He has stopped walking. The camera follows his pointing finger half a beat late: wall, roof, floor.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands in the aisle and faces the visitors, all reason. Behind him a yak lies against the rack.
+Setting: a narrow aisle between towering racks of dead black computers in a huge dim steel warehouse, hay on the concrete floor, a shaft of daylight from a far door.
+Action:
+[00:00.15-00:00.95] Sonam starts to speak and points at the wall.
+[00:00.95-00:01.65] He points at the roof.
+[00:01.65-00:02.45] He points at the floor.
+[00:02.45-00:03.55] He shrugs with both hands.
+[00:03.55-00:04.0] He waits for an objection. There is none.
 Dialogue:
-[00:00.6-00:04.0] SONAM (reasonable): "Walls, a roof, a flat floor. Would you say no?"
+[00:00.15-00:03.55] SONAM (reasonable): "Walls, a roof, a flat floor. Would you say no?"
+Ambient noise: a huge cold hall, dozens of yaks breathing and chewing.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 3-06 · 1.75초 · 자리 B
+
+만들 길이: 4초. 앞의 1.75초만 쓴다.
+
+참조: 보리스, 빅터, 창고 통로(꺼짐)
+
+```text
+Camera: Handheld two-shot, 85mm lens, over the blurred mustard-yellow shoulder of the man leading the way.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) and VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stand side by side in the aisle. A yak lies against the rack next to Boris.
+Setting: a narrow aisle between towering racks of dead black computers in a huge dim steel warehouse, hay on the concrete floor, a shaft of daylight from a far door.
+Action:
+[00:00.0-00:00.9] Boris looks around and nods in serious agreement.
+[00:00.8-00:01.75] The yak beside him yawns enormously.
+[00:01.75-00:04.0] Victor does not react.
+No spoken words.
 SFX: a huge yak yawn.
 Ambient noise: a huge cold hall, dozens of yaks breathing and chewing.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 3-04 · 6초
+### 3-07 · 3.5초 · 자리 C
 
-참조: 빅터, 소남, 발전소
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 소남, 발전소
 
 ```text
-Camera: Handheld medium shot, 50mm lens, past the top of the spinning green turbine, which blurs the bottom of the frame, drifting slowly closer.
-Scene: A tiny riverside hydropower station: wet stone walls, a carefully swept floor, one green-painted turbine spinning smoothly. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands on the far side of the turbine with his hands behind his back, watching it. Behind him SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) bends over a wooden crate, pouring tea into tin cups.
+Camera: Handheld medium shot, 50mm lens, from the side, along the face of the control panel. Focus follows his thumb late and slides out through the window.
+Scene: A tiny riverside hydropower station: wet stone walls, a carefully swept floor, an old steel control panel. SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands beside the panel, pouring tea into a tin cup. Behind him, through a small window, a glacier hangs under a white peak, and just below the ice lies a small, very blue lake.
 Action:
-[00:00.0-00:01.4] Victor watches the turbine. Tea runs into a cup behind him.
-[00:01.4-00:04.8] He speaks without taking his eyes off the machine.
-[00:04.8-00:06.0] He turns his head toward Sonam.
+[00:00.0-00:00.45] Tea runs into the cup.
+[00:00.45-00:03.35] He speaks and jerks a thumb over his shoulder at the window.
+[00:01.5-00:03.35] Focus slides past him to the small blue lake high on the mountain.
+[00:03.35-00:04.0] The lake lies perfectly still.
 Dialogue:
-[00:01.4-00:04.8] VICTOR (low, precise): "No one uses this power. Why is it still running?"
+[00:00.45-00:03.35] SONAM (a proud host): "The water comes from the glacial lake up there."
 SFX: tea pouring into a tin cup.
 Ambient noise: smooth low turbine hum, water rushing under the floor.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 3-05 · 6초
+### 3-08 · 3.25초
 
-참조: 빅터, 소남, 발전소
+만들 길이: 4초. 앞의 3.25초만 쓴다.
+
+참조: 소남, 발전소
 
 ```text
-Camera: Handheld medium two-shot, 50mm lens, along the face of the control panel, both men in profile. The camera pans from Sonam to Victor a beat after Victor leans in.
-Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) and VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stand side by side in front of an old steel control panel with round gauges.
+Camera: Handheld close shot, 50mm lens, following the passing hand to the lever and staying on the lever a moment after the hand has gone.
+Scene: A rusty iron floodgate lever as tall as a man stands against a wet stone wall, its grip brown with rust. The oil-stained hand of SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) comes into the frame.
 Setting: inside a tiny riverside hydropower station, wet stone walls, one green-painted turbine, an old steel control panel, soft daylight from a small window.
 Action:
-[00:00.0-00:00.6] Sonam wipes the panel proudly with his sleeve.
-[00:00.6-00:03.0] He speaks, still wiping.
-[00:03.0-00:03.7] Victor bends down and studies the instruments.
-[00:03.7-00:05.4] He reports what he sees.
+[00:00.15-00:01.6] The hand pats the lever twice, with a dull clank each time, as he speaks.
+[00:01.6-00:03.15] The hand leaves the frame. The voice goes on over the rusty grip.
+[00:03.15-00:04.0] The lever stands there, untouched.
 Dialogue:
-[00:00.6-00:03.0] SONAM (as if it were obvious): "Nobody told me to turn it off."
-[00:03.7-00:05.4] VICTOR (observing a fact): "Three red lights are on."
+[00:00.15-00:03.15] SONAM (breezy, only his hand in the frame): "This opens the floodgates. Never had to pull it."
+SFX: a palm slapping thick iron, twice.
+Ambient noise: smooth low turbine hum, water rushing under the floor.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 3-09 · 3.25초 · 자리 D
+
+만들 길이: 4초. 그림은 앞의 3.25초만 쓰고, 대사는 3.7초까지 다음 컷 위에 깐다.
+
+참조: 빅터, 발전소
+
+```text
+Camera: Handheld medium close-up, 85mm lens, past the top of a spinning green turbine, which blurs the bottom of the frame. The camera drifts slowly closer.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands on the far side of the turbine with his hands behind his back. A rusty iron lever as tall as a man stands against the stone wall beside him. He is not looking at it.
+Setting: inside a tiny riverside hydropower station, wet stone walls, one green-painted turbine, an old steel control panel, soft daylight from a small window.
+Action:
+[00:00.0-00:00.3] His eyes are on the turbine.
+[00:00.3-00:03.7] He speaks without taking his eyes off the machine.
+[00:03.7-00:04.0] He waits.
+Dialogue:
+[00:00.3-00:03.7] VICTOR (low, precise): "No one uses this power. Why is it still running?"
+Ambient noise: smooth low turbine hum, water rushing under the floor.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 3-10 · 3.5초 · 자리 C
+
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 소남, 발전소
+
+겹치는 대사: 3-09의 빅터 [00:00.0-00:00.45] "No one uses this power. Why is it still running?"
+
+```text
+Camera: Handheld medium shot, 50mm lens, from the side, along the face of the control panel.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands in front of an old steel control panel with round gauges, a tin cup in one hand.
+Setting: inside a tiny riverside hydropower station, wet stone walls, one green-painted turbine, an old steel control panel, soft daylight from a small window.
+Action:
+[00:00.0-00:00.85] He wipes the panel proudly with his sleeve.
+[00:00.85-00:03.25] He speaks, still wiping.
+[00:03.25-00:04.0] He breathes on the steel and wipes it again.
+Dialogue:
+[00:00.85-00:03.25] SONAM (as if it were obvious): "Nobody told me to turn it off."
 SFX: cloth rubbing on metal.
 Ambient noise: smooth low turbine hum, water rushing under the floor.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 3-06 · 8초
+### 3-11 · 2.25초 · 자리 D
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 빅터, 발전소
+
+```text
+Camera: Handheld medium close-up, 85mm lens, past the top of a spinning green turbine, which blurs the bottom of the frame. The camera goes down after him only when he has already bent.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands at an old steel control panel on the far side of the turbine.
+Setting: inside a tiny riverside hydropower station, wet stone walls, one green-painted turbine, an old steel control panel, soft daylight from a small window.
+Action:
+[00:00.0-00:00.25] He bends down to the instruments.
+[00:00.25-00:01.95] He reports what he sees.
+[00:01.95-00:04.0] He goes on studying the panel.
+Dialogue:
+[00:00.25-00:01.95] VICTOR (observing a fact): "Three red lights are on."
+Ambient noise: smooth low turbine hum, water rushing under the floor.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 3-12 · 3.75초
+
+만들 길이: 4초. 앞의 3.75초만 쓴다.
 
 참조: 소남, 발전소
 
@@ -349,51 +557,92 @@ No music, no narration, no subtitles, no captions, no titles.
 Camera: Macro close-up, 50mm lens, sliding slowly to the right along the control panel with the finger.
 Scene: Three small round warning lamps in a row on an old steel panel, all glowing red. The oil-stained finger of SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) points at them, and his grinning face is reflected in the glass of a round gauge.
 Action:
-[00:00.6-00:01.5] The finger taps the left lamp as he names it.
-[00:01.5-00:02.6] It taps the middle lamp.
-[00:02.6-00:03.7] It taps the right lamp and rests there. That lamp is clearly lit.
-[00:04.3-00:07.4] The finger stays on the third lamp while he explains.
+[00:00.3-00:01.2] The finger taps the left lamp as he names it.
+[00:01.2-00:02.3] It taps the middle lamp.
+[00:02.3-00:03.4] It taps the right lamp.
+[00:03.4-00:04.0] The finger rests there. That lamp is clearly lit.
 Dialogue:
-[00:00.6-00:03.7] SONAM (introducing his family): "Big sister. Little sister. Brother-in-law."
-[00:04.3-00:07.4] SONAM (confidential): "When brother-in-law comes on, there's real trouble."
+[00:00.3-00:03.4] SONAM (introducing his family): "Big sister. Little sister. Brother-in-law."
 SFX: fingernail tapping glass three times.
 Ambient noise: smooth low turbine hum, water rushing under the floor.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 3-07 · 4초
+### 3-13 · 3.5초 · 자리 C
+
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 소남, 발전소
+
+```text
+Camera: Handheld medium shot, 50mm lens, from the side, along the face of the control panel. The camera leans in a little as he lowers his voice.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) leans close beside an old steel control panel, one finger still resting on the last of three red lamps.
+Setting: inside a tiny riverside hydropower station, wet stone walls, one green-painted turbine, an old steel control panel, soft daylight from a small window.
+Action:
+[00:00.0-00:00.25] He glances left and right.
+[00:00.25-00:03.35] He lowers his voice and explains, as if it were a great secret.
+[00:03.35-00:04.0] He nods, very serious.
+Dialogue:
+[00:00.25-00:03.35] SONAM (confidential): "When brother-in-law comes on, there's real trouble."
+Ambient noise: smooth low turbine hum, water rushing under the floor.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 3-14 · 1.5초
+
+만들 길이: 4초. 앞의 1.5초만 쓴다.
+
+참조: 발전소
+
+```text
+Camera: Macro close-up, 50mm lens, locked off.
+Scene: The last of three small round warning lamps in a row on an old steel panel. It is glowing red.
+Action:
+[00:00.0-00:04.0] The lamp goes on glowing, perfectly steady.
+No spoken words.
+Ambient noise: smooth low turbine hum, water rushing under the floor.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 3-15 · 3.75초
+
+만들 길이: 4초. 앞의 3.75초만 쓴다.
 
 참조: 빅터, 소남, 발전소
 
 ```text
 Camera: Medium two-shot, 35mm lens, locked off, seen square-on from where the control panel stands, deadpan.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) and SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stand shoulder to shoulder facing the camera, looking at the same lamp just below it.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) and SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stand shoulder to shoulder facing the camera, looking at the same lamp just below it. Sonam holds a tin cup.
 Setting: inside a tiny riverside hydropower station, wet stone walls, one green-painted turbine, an old steel control panel, soft daylight from a small window.
 Action:
-[00:00.0-00:00.7] Victor looks from the lamp to Sonam.
-[00:00.7-00:01.7] He speaks.
-[00:01.7-00:02.6] Sonam looks at the lamp, then at Victor.
-[00:02.6-00:03.9] Sonam takes one long, unhurried sip of tea.
+[00:00.0-00:00.45] Victor looks from the lamp to Sonam.
+[00:00.45-00:01.45] He speaks.
+[00:01.45-00:02.35] Sonam looks at the lamp, then at Victor.
+[00:02.35-00:04.0] Sonam takes one long, unhurried sip of tea.
 Dialogue:
-[00:00.7-00:01.7] VICTOR (deadpan): "He is on."
+[00:00.45-00:01.45] VICTOR (deadpan): "He is on."
 SFX: a long slurp of tea.
 Ambient noise: smooth low turbine hum, water rushing under the floor.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 3-08 · 4초
+### 3-16 · 3.5초
 
-따로 녹음: 벤 [00:00.6-00:03.1] "Relax. If they're all on, she's fine."
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+따로 녹음: 벤 [00:00.4-00:02.9] "Relax. If they're all on, she's fine."
 
 ```text
 Camera: Handheld close-up, 50mm lens, from the passenger seat, shaking with the engine.
 Scene: Inside an old pickup truck at night, snow blowing past the windshield. Six small red warning lights glow on a battered dashboard. Only a thick, work-worn hand in a fingerless glove comes into the frame.
 Action:
-[00:00.0-00:00.6] The six lights tremble with the engine.
-[00:00.6-00:03.1] A voice speaks. The hand pats the dashboard twice, affectionately.
-[00:03.1-00:04.0] The engine settles. The lights stay on.
+[00:00.0-00:00.4] The six lights tremble with the engine.
+[00:00.4-00:02.9] A voice speaks. The hand pats the dashboard twice, affectionately.
+[00:02.9-00:04.0] The engine settles. The lights stay on.
 No spoken words. Nobody on screen moves their lips.
 SFX: old truck engine coughing and settling.
 Ambient noise: truck cab, snow against glass.
@@ -401,23 +650,23 @@ Style: photorealistic memory fragment, soft faded 16mm film grain, very shallow 
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 3-09 · 8초
+### 3-17 · 6초
 
 참조: 빅터, 소남, 발전소
 
 ```text
-Camera: Handheld medium two-shot, 85mm lens, past the green turbine casing blurred along the bottom edge. When the hand is not taken, the camera drops to the empty hand, stays too long, and comes back up late.
+Camera: Handheld two-shot, 85mm lens, past the green turbine casing blurred along the bottom edge. When the hand is not taken, the camera drops to the empty hand, stays too long, and comes back up late.
 Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) and VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stand facing each other, a tin cup in Victor's left hand.
 Setting: inside a tiny riverside hydropower station, wet stone walls, one green-painted turbine, an old steel control panel, soft daylight from a small window.
 Action:
-[00:00.0-00:01.0] Sonam wipes his palm on his jacket and holds out his hand.
-[00:01.0-00:02.3] He says his name.
-[00:02.3-00:04.4] Victor looks at the hand and does not take it.
-[00:04.6-00:06.6] He gives a small formal nod and lifts his tin cup instead.
-[00:06.6-00:08.0] Sonam looks at his own empty hand and shrugs, still smiling.
+[00:00.0-00:00.6] Sonam wipes his palm on his jacket and holds out his hand.
+[00:00.6-00:01.9] He says his name.
+[00:01.9-00:03.4] Victor looks at the hand and does not take it.
+[00:03.4-00:05.4] He gives a small formal nod and lifts his tin cup instead.
+[00:05.4-00:06.0] Sonam looks at his own empty hand and shrugs, still smiling.
 Dialogue:
-[00:01.0-00:02.3] SONAM (friendly): "Sonam Dorji."
-[00:04.6-00:06.6] VICTOR (polite, closing a door): "Thank you for the tea, Engineer."
+[00:00.6-00:01.9] SONAM (friendly): "Sonam Dorji."
+[00:03.4-00:05.4] VICTOR (polite, closing a door): "Thank you for the tea, Engineer."
 Ambient noise: smooth low turbine hum, water rushing under the floor.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
@@ -425,33 +674,57 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ## 4씬. 노새와 야크
 
-### 4-01 · 8초
+### 4-01 · 5.5초
+
+만들 길이: 6초. 앞의 5.5초만 쓴다.
 
 참조: 보리스, 소남, 골짜기와 창고
 
 ```text
-Camera: Handheld two-shot, 135mm lens, from across the grass past the blurred horns of a grazing yak. The camera whips from face to face half a beat late, like someone watching tennis.
+Camera: Handheld two-shot, 135mm lens, from across the grass. The camera whips from face to face half a beat late, like someone watching tennis.
 Scene: Golden hour. BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) and SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) argue nose to nose with huge gestures. A real yak stands behind them, watching.
 Setting: dry brown grass in front of three long corrugated-steel warehouses in a treeless Himalayan valley.
 Action:
-[00:00.0-00:01.0] Boris holds up both hands like long mule ears.
-[00:01.0-00:02.0] He shouts and stamps his foot.
-[00:02.5-00:03.5] Sonam curves his fingers into horns and shouts back.
-[00:04.0-00:05.0] Boris shouts louder.
-[00:05.5-00:06.5] Sonam shouts louder still and paws the ground with one boot.
-[00:06.8-00:08.0] The camera gives up on both of them and finds the real yak, staring.
+[00:00.0-00:00.6] Boris holds up both hands like long mule ears.
+[00:00.6-00:01.6] He shouts and stamps his foot.
+[00:01.7-00:02.7] Sonam curves his fingers into horns and shouts back.
+[00:02.8-00:03.8] Boris shouts louder.
+[00:03.9-00:04.9] Sonam shouts louder still and paws the ground with one boot.
+[00:04.9-00:06.0] They glare at each other, noses almost touching.
 Dialogue:
-[00:01.0-00:02.0] BORIS (booming, final): "Mule!"
-[00:02.5-00:03.5] SONAM (bright, stubborn): "Yak!"
-[00:04.0-00:05.0] BORIS (louder): "Mule!"
-[00:05.5-00:06.5] SONAM (louder still): "Yak!"
+[00:00.6-00:01.6] BORIS (booming, final): "Mule!"
+[00:01.7-00:02.7] SONAM (bright, stubborn): "Yak!"
+[00:02.8-00:03.8] BORIS (louder): "Mule!"
+[00:03.9-00:04.9] SONAM (louder still): "Yak!"
 SFX: boots stamping on dry ground, a yak snort.
 Ambient noise: steady high-altitude wind, nothing else.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 4-02 · 4초
+### 4-02 · 2.5초
+
+만들 길이: 4초. 앞의 2.5초만 쓴다.
+
+참조: 골짜기와 창고
+
+```text
+Camera: Close-up, 85mm lens, square-on, locked off, deadpan.
+Scene: Golden hour. The broad shaggy face of a black-brown yak, a wisp of dry grass hanging from its mouth.
+Setting: dry brown grass in front of three long corrugated-steel warehouses in a treeless Himalayan valley.
+Action:
+[00:00.0-00:00.6] It chews.
+[00:00.6-00:01.0] It stops chewing.
+[00:01.0-00:01.7] Its eyes move slowly to the left.
+[00:01.7-00:04.0] Its eyes move slowly to the right.
+No spoken words.
+SFX: chewing that stops.
+Ambient noise: steady high-altitude wind, nothing else.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 4-03 · 4초
 
 참조: 보리스, 소남, 빅터, 골짜기와 창고
 
@@ -470,19 +743,23 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 4-03 · 6초
+### 4-04 · 4초
+
+만들 길이: 6초. 앞의 4초만 쓴다.
 
 참조: 소남, 보리스, 빅터, 난롯가
+
+겹치는 대사: 4-05의 소남 [00:01.9-00:04.0] "I know eleven yak jokes. One a night, that's the rule."
 
 화면 글자: [00:00.2-00:01.6] "FIRST SNOW"
 
 ```text
 Camera: Wide shot of the corner, 28mm lens, very slow push-in at seated eye level.
-Scene: Night in the lived-in corner of a steel warehouse: an iron wood stove, a low table, an oil lantern, snow falling past a small frosted window. SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor in front of the stove, warming his hands. BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits opposite on a crate. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits apart by the wall at the edge of the light with a small cloth-bound notebook.
+Scene: Night in the lived-in corner of a steel warehouse: an iron wood stove, a low table, an oil lantern, snow falling past a small frosted window. SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor in front of the stove. BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits opposite on a crate. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits apart by the wall at the edge of the light with a small cloth-bound notebook.
 Action:
-[00:00.0-00:01.9] Sonam warms his hands. A log settles.
-[00:01.9-00:05.7] He announces the rule to Boris.
-[00:05.7-00:06.0] Victor turns a page without looking up.
+[00:00.0-00:01.9] Sonam warms his hands. By the wall Victor turns a page.
+[00:01.9-00:05.7] Sonam announces a rule to Boris.
+[00:05.7-00:06.0] Victor reads on without looking up.
 Dialogue:
 [00:01.9-00:05.7] SONAM (laying down the law): "I know eleven yak jokes. One a night, that's the rule."
 SFX: a log settling in the stove.
@@ -491,148 +768,355 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 4-04 · 6초
+### 4-05 · 3.5초 · 자리 A
 
-참조: 소남, 난롯가
+만들 길이: 8초. 그림은 2.4초부터 5.9초까지 쓰고, 그 앞뒤의 대사는 앞뒤 컷 위에 깐다.
+
+참조: 소남, 난롯가, 보리스
 
 ```text
-Camera: Handheld close-up, 100mm lens, off-angle, low, from beside the knee of another listener, drifting closer as Sonam lowers his voice.
-Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) by firelight, mock-serious and clearly delighted with himself.
+Camera: Handheld medium shot, 85mm lens, past the sheepskin shoulder of a huge man blurred on the right. The camera moves in a little when Sonam lowers his voice.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor by the stove, firelight on his face. A huge man in sheepskin sits in the near foreground with his back to the camera.
 Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
 Action:
-[00:00.0-00:00.5] He raises one finger.
-[00:00.5-00:03.5] He lowers his voice and gives his warning.
-[00:04.1-00:05.6] He lowers the finger and explains, glancing at the snow in the window.
+[00:00.0-00:00.3] He warms his hands.
+[00:00.3-00:04.1] He announces the rule.
+[00:04.1-00:04.9] He raises one finger, mock-serious.
+[00:04.9-00:07.9] He lowers his voice and gives his warning.
 Dialogue:
-[00:00.5-00:03.5] SONAM (a warning): "But there's one you can't tell all at once."
-[00:04.1-00:05.6] SONAM (explaining): "The winter's too long."
+[00:00.3-00:04.1] SONAM (laying down the law): "I know eleven yak jokes. One a night, that's the rule."
+[00:04.9-00:07.9] SONAM (a warning): "But there's one you can't tell all at once."
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 4-05 · 8초
+### 4-06 · 2.5초 · 자리 B
 
-참조: 소남, 난롯가
+만들 길이: 4초. 앞의 2.5초만 쓴다.
+
+참조: 보리스, 난롯가
+
+겹치는 대사: 4-05의 소남 [00:00.0-00:02.0] "But there's one you can't tell all at once."
 
 ```text
-Camera: Handheld medium shot, 85mm lens, past the sheepskin shoulder of a huge man blurred on the right, drifting with the story.
-Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor and tells a story with his whole body. Firelight moves over his face. A huge man in sheepskin sits in the near foreground with his back to the camera.
+Camera: Handheld close-up, 100mm lens, low, over the top of a white hard hat blurred along the bottom edge.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate in the firelight, leaning forward.
 Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
 Action:
-[00:00.0-00:00.5] He takes hold of an invisible rope.
-[00:00.5-00:04.2] He leads an invisible animal along as he speaks.
-[00:04.7-00:07.5] He squints like a suspicious official.
-Dialogue:
-[00:00.5-00:04.2] SONAM (beginning a tale): "Every day, an old man walks a yak across the border."
-[00:04.7-00:07.5] SONAM (narrowing his eyes): "The customs man takes one look. Smuggler."
+[00:00.0-00:00.8] He listens.
+[00:00.8-00:01.6] His eyebrows go up. What kind of joke is that?
+[00:01.6-00:04.0] He waits for an explanation.
+No spoken words. Nobody on screen moves their lips.
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 4-06 · 6초
+### 4-07 · 4.5초 · 자리 A
 
-참조: 소남, 빅터, 난롯가
+만들 길이: 8초. 그림은 앞의 4.5초만 쓰고, 대사는 6.2초까지 다음 컷 위에 깐다.
+
+참조: 소남, 난롯가, 보리스
 
 ```text
-Camera: Handheld medium shot, 85mm lens, focus on Sonam with Victor soft behind him. On the last words focus slides back to Victor's still hand.
-Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor. Behind him, out of focus, VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits against the wall with his eyes on his notebook.
+Camera: Handheld medium shot, 85mm lens, past the sheepskin shoulder of a huge man blurred on the right. The camera drifts with his hands.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor by the stove, firelight on his face. A huge man in sheepskin sits in the near foreground with his back to the camera.
 Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
 Action:
-[00:00.6-00:02.2] Sonam digs through an imaginary sack.
-[00:02.2-00:03.4] He finds nothing. A log shifts in the stove.
-[00:03.6-00:04.8] He opens his empty hands.
-[00:04.8-00:06.0] Focus slides to Victor. He has stopped turning the pages.
+[00:00.1-00:01.6] He explains with a shrug, glancing at the snow in the window.
+[00:01.6-00:02.5] He takes hold of an invisible rope.
+[00:02.5-00:06.2] He leads an invisible animal along as he speaks.
+[00:06.2-00:08.0] He lets go of the rope.
 Dialogue:
-[00:00.6-00:02.2] SONAM (building it): "So he searches the load."
-[00:03.6-00:04.8] SONAM (wide-eyed): "Only hay."
-SFX: a log shifts in the stove.
+[00:00.1-00:01.6] SONAM (explaining): "The winter's too long."
+[00:02.5-00:06.2] SONAM (beginning a tale): "Every day, an old man walks a yak across the border."
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 4-07 · 8초
+### 4-08 · 2.75초 · 자리 B
 
-참조: 보리스, 소남, 난롯가
+만들 길이: 4초. 앞의 2.75초만 쓴다.
+
+참조: 보리스, 난롯가
+
+겹치는 대사: 4-07의 소남 [00:00.0-00:01.7] "Every day, an old man walks a yak across the border."
+
+겹치는 대사: 4-09의 소남 [00:02.2-00:02.75] "The customs man takes one look. Smuggler."
 
 ```text
-Camera: Handheld shot, 85mm lens, from in front of the stove. The camera holds on Boris for the question, then whips to Sonam half a beat after he starts to answer.
-Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate on the right with the narrowed eyes of a retired professional. SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor on the left. An iron stove glows between them.
+Camera: Handheld close-up, 100mm lens, low, over the top of a white hard hat blurred along the bottom edge. When he moves, the camera moves a little late.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate in the firelight, leaning forward.
 Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
 Action:
-[00:00.0-00:00.6] Boris leans forward.
+[00:00.0-00:01.2] He listens, only half serious.
+[00:01.2-00:02.2] His eyes sharpen. He shifts on the crate and sits up, suddenly professional.
+[00:02.2-00:04.0] He does not take his eyes off the storyteller.
+No spoken words. Nobody on screen moves their lips.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 4-09 · 3초 · 자리 A
+
+만들 길이: 4초. 그림은 0.85초부터 3.85초까지 쓰고, 그 앞의 대사는 앞 컷 위에 깐다.
+
+참조: 소남, 난롯가, 보리스
+
+```text
+Camera: Handheld medium shot, 85mm lens, past the sheepskin shoulder of a huge man blurred on the right.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor by the stove, firelight on his face. A huge man in sheepskin sits in the near foreground with his back to the camera.
+Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
+Action:
+[00:00.0-00:00.3] He draws himself up.
+[00:00.3-00:03.1] He squints like a suspicious official as he speaks.
+[00:03.1-00:04.0] He looks an invisible animal up and down.
+Dialogue:
+[00:00.3-00:03.1] SONAM (narrowing his eyes): "The customs man takes one look. Smuggler."
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 4-10 · 2.75초 · 자리 C
+
+만들 길이: 4초. 앞의 2.75초만 쓴다.
+
+참조: 소남, 보리스, 난롯가
+
+```text
+Camera: Handheld two-shot, 50mm lens, low and close, like a third man sharing the secret.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor and BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate, facing each other in front of the stove.
+Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
+Action:
+[00:00.0-00:00.35] Sonam pulls an invisible sack toward him.
+[00:00.35-00:01.95] He digs through it as he speaks. Boris leans over and looks in too.
+[00:01.95-00:04.0] Both of them stare into the empty air where the sack would be.
+Dialogue:
+[00:00.35-00:01.95] SONAM (building it): "So he searches the load."
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 4-11 · 3초 · 자리 D
+
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 빅터, 난롯가
+
+```text
+Camera: Handheld shot, 100mm lens, from far back, through the gap between two blurred men by the stove.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits against the wall at the edge of the firelight, a small cloth-bound notebook on his knee. Two men by the stove, one in sheepskin and one in a mustard-yellow jacket, blur both sides of the frame.
+Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
+Action:
+[00:00.0-00:00.6] His eyes are on the page. A log slumps in the stove.
+[00:00.6-00:01.8] A voice by the stove speaks. His hand has stopped halfway through turning the page.
+[00:01.8-00:04.0] He does not look up. The page does not turn.
+Dialogue:
+[00:00.6-00:01.8] SONAM (the blurred man in the mustard-yellow jacket, wide-eyed): "Only hay."
+SFX: a log slumping in the stove.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 4-12 · 3.5초 · 자리 B
+
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 보리스, 난롯가
+
+겹치는 대사: 4-13의 소남 [00:02.8-00:03.5] "He did. And the next day, and the day after."
+
+```text
+Camera: Handheld close-up, 100mm lens, low, over the top of a white hard hat blurred along the bottom edge.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate in the firelight, leaning forward.
+Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
+Action:
+[00:00.0-00:00.6] He leans further in with the narrowed eyes of a retired professional.
 [00:00.6-00:02.3] He asks.
-[00:02.8-00:06.0] Sonam answers, counting the days off on his fingers.
-[00:06.5-00:07.6] He opens both hands, helpless.
+[00:02.3-00:04.0] He waits for the answer, chin out.
 Dialogue:
 [00:00.6-00:02.3] BORIS (professional interest): "Did he check the bottom?"
-[00:02.8-00:06.0] SONAM (patient): "He did. And the next day, and the day after."
-[00:06.5-00:07.6] SONAM (helpless): "Only hay."
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 4-08 · 6초
+### 4-13 · 3.5초 · 자리 A
 
-참조: 보리스, 소남, 난롯가
+만들 길이: 6초. 그림은 1초부터 4.5초까지 쓰고, 그 앞뒤의 대사는 앞뒤 컷 위에 깐다.
+
+참조: 소남, 난롯가, 보리스
 
 ```text
-Camera: Handheld close two-shot, 50mm lens, low and close, like a third man sharing the secret.
+Camera: Handheld medium shot, 85mm lens, past the sheepskin shoulder of a huge man blurred on the right.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor by the stove, firelight on his face. A huge man in sheepskin sits in the near foreground with his back to the camera.
+Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
+Action:
+[00:00.0-00:00.3] He nods.
+[00:00.3-00:03.5] He answers, counting the days off on his fingers.
+[00:03.5-00:04.0] He runs out of fingers.
+[00:04.0-00:05.1] He opens both hands, helpless.
+[00:05.1-00:06.0] He lets them drop.
+Dialogue:
+[00:00.3-00:03.5] SONAM (patient): "He did. And the next day, and the day after."
+[00:04.0-00:05.1] SONAM (helpless): "Only hay."
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 4-14 · 3.5초 · 자리 B
+
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 보리스, 난롯가
+
+겹치는 대사: 4-13의 소남 [00:00.0-00:00.6] "Only hay."
+
+```text
+Camera: Handheld close-up, 100mm lens, low, over the top of a white hard hat blurred along the bottom edge.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate in the firelight, leaning forward.
+Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
+Action:
+[00:00.0-00:01.0] He grunts, dissatisfied.
+[00:01.0-00:01.8] He checks over his shoulder and lowers his head.
+[00:01.8-00:03.1] He whispers, hopeful.
+[00:03.1-00:04.0] He waits.
+Dialogue:
+[00:01.8-00:03.1] BORIS (hushed, one last idea): "Inside the saddle?"
+SFX: a deep grunt.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 4-15 · 2.5초 · 자리 C
+
+만들 길이: 4초. 앞의 2.5초만 쓴다.
+
+참조: 소남, 보리스, 난롯가
+
+```text
+Camera: Handheld two-shot, 50mm lens, low and close, like a third man sharing the secret.
 Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) and SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) lean toward each other in front of the stove, their faces an arm's length apart.
 Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
 Action:
-[00:00.0-00:00.8] Boris lowers his head and checks over his shoulder.
-[00:00.8-00:02.1] He whispers, hopeful.
-[00:02.1-00:03.1] Sonam closes his eyes.
-[00:03.1-00:04.1] He shakes his head with deep regret.
-[00:04.1-00:06.0] Boris sags.
+[00:00.0-00:00.6] Sonam closes his eyes.
+[00:00.6-00:01.6] He shakes his head with deep regret.
+[00:01.6-00:04.0] Boris sags.
 Dialogue:
-[00:00.8-00:02.1] BORIS (hushed, one last idea): "Inside the saddle?"
-[00:03.1-00:04.1] SONAM (sorry for him): "There too."
+[00:00.6-00:01.6] SONAM (sorry for him): "There too."
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 4-09 · 6초
+### 4-16 · 4.75초 · 자리 B
+
+만들 길이: 6초. 앞의 4.75초만 쓴다.
 
 참조: 보리스, 난롯가
 
 ```text
-Camera: Handheld medium close-up, 100mm lens, low, over the top of a hard hat blurred along the bottom edge. The camera waits as long as Boris does.
+Camera: Handheld close-up, 100mm lens, low, over the top of a white hard hat blurred along the bottom edge. The camera waits as long as Boris does.
 Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate with his arms folded, staring into the fire, beaten and professionally impressed.
 Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
 Action:
-[00:00.0-00:01.8] He stares into the fire.
-[00:01.8-00:02.9] He admits it.
-[00:02.9-00:04.3] Silence. He keeps staring.
-[00:04.3-00:05.2] He looks up, impatient as a child.
+[00:00.0-00:02.8] He stares into the fire and thinks.
+[00:02.8-00:03.9] He admits it.
+[00:03.9-00:06.0] He goes on staring into the fire.
 Dialogue:
-[00:01.8-00:02.9] BORIS (grudging respect): "He's good."
-[00:04.3-00:05.2] BORIS (impatient): "So?"
+[00:02.8-00:03.9] BORIS (grudging respect): "He's good."
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 4-10 · 6초
+### 4-17 · 2.75초 · 자리 A
 
-참조: 소남, 보리스, 빅터, 난롯가
+만들 길이: 4초. 앞의 2.75초만 쓴다.
+
+참조: 소남, 난롯가, 보리스
 
 ```text
-Camera: Handheld wide shot, 28mm lens, from the corner by the door. The camera starts to follow Sonam to bed, then turns back and finds Victor at the edge of the light.
-Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands in front of the stove. BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate beside him. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits against the far wall at the edge of the light, a closed notebook on his knee.
+Camera: Handheld medium shot, 85mm lens, past the sheepskin shoulder of a huge man blurred on the right. Sonam gets up out of the frame; the camera tilts up late and finds his face.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor by the stove, firelight on his face. A huge man in sheepskin sits in the near foreground with his back to the camera.
 Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
 Action:
-[00:00.8-00:03.9] Sonam holds his flat hand level with his own kneecap and speaks, enjoying his power.
-[00:03.9-00:05.2] He grins and walks off to the bunks. Boris throws up his hands in outrage.
-[00:05.2-00:06.0] The camera finds Victor. He has looked up; he had been listening.
+[00:00.0-00:00.55] Sonam gets to his feet. His head leaves the top of the frame.
+[00:00.55-00:01.45] The man in the foreground asks. The camera tilts up after Sonam.
+[00:01.45-00:04.0] Sonam stretches both arms and yawns, in no hurry at all.
 Dialogue:
-[00:00.8-00:03.9] SONAM (enjoying his power): "The rest, when the snow comes up to here."
+[00:00.55-00:01.45] BORIS (the huge man in sheepskin, face not seen, impatient): "So?"
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 4-18 · 2.5초 · 자리 C
+
+만들 길이: 4초. 그림은 앞의 2.5초만 쓰고, 대사는 3.4초까지 다음 컷 위에 깐다.
+
+참조: 소남, 보리스, 난롯가
+
+```text
+Camera: Handheld two-shot, 50mm lens, low and close, like a third man sharing the secret. Sonam is on his feet, so the frame cuts him off at the chest: only his hand and his knee can be seen.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands in front of the stove, his face above the top of the frame. BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate beside him, staring at his hand.
+Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
+Action:
+[00:00.0-00:00.3] Sonam holds his flat hand level with his own kneecap.
+[00:00.3-00:03.4] He speaks, enjoying his power. The hand stays exactly where it is.
+[00:03.4-00:04.0] The hand pats the knee.
+Dialogue:
+[00:00.3-00:03.4] SONAM (enjoying his power): "The rest, when the snow comes up to here."
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 4-19 · 1.5초 · 자리 B
+
+만들 길이: 4초. 앞의 1.5초만 쓴다.
+
+참조: 보리스, 난롯가
+
+겹치는 대사: 4-18의 소남 [00:00.0-00:00.9] "The rest, when the snow comes up to here."
+
+```text
+Camera: Handheld close-up, 100mm lens, low, over the top of a white hard hat blurred along the bottom edge.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate in the firelight, looking up.
+Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
+Action:
+[00:00.0-00:00.7] He understands that there will be no more tonight.
+[00:00.7-00:01.5] He throws both arms into the air in outrage.
+[00:01.5-00:04.0] He lets them fall on his knees.
+No spoken words.
 SFX: Boris groans in protest.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 4-20 · 1.5초 · 자리 D
+
+만들 길이: 4초. 앞의 1.5초만 쓴다.
+
+참조: 빅터, 난롯가
+
+```text
+Camera: Handheld shot, 100mm lens, from far back, through the gap between two blurred men by the stove.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits against the wall at the edge of the firelight, a small cloth-bound notebook on his knee. Two men by the stove, one in sheepskin and one in a mustard-yellow jacket, blur both sides of the frame.
+Setting: the lived-in corner of a steel warehouse at night, an iron wood stove, a low wooden table, an oil lantern, bunks, snow falling past one small frosted window.
+Action:
+[00:00.0-00:01.5] He has raised his head and is looking straight at the men by the stove. He had been listening.
+[00:01.5-00:04.0] He lowers his eyes to the page.
+No spoken words.
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
@@ -658,72 +1142,192 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-02 · 8초
+### 5-02 · 3.5초
 
-참조: 하다드, 소남, 난롯가
+만들 길이: 6초. 그림은 앞의 3.5초만 쓰고, 대사는 4.8초까지 다음 컷 위에 깐다.
+
+참조: 하다드, 난롯가, 소남
 
 ```text
 Camera: Handheld medium-wide shot, 35mm lens, low, over the woolly back of a yak lying by the door. The camera flinches when the box lands.
-Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands at the low table with a white vaccine cooler. SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits on a crate on the far side of it. A yak lies on the floor in the foreground.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands at the low table with a white vaccine cooler. A man in a mustard-yellow jacket sits on a crate on the far side of it. A yak lies on the floor in the foreground.
 Setting: the lived-in corner of a steel warehouse, an iron wood stove, a low wooden table, crates and bunks, gray afternoon light from one small frosted window.
 Action:
 [00:00.0-00:00.8] Haddad drops the cooler onto the table with a thump.
 [00:01.0-00:04.8] Haddad speaks, out of breath, looking around at the yak without surprise.
-[00:04.8-00:05.4] Sonam jumps up and sweeps the tin plates aside with his arm.
-[00:05.4-00:07.1] He answers, delighted.
+[00:04.8-00:06.0] Haddad rubs both shoulders where the straps were.
 Dialogue:
 [00:01.0-00:04.8] HADDAD (blunt, out of breath): "I need to borrow some electricity. I've got vaccines to freeze."
-[00:05.4-00:07.1] SONAM (delighted): "Take all you like, Doctor."
-SFX: cooler thumping on wood, tin plates sliding.
+SFX: cooler thumping on wood.
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-03 · 8초
+### 5-03 · 4초 · 자리 B
 
-참조: 하다드, 보리스, 난롯가
+참조: 소남, 보리스, 난롯가
+
+겹치는 대사: 5-02의 하다드 [00:00.0-00:01.3] "I need to borrow some electricity. I've got vaccines to freeze."
 
 ```text
-Camera: Handheld medium two-shot, 50mm lens, the stovepipe splitting the frame between them. Focus stays on Boris for the question and reaches Haddad late.
-Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stands on the left of an iron stove, a kettle forgotten in his hand. HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands on the right, bending to light a cigarette from the stove.
+Camera: Handheld two-shot, 50mm lens, past the black stovepipe, which splits the frame between the two men.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits on a crate on the left of the stovepipe, a low table covered with tin plates in front of him. BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stands on the right with a kettle in his hand.
 Setting: the lived-in corner of a steel warehouse, an iron wood stove, a low wooden table, crates and bunks, gray afternoon light from one small frosted window.
 Action:
-[00:00.0-00:00.8] Haddad lights the cigarette from the stove.
-[00:00.8-00:02.6] Boris stares and asks.
-[00:02.6-00:03.4] Haddad snaps shut a worn silver cigarette case.
-[00:03.6-00:06.6] Haddad answers, dry.
+[00:00.0-00:01.3] Boris stares at the visitor, the kettle forgotten in his hand.
+[00:01.3-00:01.9] Sonam jumps up and sweeps the tin plates aside with his arm.
+[00:01.9-00:03.6] He answers, delighted.
+[00:03.6-00:04.0] Boris has not moved.
 Dialogue:
-[00:00.8-00:02.6] BORIS (incredulous): "A brain surgeon? Up here?"
-[00:03.6-00:06.6] HADDAD (dry): "There was a war. I operated on both sides."
-SFX: silver cigarette case snapping shut.
+[00:01.9-00:03.6] SONAM (delighted): "Take all you like, Doctor."
+SFX: tin plates sliding on wood.
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-04 · 6초
+### 5-04 · 2초 · 자리 A
+
+만들 길이: 4초. 앞의 2초만 쓴다.
+
+참조: 하다드, 난롯가
+
+겹치는 대사: 5-05의 보리스 [00:01.3-00:02.0] "A brain surgeon? Up here?"
+
+```text
+Camera: Handheld close-up, 100mm lens, from beside the stove, slightly low and off to one side.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) bends to the open door of an iron stove, an unlit cigarette between the lips.
+Setting: the lived-in corner of a steel warehouse, an iron wood stove, a low wooden table, crates and bunks, gray afternoon light from one small frosted window.
+Action:
+[00:00.0-00:01.2] Haddad lights the cigarette from the fire.
+[00:01.2-00:02.0] Haddad straightens up and breathes in.
+[00:02.0-00:04.0] Smoke curls across the firelight.
+No spoken words. Nobody on screen moves their lips.
+SFX: cigarette crackle.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-05 · 2.5초 · 자리 B
+
+만들 길이: 4초. 그림은 1초부터 3.5초까지 쓰고, 그 앞의 대사는 앞 컷 위에 깐다.
+
+참조: 보리스, 소남, 난롯가
+
+겹치는 대사: 5-06의 하다드 [00:03.1-00:03.5] "There was a war. I operated on both sides."
+
+```text
+Camera: Handheld two-shot, 50mm lens, past the black stovepipe, which splits the frame between the two men.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands on the left of the stovepipe and BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) on the right, a kettle forgotten in his hand.
+Setting: the lived-in corner of a steel warehouse, an iron wood stove, a low wooden table, crates and bunks, gray afternoon light from one small frosted window.
+Action:
+[00:00.0-00:00.3] Boris stares at the visitor.
+[00:00.3-00:02.1] He asks, incredulous.
+[00:02.1-00:04.0] He stands frozen. Beside him Sonam beams, as proud as if it were his own story.
+Dialogue:
+[00:00.3-00:02.1] BORIS (incredulous): "A brain surgeon? Up here?"
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-06 · 5.25초 · 자리 A
+
+만들 길이: 8초. 그림은 0.7초부터 5.95초까지 쓰고, 그 앞뒤의 대사는 앞뒤 컷 위에 깐다.
 
 참조: 하다드, 난롯가
 
 ```text
-Camera: Handheld close-up, 100mm lens, slightly low and off to one side. The camera barely moves and lets the joke land.
-Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands by the stove, firelight in both eyes, a cigarette between two fingers.
+Camera: Handheld close-up, 100mm lens, from beside the stove, slightly low and off to one side.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands by the stove, firelight in both eyes, a lit cigarette between two fingers, a worn silver cigarette case in the other hand.
 Setting: the lived-in corner of a steel warehouse, an iron wood stove, a low wooden table, crates and bunks, gray afternoon light from one small frosted window.
 Action:
-[00:00.0-00:00.4] A long stream of smoke.
-[00:00.4-00:02.8] Haddad speaks through the smoke.
-[00:03.3-00:05.7] A dry, lopsided half-smile, and the second half of the joke.
+[00:00.0-00:00.3] Haddad breathes out smoke.
+[00:00.3-00:03.3] Haddad answers, dry.
+[00:03.3-00:03.9] Haddad snaps the cigarette case shut.
+[00:03.9-00:05.1] A long stream of smoke.
+[00:05.1-00:07.5] Haddad speaks through the smoke.
+[00:07.5-00:08.0] Haddad looks from one listener to the other.
 Dialogue:
-[00:00.4-00:02.8] HADDAD (deadpan): "So both armies came to arrest me."
-[00:03.3-00:05.7] HADDAD (satisfied): "That's how you know you were fair."
-SFX: cigarette crackle, a long exhale.
+[00:00.3-00:03.3] HADDAD (dry): "There was a war. I operated on both sides."
+[00:05.1-00:07.5] HADDAD (deadpan): "So both armies came to arrest me."
+SFX: silver cigarette case snapping shut, a long exhale.
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-05 · 6초
+### 5-07 · 2초 · 자리 B
+
+만들 길이: 4초. 앞의 2초만 쓴다.
+
+참조: 소남, 보리스, 난롯가
+
+겹치는 대사: 5-06의 하다드 [00:00.0-00:01.55] "So both armies came to arrest me."
+
+```text
+Camera: Handheld two-shot, 50mm lens, past the black stovepipe, which splits the frame between the two men.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands on the left of the stovepipe and BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) on the right, a kettle forgotten in his hand.
+Setting: the lived-in corner of a steel warehouse, an iron wood stove, a low wooden table, crates and bunks, gray afternoon light from one small frosted window.
+Action:
+[00:00.0-00:01.0] Sonam and Boris listen.
+[00:01.0-00:02.0] They turn their heads and look at each other.
+[00:02.0-00:04.0] Neither of them knows what to say.
+No spoken words. Nobody on screen moves their lips.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-08 · 1.75초 · 자리 A
+
+만들 길이: 4초. 그림은 앞의 1.75초만 쓰고, 대사는 2.45초까지 다음 컷 위에 깐다.
+
+참조: 하다드, 난롯가
+
+```text
+Camera: Handheld close-up, 100mm lens, from beside the stove, slightly low and off to one side. The camera barely moves and lets the joke land.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands by the stove, firelight in both eyes, a lit cigarette between two fingers.
+Setting: the lived-in corner of a steel warehouse, an iron wood stove, a low wooden table, crates and bunks, gray afternoon light from one small frosted window.
+Action:
+[00:00.05-00:02.45] A dry, lopsided half-smile, and the second half of the joke.
+[00:02.45-00:04.0] The half-smile goes. Haddad takes another drag.
+Dialogue:
+[00:00.05-00:02.45] HADDAD (satisfied): "That's how you know you were fair."
+SFX: cigarette crackle.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-09 · 1.5초 · 자리 B
+
+만들 길이: 4초. 앞의 1.5초만 쓴다.
+
+참조: 보리스, 소남, 난롯가
+
+겹치는 대사: 5-08의 하다드 [00:00.0-00:00.7] "That's how you know you were fair."
+
+```text
+Camera: Handheld two-shot, 50mm lens, past the black stovepipe, which splits the frame between the two men.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands on the left of the stovepipe and BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) on the right, a kettle forgotten in his hand.
+Setting: the lived-in corner of a steel warehouse, an iron wood stove, a low wooden table, crates and bunks, gray afternoon light from one small frosted window.
+Action:
+[00:00.0-00:00.7] Boris keeps his face straight with great effort.
+[00:00.7-00:01.5] He snorts through his nose.
+[00:01.5-00:04.0] His shoulders shake. Beside him Sonam grins.
+No spoken words. Nobody on screen moves their lips.
+SFX: one loud snort.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-10 · 4.75초
+
+만들 길이: 6초. 앞의 4.75초만 쓴다.
 
 참조: 하다드, 빅터, 난롯가
 
@@ -732,103 +1336,212 @@ Camera: Handheld medium shot, 50mm lens, following Haddad from behind across the
 Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) walks across the dim room. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits on a crate against the far wall, in shadow. One oil lamp burns on the low table beside him.
 Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
 Action:
-[00:00.0-00:00.8] Haddad walks past, notices the face in the shadow, and stops mid-step.
-[00:00.8-00:02.2] Haddad crosses to Victor.
-[00:02.2-00:02.8] Haddad takes his chin between two fingers and turns his scarred face toward the lamp, like someone reading a page.
-[00:02.8-00:04.9] Haddad asks, clinical and curious.
+[00:00.0-00:00.7] Haddad walks past, notices the face in the shadow, and stops mid-step.
+[00:00.7-00:01.7] Haddad crosses to Victor.
+[00:01.7-00:02.3] Haddad takes his chin between two fingers and turns his scarred face toward the lamp, like someone reading a page.
+[00:02.3-00:04.4] Haddad asks, clinical and curious.
+[00:04.4-00:06.0] Haddad keeps hold of the chin.
 Dialogue:
-[00:02.8-00:04.9] HADDAD (curious, clinical): "Who stitched this? Vienna?"
+[00:02.3-00:04.4] HADDAD (curious, clinical): "Who stitched this? Vienna?"
 SFX: footsteps stop on the wooden boards.
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-06 · 8초
+### 5-11 · 4초 · 자리 C
 
-참조: 하다드, 빅터, 난롯가
+참조: 빅터, 난롯가, 하다드
+
+겹치는 대사: 5-12의 하다드 [00:03.65-00:04.0] "He pulled the mouth too tight. You can't even eat soup like this."
 
 ```text
-Camera: Handheld tight two-shot, 100mm lens, off-angle past the blurred sheepskin shoulder of a huge man on the left. When Haddad leans in, the camera catches up half a beat late.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits on a crate against the wall with his eyes fixed on the opposite wall. HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest), a cigarette hanging from the lips, bends over him with one thumb at the tight, scarred corner of his mouth. A huge man in sheepskin stands in the near foreground with his back to the camera.
+Camera: Handheld close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits on a crate against the wall, his face turned into the lamplight, his eyes fixed on the opposite wall. A person in a quilted vest bends over him with one shoulder to the camera, a thumb at the tight, scarred corner of his mouth.
 Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
 Action:
-[00:00.0-00:00.5] Haddad's thumb tests the scar at the corner of the mouth.
-[00:00.5-00:02.4] Haddad gives a verdict.
-[00:02.4-00:02.9] Haddad leans in closer and presses the scar flat.
-[00:02.9-00:07.4] Haddad speaks, annoyed on his behalf. Victor does not react.
+[00:00.0-00:01.25] The thumb tests the scar at the corner of his mouth.
+[00:01.25-00:03.15] The person bending over him gives a verdict. Victor looks at the wall.
+[00:03.15-00:04.0] The thumb presses the scar flat. He does not react.
 Dialogue:
-[00:00.5-00:02.4] HADDAD (professional verdict): "Good hands. Frightened doctor."
-[00:02.9-00:07.4] HADDAD (annoyed on his behalf): "He pulled the mouth too tight. You can't even eat soup like this."
+[00:01.25-00:03.15] HADDAD (the person in the quilted vest, face not seen, professional verdict): "Good hands. Frightened doctor."
 SFX: cigarette crackle.
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-07 · 4초
+### 5-12 · 4.25초 · 자리 D
 
-참조: 빅터, 난롯가, 보리스
+만들 길이: 6초. 그림은 0.65초부터 4.9초까지 쓰고, 그 앞의 대사는 앞 컷 위에 깐다.
+
+참조: 하다드, 난롯가, 빅터
 
 ```text
-Camera: Handheld close-up, 100mm lens, almost still. Boris sits soft in the corner behind Victor.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits beside an oil lamp, no self-pity in his face. Behind him, out of focus, BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits in the corner.
+Camera: Handheld close-up, 100mm lens, past the blurred dark-green shoulder of the man across from Haddad. When Haddad leans in, the camera catches up half a beat late.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) bends toward a man in a dark-green overcoat, a cigarette hanging from the lips. The man sits in the near foreground with his back to the camera.
 Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
 Action:
-[00:00.0-00:01.0] Victor looks straight ahead.
-[00:01.0-00:02.4] He answers as if giving a measurement.
-[00:02.4-00:04.0] Behind him Boris lowers his eyes to the floor.
+[00:00.0-00:00.3] Haddad narrows both eyes.
+[00:00.3-00:04.8] Haddad leans in closer and speaks, annoyed on his behalf.
+[00:04.8-00:06.0] Haddad lets go with a short shake of the head.
 Dialogue:
-[00:01.0-00:02.4] VICTOR (plain fact): "I use a straw."
+[00:00.3-00:04.8] HADDAD (annoyed on his behalf): "He pulled the mouth too tight. You can't even eat soup like this."
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-13 · 3.25초 · 자리 C
+
+만들 길이: 4초. 앞의 3.25초만 쓴다.
+
+참조: 빅터, 난롯가, 하다드
+
+```text
+Camera: Handheld close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest. The camera is almost still.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits on a crate beside an oil lamp, no self-pity in his face. A person in a quilted vest sits in the near foreground with one shoulder to the camera.
+Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
+Action:
+[00:00.0-00:01.5] Victor looks straight ahead.
+[00:01.5-00:02.9] He answers as if giving a measurement.
+[00:02.9-00:04.0] He goes on looking at the wall.
+Dialogue:
+[00:01.5-00:02.9] VICTOR (plain fact): "I use a straw."
 Ambient noise: near silence.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-08 · 8초
+### 5-14 · 1.75초 · 자리 B
 
-참조: 하다드, 빅터, 난롯가
+만들 길이: 4초. 앞의 1.75초만 쓴다.
+
+참조: 소남, 보리스, 난롯가
 
 ```text
-Camera: Handheld medium shot, 50mm lens, from beside the door frame, drifting between the busy hands and the man sitting down behind.
-Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands at a steaming enamel basin on a crate in the foreground, a stubbed-out cigarette beside it. In the background VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) comes to the end of the low table, where one oil lamp burns.
+Camera: Handheld two-shot, 50mm lens, past the black stovepipe, which splits the frame between the two men.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands on the left of the stovepipe and BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) on the right.
 Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
 Action:
-[00:00.0-00:00.7] Haddad stubs out the cigarette and pushes up both sleeves.
-[00:00.7-00:02.8] Haddad speaks and plunges both hands into the water.
-[00:02.8-00:03.4] Victor sits down on a crate beside the lamp.
-[00:03.4-00:04.8] Haddad speaks, scrubbing.
-[00:05.2-00:07.5] Haddad speaks without looking up.
+[00:00.0-00:01.0] Sonam's eyes go from side to side. He does not know whether he is allowed to laugh.
+[00:00.6-00:01.75] Boris lowers his eyes to the floor.
+[00:01.75-00:04.0] Nobody laughs.
+No spoken words.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-15 · 4.5초
+
+만들 길이: 6초. 앞의 4.5초만 쓴다.
+
+참조: 하다드, 난롯가
+
+```text
+Camera: Handheld medium shot, 50mm lens, from beside the door frame, chasing the busy hands.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands at a steaming enamel basin on a crate, a cigarette in one hand.
+Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
+Action:
+[00:00.0-00:00.2] Haddad stubs out the cigarette.
+[00:00.2-00:02.3] Haddad speaks and pushes up both sleeves.
+[00:02.3-00:02.9] Both hands plunge into the water.
+[00:02.9-00:04.3] Haddad speaks, scrubbing.
+[00:04.3-00:06.0] Haddad keeps scrubbing, up to the elbows.
 Dialogue:
-[00:00.7-00:02.8] HADDAD (decided): "I'll loosen it. Half an hour."
-[00:03.4-00:04.8] HADDAD (routine): "Three questions first."
-[00:05.2-00:07.5] HADDAD (routine): "I ask everyone, so don't be offended."
+[00:00.2-00:02.3] HADDAD (decided): "I'll loosen it. Half an hour."
+[00:02.9-00:04.3] HADDAD (routine): "Three questions first."
 SFX: a cigarette stubbed out, water splashing in an enamel basin.
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-09 · 6초
+### 5-16 · 3.25초 · 자리 C
 
-참조: 하다드, 빅터, 보리스, 난롯가
+만들 길이: 4초. 앞의 3.25초만 쓴다.
+
+참조: 빅터, 난롯가
 
 ```text
-Camera: Handheld over-the-shoulder shot, 85mm lens, past Haddad's blurred shoulder onto Victor. Nobody speaks, and the camera's small movements die down with the fire.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits beside an oil lamp and does not answer. HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sits in the near foreground with the back of one shoulder to the camera. Behind Victor BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) is carrying a log to the stove.
+Camera: Handheld close-up, 85mm lens, off-angle, with no one in the foreground. Victor is alone in the frame.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands beside an oil lamp at the end of a low table, a crate behind him.
 Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
 Action:
-[00:00.8-00:02.0] Haddad asks.
-[00:02.0-00:06.0] Victor does not answer. Behind him Boris stops with the log in his hands.
+[00:00.2-00:02.5] Someone off-screen speaks over splashing water. He sits down on the crate.
+[00:02.5-00:04.0] He puts both hands on his knees and waits.
 Dialogue:
-[00:00.8-00:02.0] HADDAD (routine, matter-of-fact): "What's your name?"
+[00:00.2-00:02.5] HADDAD (off-screen, a husky, smoke-worn woman's voice, routine): "I ask everyone, so don't be offended."
+SFX: water splashing off-screen.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-17 · 2.25초 · 자리 D
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 하다드, 난롯가, 빅터
+
+```text
+Camera: Handheld close-up, 100mm lens, past the blurred dark-green shoulder of the man across from Haddad.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sits down at a low table by lamplight, a towel in both hands. A man in a dark-green overcoat sits in the near foreground with his back to the camera.
+Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
+Action:
+[00:00.0-00:00.55] Haddad dries both hands.
+[00:00.55-00:01.75] Haddad asks in the tone of someone filling in a form.
+[00:01.75-00:04.0] Haddad waits for the answer.
+Dialogue:
+[00:00.55-00:01.75] HADDAD (routine, matter-of-fact): "What's your name?"
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-18 · 3초 · 자리 C
+
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 빅터, 난롯가, 하다드
+
+```text
+Camera: Handheld close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest. Nobody speaks, and the camera's small movements die down with the fire.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits on a crate beside an oil lamp, his eyes on the opposite wall. A person in a quilted vest sits in the near foreground with one shoulder to the camera.
+Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
+Action:
+[00:00.0-00:01.6] He does not answer. He looks at the wall.
+[00:01.6-00:04.0] His lips part, and close again.
+No spoken words.
 SFX: the fire seems to go quiet.
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-10 · 6초
+### 5-19 · 1.5초 · 자리 B
+
+만들 길이: 4초. 앞의 1.5초만 쓴다.
+
+참조: 보리스, 난롯가
+
+```text
+Camera: Handheld shot, 50mm lens, past the black stovepipe, which splits the frame. The left side is empty.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stands on the right of the stovepipe, bent toward the stove with a log in his hands.
+Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
+Action:
+[00:00.0-00:01.5] He has stopped halfway. He does not put the log down.
+[00:01.5-00:04.0] He does not breathe.
+No spoken words.
+Ambient noise: near silence.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-20 · 5초
+
+만들 길이: 6초. 앞의 5초만 쓴다.
 
 참조: 빅터, 난롯가
 
@@ -839,64 +1552,148 @@ Camera: Close-up, 85mm lens, very slow push-in, steady.
 Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits beside an oil lamp and looks at no one.
 Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
 Action:
-[00:00.0-00:02.2] He looks past the person in front of him.
-[00:02.2-00:04.1] He says the name quietly, as if it belonged to someone who had died.
-[00:04.1-00:06.0] He hears it in the air.
+[00:00.0-00:01.2] He looks past the person in front of him.
+[00:01.2-00:03.1] He says the name quietly, as if it belonged to someone who had died.
+[00:03.1-00:06.0] He hears it in the air.
 Dialogue:
-[00:02.2-00:04.1] VICTOR (quiet, unused to it): "Victor von Doom."
+[00:01.2-00:03.1] VICTOR (quiet, unused to it): "Victor von Doom."
 SFX: a single ember pops.
 Ambient noise: near silence.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-11 · 8초
+### 5-21 · 2초 · 자리 D
 
-참조: 하다드, 빅터, 난롯가
+만들 길이: 4초. 앞의 2초만 쓴다.
+
+참조: 하다드, 난롯가, 빅터
 
 ```text
-Camera: Handheld medium two-shot in profile, 50mm lens, across the oil lamp, whose flame blurs between them. In the pause before the last answer the camera leans in a few centimeters.
-Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) and VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sit face to face, their profiles edged with lamplight.
+Camera: Handheld close-up, 100mm lens, past the blurred dark-green shoulder of the man across from Haddad.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sits at a low table by lamplight. A man in a dark-green overcoat sits in the near foreground with his back to the camera.
 Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
 Action:
-[00:00.6-00:01.8] Haddad asks as if ticking a box.
-[00:02.4-00:03.9] Victor answers at once.
-[00:04.6-00:05.7] Haddad asks in the same tone.
-[00:05.7-00:06.6] A small pause.
-[00:06.6-00:07.5] Victor answers, a fraction late.
+[00:00.0-00:00.6] Haddad nods once, as if a box had been ticked.
+[00:00.6-00:01.8] Haddad asks in the tone of someone filling in a form.
+[00:01.8-00:04.0] Haddad waits.
 Dialogue:
 [00:00.6-00:01.8] HADDAD (routine, matter-of-fact): "What's today's date?"
-[00:02.4-00:03.9] VICTOR (prompt): "October nineteenth."
-[00:04.6-00:05.7] HADDAD (routine, matter-of-fact): "Are you afraid?"
-[00:06.6-00:07.5] VICTOR (a fraction late): "No."
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-12 · 8초
+### 5-22 · 2.25초 · 자리 C
 
-참조: 하다드, 난롯가
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 빅터, 난롯가, 하다드
 
 ```text
-Camera: Handheld close-up, 100mm lens, past the blurred shoulder of the person across the table. Focus starts on the flame and climbs to the eyes above it.
-Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sits at the low table, holding a curved surgical needle with forceps in the flame of a small spirit lamp.
+Camera: Handheld close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits on a crate beside an oil lamp, his eyes on the opposite wall. A person in a quilted vest sits in the near foreground with one shoulder to the camera.
 Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
 Action:
-[00:00.0-00:01.4] The needle's tip begins to glow.
-[00:01.4-00:03.1] Haddad speaks to the needle.
-[00:03.1-00:05.0] Haddad raises both eyes to the person across the table.
-[00:05.0-00:06.7] Haddad speaks, not unkindly.
+[00:00.0-00:00.4] He looks at the wall.
+[00:00.4-00:01.9] He answers at once.
+[00:01.9-00:04.0] He waits for the next question.
 Dialogue:
-[00:01.4-00:03.1] HADDAD (to the needle): "The first two are right."
-[00:05.0-00:06.7] HADDAD (looking up, not unkind): "The third one's wrong."
+[00:00.4-00:01.9] VICTOR (prompt): "October nineteenth."
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-23 · 1.75초 · 자리 D
+
+만들 길이: 4초. 앞의 1.75초만 쓴다.
+
+참조: 하다드, 난롯가, 빅터
+
+```text
+Camera: Handheld close-up, 100mm lens, past the blurred dark-green shoulder of the man across from Haddad.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sits at a low table by lamplight, choosing a curved needle from a small roll of instruments. A man in a dark-green overcoat sits in the near foreground with his back to the camera.
+Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
+Action:
+[00:00.0-00:00.35] Haddad picks up a needle.
+[00:00.35-00:01.45] Haddad asks in the tone of someone filling in a form, eyes on the needle.
+[00:01.45-00:04.0] Haddad turns the needle in the light.
+Dialogue:
+[00:00.35-00:01.45] HADDAD (routine, matter-of-fact): "Are you afraid?"
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-24 · 2.75초 · 자리 C
+
+만들 길이: 4초. 앞의 2.75초만 쓴다.
+
+참조: 빅터, 난롯가, 하다드
+
+```text
+Camera: Handheld close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest. In the small pause before the answer the camera leans in a few centimeters.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits on a crate beside an oil lamp, his eyes on the opposite wall. A person in a quilted vest sits in the near foreground with one shoulder to the camera.
+Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
+Action:
+[00:00.0-00:00.9] A small pause.
+[00:00.9-00:01.8] He answers, a fraction late.
+[00:01.8-00:04.0] He goes on looking at the wall.
+Dialogue:
+[00:00.9-00:01.8] VICTOR (a fraction late): "No."
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-25 · 5초 · 자리 D
+
+만들 길이: 8초. 그림은 앞의 5초만 쓰고, 대사는 5.95초까지 다음 컷 위에 깐다.
+
+참조: 하다드, 난롯가, 빅터
+
+```text
+Camera: Handheld close-up, 100mm lens, past the blurred dark-green shoulder of the man across from Haddad. Focus starts on the flame and climbs to the eyes above it.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sits at the low table, holding a curved surgical needle with forceps in the flame of a small spirit lamp. A man in a dark-green overcoat sits in the near foreground with his back to the camera.
+Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
+Action:
+[00:00.0-00:00.65] The needle's tip begins to glow.
+[00:00.65-00:02.35] Haddad speaks to the needle.
+[00:02.35-00:04.25] Haddad turns the needle once more, then raises both eyes to the person across the table.
+[00:04.25-00:05.95] Haddad speaks, not unkindly.
+Dialogue:
+[00:00.65-00:02.35] HADDAD (to the needle): "The first two are right."
+[00:04.25-00:05.95] HADDAD (looking up, not unkind): "The third one's wrong."
 SFX: soft hiss of a spirit flame.
 Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 5-13 · 6초
+### 5-26 · 2.25초 · 자리 C
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 빅터, 난롯가, 하다드
+
+겹치는 대사: 5-25의 하다드 [00:00.0-00:00.95] "The third one's wrong."
+
+```text
+Camera: Handheld close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits on a crate beside an oil lamp, his eyes on the opposite wall. A person in a quilted vest sits in the near foreground with one shoulder to the camera.
+Setting: the lived-in corner of a steel warehouse at dusk, an iron wood stove, a wooden table, one oil lamp, deep shadows.
+Action:
+[00:00.0-00:00.9] He listens, his eyes on the wall.
+[00:00.9-00:01.6] For the first time his unscarred left eye turns to the person in front of him.
+[00:01.6-00:04.0] He looks, and does not look away.
+No spoken words. Nobody on screen moves their lips.
+Ambient noise: wood stove ticking and crackling, snow-muffled quiet outside.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 5-27 · 6초
 
 참조: 빅터, 하다드
 
@@ -1056,8 +1853,8 @@ Action:
 [00:03.0-00:06.2] It does not move while he asks the question.
 [00:06.2-00:08.0] The second line, just below, stays out of focus.
 Dialogue:
-[00:00.6-00:02.0] VICTOR (off-screen, reading): "Four people sick."
-[00:03.0-00:06.2] VICTOR (off-screen, a test question): "The next day. What color is the third well?"
+[00:00.6-00:02.0] VICTOR (off-screen, a low, dry male voice, reading): "Four people sick."
+[00:03.0-00:06.2] VICTOR (off-screen, a low, dry male voice, a test question): "The next day. What color is the third well?"
 SFX: fingertip on old paper.
 Ambient noise: a huge cold hall, dozens of yaks breathing and chewing.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
@@ -1106,28 +1903,72 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ## 8씬. 스물여덟 달
 
-### 8-01 · 8초
+### 8-01 · 3.25초
+
+만들 길이: 6초. 그림은 앞의 3.25초만 쓰고, 대사는 4초까지 다음 컷 위에 깐다.
 
 참조: 빅터, 책상
 
 ```text
-Camera: Handheld medium shot, 50mm lens, from behind the monitor, its dark back blurred along the bottom of the frame, slowly closing in.
+Camera: Handheld medium shot, 50mm lens, from behind the monitor, its dark back blurred along the bottom of the frame.
 Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands at a plank desk, both hands flat on the wood, his scarred face lit from below by an old green monochrome screen. Behind him rows of tiny green lights recede into darkness.
 Action:
-[00:00.0-00:00.6] He looks at the screen.
+[00:00.0-00:00.6] He looks at the screen. The hum of the fans drops and deepens around him.
 [00:00.6-00:04.0] He gives the order.
-[00:04.0-00:04.6] The hum of the fans drops and deepens.
-[00:04.6-00:07.4] He explains, eyes still on the screen.
+[00:04.0-00:06.0] He waits for the machine.
 Dialogue:
 [00:00.6-00:04.0] VICTOR (calm order): "No predictions yet. Find me the owner of this place."
-[00:04.6-00:07.4] VICTOR (dry certainty): "The company is gone. The money is not."
 SFX: the hum of the fans drops a tone and deepens.
 Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 8-02 · 6초
+### 8-02 · 2.25초
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 빅터, 책상
+
+겹치는 대사: 8-01의 빅터 [00:00.0-00:00.75] "No predictions yet. Find me the owner of this place."
+
+겹치는 대사: 8-03의 빅터 [00:01.35-00:02.25] "The company is gone. The money is not."
+
+```text
+Camera: Handheld close shot, 85mm lens, over the shoulder, looking down at the keyboard.
+Scene: The scarred hands of VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) on the keyboard of an old computer, lines of green text reflected on their backs.
+Setting: a plank desk in a dark steel warehouse, one oil lamp, rows of tiny green computer lights out of focus behind.
+Action:
+[00:00.0-00:02.25] The fingers type, fast and even, without one mistake.
+[00:02.25-00:04.0] One finger presses the return key.
+No spoken words. Nobody on screen moves their lips.
+SFX: a heavy old keyboard.
+Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 8-03 · 2.5초
+
+만들 길이: 4초. 그림은 1.2초부터 3.7초까지 쓰고, 그 앞의 대사는 앞 컷 위에 깐다.
+
+참조: 빅터, 책상
+
+```text
+Camera: Handheld medium shot, 50mm lens, from behind the monitor, its dark back blurred along the bottom of the frame, close enough to see his eyes move.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands at a plank desk, both hands on a keyboard, his scarred face lit from below by an old green monochrome screen. Behind him rows of tiny green lights recede into darkness.
+Action:
+[00:00.0-00:00.3] His eyes follow a line across the screen.
+[00:00.3-00:03.1] He explains, in no hurry, eyes still on the screen.
+[00:03.1-00:04.0] He reads on.
+Dialogue:
+[00:00.3-00:03.1] VICTOR (dry certainty): "The company is gone. The money is not."
+Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 8-04 · 6초
 
 참조: 책상, 빅터
 
@@ -1148,52 +1989,111 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 8-03 · 6초
+### 8-05 · 3.25초
+
+만들 길이: 4초. 앞의 3.25초만 쓴다.
 
 참조: 빅터, 소남, 창고 통로(켜짐)
 
 ```text
-Camera: Handheld medium two-shot, 85mm lens, from across the floor. An open hand comes into the frame before its owner does, and the camera slides over to Victor late.
+Camera: Handheld two-shot, 85mm lens, from across the floor. The camera is watching Sonam and slides over to Victor late.
 Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) feeds a yak from his hand on the open floor in front of the computer racks. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) walks up to him from the right.
 Setting: an aisle between towering racks of running computers in a huge steel warehouse, tens of thousands of tiny green lights, hay and yaks on the concrete floor.
 Action:
 [00:00.0-00:00.8] Sonam holds out hay to the yak. A scarred, open hand comes into the frame.
 [00:00.8-00:02.9] Victor asks, his palm still open.
-[00:02.9-00:04.0] Sonam looks puzzled and takes off his sticker-covered hard hat.
-[00:04.0-00:06.0] He pulls a much-folded, grease-stained paper out of the lining and lays it in the open hand.
+[00:02.9-00:04.0] Sonam looks puzzled.
 Dialogue:
 [00:00.8-00:02.9] VICTOR (formal): "Engineer. Your contract, please."
+SFX: a yak chewing hay.
+Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 8-06 · 2.75초
+
+만들 길이: 4초. 앞의 2.75초만 쓴다.
+
+참조: 소남, 창고 통로(켜짐)
+
+```text
+Camera: Handheld close shot, 50mm lens, going down with the hard hat and looking into its lining.
+Scene: The oil-stained hands of SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) take hold of the brim of the sticker-covered hard hat.
+Setting: an aisle between towering racks of running computers in a huge steel warehouse, tens of thousands of tiny green lights, hay and yaks on the concrete floor.
+Action:
+[00:00.0-00:00.9] He takes the hat off and turns it over.
+[00:00.9-00:02.75] He pulls a much-folded, grease-stained paper out of the lining.
+[00:02.75-00:04.0] He unfolds it.
+No spoken words.
 SFX: stiff paper unfolding.
 Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 8-04 · 8초
+### 8-07 · 4초
 
 참조: 빅터, 책상
 
 ```text
-Camera: Handheld close shot over Victor's shoulder, 85mm lens, the tip of the pen in focus. At the end the camera reaches the keyboard a moment after his finger does.
-Scene: The scarred hands of VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) at a plank desk: a sheet of paper, and a blue pen whose cap is covered in tooth marks. A keyboard lies beside the paper.
+Camera: Handheld close shot over Victor's shoulder, 85mm lens, the tip of the pen in focus.
+Scene: The scarred hands of VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) at a plank desk: a sheet of paper, and a blue pen whose cap is covered in tooth marks.
 Setting: a plank desk in a dark steel warehouse, one oil lamp, rows of tiny green computer lights out of focus behind.
 Action:
 [00:00.0-00:01.4] The pen writes a neat column of figures.
 [00:01.4-00:02.9] He murmurs the total.
-[00:02.9-00:04.4] He underlines it once.
-[00:04.6-00:05.8] He thinks, adds two words, and writes one more line.
-[00:06.0-00:06.8] He lays the pen down.
-[00:06.8-00:07.4] One finger presses a single key.
+[00:02.9-00:04.0] He underlines it once.
 Dialogue:
 [00:01.4-00:02.9] VICTOR (to himself): "Twenty-eight months."
-[00:04.6-00:05.8] VICTOR (after a thought): "With interest."
-SFX: pen nib scratching, one decisive key press.
+SFX: pen nib scratching.
 Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 8-05 · 8초
+### 8-08 · 2.25초
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 빅터, 책상
+
+```text
+Camera: Handheld close-up, 85mm lens, low, from across the desk.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) bends over a plank desk, lamplight on his scarred face, his eyes on a sheet of paper.
+Setting: a plank desk in a dark steel warehouse, one oil lamp, rows of tiny green computer lights out of focus behind.
+Action:
+[00:00.0-00:00.6] He thinks.
+[00:00.6-00:01.8] He adds two words.
+[00:01.8-00:04.0] The sum is right. Something in his face settles.
+Dialogue:
+[00:00.6-00:01.8] VICTOR (after a thought): "With interest."
+Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 8-09 · 1.75초
+
+만들 길이: 4초. 앞의 1.75초만 쓴다.
+
+참조: 책상, 빅터
+
+```text
+Camera: Handheld extreme close-up, 100mm lens. Focus arrives a moment after the finger does.
+Scene: The keyboard of an old computer in green light, one large key in the middle of the frame.
+Action:
+[00:00.0-00:00.8] A scarred finger comes down onto the key, out of focus.
+[00:00.8-00:01.2] Focus catches it. The key goes down.
+[00:01.2-00:04.0] The finger stays where it is.
+No spoken words.
+SFX: one decisive key press.
+Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 8-10 · 8초
 
 참조: 소남, 골짜기와 창고
 
@@ -1214,7 +2114,7 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 8-06 · 4초
+### 8-11 · 4초
 
 참조: 소남, 골짜기와 창고
 
@@ -1233,7 +2133,7 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 8-07 · 8초
+### 8-12 · 8초
 
 참조: 소남
 
@@ -1255,24 +2155,21 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 8-08 · 8초
+### 8-13 · 4초 · 자리 A
 
 참조: 빅터, 책상
 
 따로 녹음: 신시아 [00:02.4-00:03.4] "Wrong."
 
-따로 녹음: 신시아 [00:04.1-00:06.9] "Someone else's account. No permission."
-
 ```text
-Camera: Handheld medium shot, 50mm lens, from outside in the snow, looking up a little. At the crackle the camera tilts up, late, to the loudspeaker above Victor.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands in the open doorway of a dark warehouse looking out at the snow. On the steel beam above his head hangs an old gray loudspeaker.
+Camera: Handheld close-up, 85mm lens, off-angle from outside the doorway, green machine lights soft behind Victor.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands in the open doorway of a dark warehouse, looking out at the snow.
 Setting: the open doorway of a steel warehouse at blue dusk, snow outside, thousands of tiny green computer lights in the dark behind.
 Action:
-[00:00.0-00:01.8] There is something close to contentment around his eyes. His mouth cannot smile.
-[00:01.8-00:02.4] The loudspeaker crackles.
+[00:00.0-00:01.8] There is something close to contentment around his eyes. His mouth cannot smile, but it has loosened a little.
+[00:01.8-00:02.4] A loudspeaker crackles above his head.
 [00:02.4-00:03.4] It speaks. His face closes.
-[00:04.1-00:06.9] It speaks again. He goes on looking at the snow.
-[00:06.9-00:08.0] Silence.
+[00:03.4-00:04.0] He goes on looking at the snow.
 No spoken words. Nobody on screen moves their lips.
 SFX: loudspeaker crackle.
 Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
@@ -1280,27 +2177,70 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 8-09 · 6초
+### 8-14 · 3.25초 · 자리 B
+
+만들 길이: 4초. 앞의 3.25초만 쓴다.
+
+참조: 책상
+
+따로 녹음: 신시아 [00:00.1-00:02.9] "Someone else's account. No permission."
+
+```text
+Camera: Close-up, 85mm lens, slightly low angle, locked off. The camera does not move.
+Scene: An old gray horn loudspeaker bolted under a rusted steel beam, a rim of frost on its edge, a thread of cobweb hanging in front of the cone.
+Action:
+[00:00.1-00:02.9] The cobweb trembles as the voice speaks.
+[00:02.9-00:04.0] It hangs still.
+No spoken words. Nobody on screen moves their lips.
+SFX: faint speaker crackle.
+Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 8-15 · 4.25초 · 자리 A
+
+만들 길이: 6초. 그림은 앞의 4.25초만 쓰고, 대사는 5.65초까지 다음 컷 위에 깐다.
 
 참조: 빅터
 
 ```text
-Camera: Handheld close shot, 85mm lens, off-angle from outside the doorway, green machine lights soft behind Victor.
+Camera: Handheld close-up, 85mm lens, off-angle from outside the doorway, green machine lights soft behind Victor.
 Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands in the doorway between blue snow light and green machine light, looking out.
 Setting: the open doorway of a steel warehouse at blue dusk, snow outside, thousands of tiny green computer lights in the dark behind.
 Action:
-[00:00.0-00:00.5] He does not turn around.
-[00:00.5-00:05.6] He answers, reasonable and almost cheerful, and does not hear the lightness in his own voice.
-[00:05.6-00:06.0] He waits for the reply.
+[00:00.0-00:00.55] He does not turn around.
+[00:00.55-00:05.65] He answers, reasonable and almost cheerful, and does not hear the lightness in his own voice.
+[00:05.65-00:06.0] He waits for the reply.
 Dialogue:
-[00:00.5-00:05.6] VICTOR (reasonable, almost cheerful): "I took it from the owner and gave it to the man who did the work."
+[00:00.55-00:05.65] VICTOR (reasonable, almost cheerful): "I took it from the owner and gave it to the man who did the work."
 SFX: the hum of the fans rising a little.
 Ambient noise: low steady hum of thousands of cooling fans, yaks breathing.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 8-10 · 4초
+### 8-16 · 2.5초 · 자리 C
+
+만들 길이: 4초. 앞의 2.5초만 쓴다.
+
+참조: 빅터, 골짜기와 창고
+
+겹치는 대사: 8-15의 빅터 [00:00.0-00:01.4] "I took it from the owner and gave it to the man who did the work."
+
+```text
+Camera: Wide shot, 50mm lens, from far out in the snow, locked off.
+Scene: The end of a long corrugated-steel warehouse in blue dusk, seen across a snowfield. In its one open doorway, against faint green light, VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands, very small. A gray loudspeaker hangs from the beam above his head.
+Action:
+[00:00.0-00:01.4] He is too far away for his face to be seen.
+[00:01.4-00:04.0] He does not move. No answer comes.
+No spoken words. Nobody on screen moves their lips.
+Ambient noise: steady high-altitude wind, nothing else.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 8-17 · 4초 · 자리 B
 
 참조: 책상
 
@@ -1320,7 +2260,7 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 8-11 · 8초
+### 8-18 · 8초
 
 참조: 빅터
 
@@ -1427,116 +2367,228 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ## 10씬. 빨간 전구
 
-### 10-01 · 8초
+### 10-01 · 3.5초 · 자리 D
+
+만들 길이: 6초. 앞의 3.5초만 쓴다.
 
 참조: 소남, 보리스, 빅터, 책상, 전구와 종
 
+겹치는 대사: 10-02의 빅터 [00:00.8-00:03.5] "Every time Zero rewrites itself, Cynthia reads it first."
+
 ```text
-Camera: Handheld wide shot, 35mm lens, side-on from across the floor. The camera tilts from the unlit lamp down to Victor half a beat after he starts to speak.
+Camera: Handheld wide shot, 35mm lens, side-on from across the floor. The camera starts on the unlit lamp and comes down to Victor half a beat after he starts to speak.
 Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands high on a ladder beside a plank desk, wiring up an old railway signal lamp that hangs from a steel beam; its round red lens is as big as a watermelon, dark and unlit. BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) holds the ladder. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands below, looking up, hands behind his back.
 Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
 Action:
 [00:00.0-00:00.8] Sonam twists a wire. The ladder creaks.
 [00:00.8-00:04.2] Victor explains the rule.
-[00:04.2-00:05.0] Sonam works on, one wire between his teeth.
-[00:05.0-00:07.2] Victor finishes. He does not raise his voice.
-[00:07.2-00:08.0] Boris looks from Victor to the lamp.
+[00:04.2-00:06.0] Sonam works on, one wire between his teeth.
 Dialogue:
 [00:00.8-00:04.2] VICTOR (laying out a protocol): "Every time Zero rewrites itself, Cynthia reads it first."
-[00:05.0-00:07.2] VICTOR (absolute): "If Cynthia says stop, we stop."
 SFX: ladder creaking, pliers twisting wire.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 10-02 · 6초
+### 10-02 · 4초 · 자리 A
 
-참조: 보리스, 빅터, 전구와 종
+만들 길이: 8초. 그림은 3초부터 7초까지 쓰고, 그 앞의 대사는 앞 컷 위에 깐다.
+
+참조: 빅터, 전구와 종, 책상
 
 ```text
-Camera: Handheld two-shot, 50mm lens, slightly low, from the far side of the desk, creeping closer.
-Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat), both hands on a wooden ladder, squints up at something large above the camera. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands beside him, following his gaze. Tiny green lights glow far behind them.
+Camera: Handheld close-up, 85mm lens, the rim of a big dark lamp blurred along the top of the frame.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands below the lamp with his hands behind his back, looking up.
 Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
 Action:
-[00:00.0-00:00.6] Boris tilts his head one way, then the other.
-[00:00.6-00:01.9] He asks, suspicious.
-[00:02.5-00:05.7] Victor answers, patient, still looking up.
-[00:05.7-00:06.0] Boris nods slowly.
+[00:00.0-00:00.3] He looks up at the lamp.
+[00:00.3-00:03.7] He explains the rule without a pause, like something decided long ago.
+[00:03.7-00:04.5] He lets it stand.
+[00:04.5-00:06.7] He finishes. He does not raise his voice.
+[00:06.7-00:08.0] He goes on looking up.
 Dialogue:
-[00:00.6-00:01.9] BORIS (suspicious): "And the watermelon?"
-[00:02.5-00:05.7] VICTOR (patient): "It lights when there is no time to read."
+[00:00.3-00:03.7] VICTOR (laying out a protocol): "Every time Zero rewrites itself, Cynthia reads it first."
+[00:04.5-00:06.7] VICTOR (absolute): "If Cynthia says stop, we stop."
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 10-03 · 3.5초 · 자리 C
+
+만들 길이: 8초. 그림은 앞의 3.5초만 쓰고, 대사는 6.2초까지 다음 컷 위에 깐다.
+
+참조: 보리스, 책상, 빅터
+
+```text
+Camera: Handheld medium shot, 50mm lens, from the far side of the desk.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) holds a wooden ladder with both hands and squints up at something above the camera.
+Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
+Action:
+[00:00.0-00:01.1] He tilts his head one way, then the other.
+[00:01.1-00:02.4] He asks, suspicious.
+[00:02.4-00:03.0] He waits.
+[00:03.0-00:06.2] Someone off-screen explains. He listens, still looking up.
+[00:06.2-00:08.0] He nods slowly.
+Dialogue:
+[00:01.1-00:02.4] BORIS (suspicious): "And the watermelon?"
+[00:03.0-00:06.2] VICTOR (off-screen, a low, dry male voice, patient): "It lights when there is no time to read."
 SFX: ladder creaking.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 10-03 · 6초
+### 10-04 · 3.25초
 
-참조: 빅터, 전구와 종
+만들 길이: 4초. 앞의 3.25초만 쓴다.
+
+참조: 전구와 종, 책상
+
+겹치는 대사: 10-03의 빅터 [00:00.0-00:02.7] "It lights when there is no time to read."
 
 ```text
-Camera: Handheld low close-up, 85mm lens, slowly closing in on Victor's left eye.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) looks up. The big dark round lens of an unlit lamp is reflected, tiny, in his unscarred left eye.
-Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
+Camera: Close-up, 85mm lens, from directly below, locked off.
+Scene: The round, deep-red glass lens of an old railway signal lamp, as big as a watermelon, dark and unlit, hanging from a steel beam. Three tiny upturned faces are reflected in the glass.
 Action:
-[00:00.0-00:01.2] He looks at the lamp.
-[00:01.2-00:04.6] He speaks, remembering someone. The scarred corner of his mouth moves a little.
-[00:04.6-00:06.0] He goes on looking.
-Dialogue:
-[00:01.2-00:04.6] VICTOR (remembering someone): "A friend told me to use a bigger red light."
+[00:00.0-00:04.0] The dark glass hangs still. The three tiny faces look up at it.
+No spoken words. Nobody on screen moves their lips.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 10-04 · 8초
+### 10-05 · 5.25초 · 자리 A
+
+만들 길이: 6초. 앞의 5.25초만 쓴다.
+
+참조: 빅터, 전구와 종
+
+```text
+Camera: Handheld close-up, 85mm lens, the rim of a big dark lamp blurred along the top of the frame. The camera closes in slowly on his left eye.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) looks up. The big dark round lens of an unlit lamp is reflected, tiny, in his unscarred left eye.
+Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
+Action:
+[00:00.0-00:00.95] He looks at the lamp.
+[00:00.95-00:04.35] He speaks, remembering someone. The scarred corner of his mouth moves a little.
+[00:04.35-00:06.0] He goes on looking.
+Dialogue:
+[00:00.95-00:04.35] VICTOR (remembering someone): "A friend told me to use a bigger red light."
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 10-06 · 4.75초 · 자리 B
+
+만들 길이: 6초. 앞의 4.75초만 쓴다.
 
 참조: 소남, 전구와 종
 
 ```text
-Camera: Handheld low-angle medium shot, 50mm lens, from the floor, the edge of the big dark lamp blurred on the right side of the frame.
+Camera: Handheld low-angle medium shot, 50mm lens, from the floor, looking up the ladder.
 Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands high on a ladder beside a big unlit railway signal lamp.
 Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
 Action:
-[00:00.0-00:00.9] He digs in his jacket pocket.
-[00:00.9-00:03.9] He dangles a dented brass yak bell by its leather strap and asks, hopeful.
-[00:03.9-00:04.4] The bell swings and clanks once, dully.
-[00:04.6-00:07.6] He makes his case, practical.
-[00:07.6-00:08.0] He raises his eyebrows, waiting.
+[00:00.0-00:01.0] He digs in his jacket pocket.
+[00:01.0-00:01.4] He pulls out a dented brass yak bell by its leather strap. It clanks once, dully.
+[00:01.4-00:04.4] He dangles it in the air and asks, hopeful.
+[00:04.4-00:06.0] He raises his eyebrows, waiting.
 Dialogue:
-[00:00.9-00:03.9] SONAM (helpful): "Want a bell with it? The kind yaks wear."
-[00:04.6-00:07.6] SONAM (practical): "Just a light, you could sleep right through it."
+[00:01.4-00:04.4] SONAM (helpful): "Want a bell with it? The kind yaks wear."
 SFX: one dull clank of a small brass bell.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 10-05 · 8초
+### 10-07 · 2.5초 · 자리 C
 
-참조: 빅터, 소남, 책상
+만들 길이: 4초. 그림은 앞의 2.5초만 쓰고, 대사는 3.35초까지 다음 컷 위에 깐다.
+
+참조: 보리스, 책상, 소남
 
 ```text
-Camera: Handheld medium shot, 50mm lens, starting on Victor and tilting up to Sonam half a beat after Sonam begins to speak.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands at the foot of a ladder. Above him on the ladder is SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket), a small brass bell in his hand.
+Camera: Handheld medium shot, 50mm lens, from the far side of the desk.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) holds a wooden ladder with both hands and squints up at something above the camera.
 Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
 Action:
-[00:00.0-00:00.8] Victor looks at the bell, not at Sonam.
-[00:00.8-00:02.2] He answers a little too quickly.
-[00:02.2-00:03.4] He looks away.
-[00:03.4-00:05.5] Sonam makes his case, reasonable.
-[00:05.5-00:08.0] Sonam waits, the bell turning on its strap.
+[00:00.0-00:00.35] He looks up at the man on the ladder.
+[00:00.35-00:03.35] The man above him, off-screen, makes his case. Boris nods: not a bad idea.
+[00:03.35-00:04.0] He looks across at the man beside him, off-screen.
 Dialogue:
-[00:00.8-00:02.2] VICTOR (too quick): "The light is enough."
-[00:03.4-00:05.5] SONAM (reasonable): "It's noise that wakes people up."
+[00:00.35-00:03.35] SONAM (off-screen, a bright, quick male voice, practical): "Just a light, you could sleep right through it."
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 10-06 · 4초
+### 10-08 · 3초 · 자리 A
+
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 빅터, 전구와 종
+
+겹치는 대사: 10-07의 소남 [00:00.0-00:00.85] "Just a light, you could sleep right through it."
+
+```text
+Camera: Handheld close-up, 85mm lens, the rim of a big dark lamp blurred along the top of the frame.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands below the lamp, looking up at something small off-screen and at nothing else.
+Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
+Action:
+[00:00.0-00:01.05] He does not take his eyes off it.
+[00:01.05-00:02.45] He answers a little too quickly.
+[00:02.45-00:04.0] He is still looking at it.
+Dialogue:
+[00:01.05-00:02.45] VICTOR (too quick): "The light is enough."
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 10-09 · 3.25초 · 자리 B
+
+만들 길이: 4초. 앞의 3.25초만 쓴다.
+
+참조: 소남, 전구와 종
+
+```text
+Camera: Handheld low-angle medium shot, 50mm lens, from the floor, looking up the ladder.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands high on a ladder beside a big unlit railway signal lamp, a small dented brass bell hanging from his fingers by its leather strap.
+Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
+Action:
+[00:00.0-00:00.65] He looks down, surprised.
+[00:00.65-00:02.75] He makes his case, reasonable.
+[00:02.75-00:04.0] He waits, the bell turning on its strap.
+Dialogue:
+[00:00.65-00:02.75] SONAM (reasonable): "It's noise that wakes people up."
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 10-10 · 3초 · 자리 A
+
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 빅터, 전구와 종
+
+```text
+Camera: Handheld close-up, 85mm lens, the rim of a big dark lamp blurred along the top of the frame. The camera is almost still.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands below the lamp, looking up at something small off-screen.
+Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
+Action:
+[00:00.0-00:01.5] He does not answer. His eyes do not move.
+[00:01.5-00:04.0] His jaw is tight.
+No spoken words.
+SFX: the hum of the fans sinking away.
+Ambient noise: low hum of cooling fans.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 10-11 · 4초
 
 ```text
 Camera: Handheld extreme close-up, 50mm lens, barely moving.
@@ -1551,23 +2603,63 @@ Style: photorealistic memory fragment, soft faded 16mm film grain, very shallow 
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 10-07 · 8초
+### 10-12 · 3.5초 · 자리 A
 
-참조: 빅터, 소남, 책상
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 빅터, 전구와 종
 
 ```text
-Camera: Handheld medium shot, 50mm lens, Victor's face low in the frame, Sonam soft above him on the ladder.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands at the foot of a ladder, looking at nothing. Above him on the ladder stands SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket), a small brass bell in his hand.
+Camera: Handheld close-up, 85mm lens, the rim of a big dark lamp blurred along the top of the frame.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands below the lamp, looking at nothing.
 Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
 Action:
-[00:00.0-00:01.0] Victor's jaw is tight.
+[00:00.0-00:01.0] He comes back from somewhere far away. His jaw is tight.
 [00:01.0-00:02.7] He speaks, very low and final.
-[00:02.7-00:05.0] Focus slides up to Sonam, who studies him for a moment.
-[00:05.0-00:06.0] Sonam shrugs.
-[00:06.0-00:07.0] He drops the bell back into his jacket pocket. It clinks.
+[00:02.7-00:04.0] He gives no reason.
 Dialogue:
 [00:01.0-00:02.7] VICTOR (final, almost a plea): "The light is enough."
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 10-13 · 2.5초 · 자리 B
+
+만들 길이: 4초. 앞의 2.5초만 쓴다.
+
+참조: 소남, 전구와 종
+
+```text
+Camera: Handheld low-angle medium shot, 50mm lens, from the floor, looking up the ladder.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands high on a ladder beside a big unlit railway signal lamp, a small dented brass bell hanging from his fingers by its leather strap.
+Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
+Action:
+[00:00.0-00:01.0] He studies the man below him for a moment.
+[00:01.0-00:01.5] He shrugs.
+[00:01.5-00:02.5] He drops the bell back into his jacket pocket. It clinks.
+[00:02.5-00:04.0] He picks up his pliers.
+No spoken words.
 SFX: a brass bell clinking into a pocket.
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 10-14 · 2초 · 자리 D
+
+만들 길이: 4초. 앞의 2초만 쓴다.
+
+참조: 소남, 보리스, 빅터, 책상, 전구와 종
+
+```text
+Camera: Handheld wide shot, 35mm lens, side-on from across the floor. The camera stays on the lamp after the people have turned away.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands high on a ladder beside a plank desk, wiring up an old railway signal lamp that hangs from a steel beam; its round red lens is as big as a watermelon, dark and unlit. BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) holds the ladder. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands below, looking up, hands behind his back.
+Setting: a plank desk at the end of a steel warehouse aisle, an old beige printer, a neat stack of printed paper, tall racks of tiny green lights behind.
+Action:
+[00:00.0-00:01.0] All three go back to what they were doing. Victor turns to the desk.
+[00:01.0-00:04.0] The unlit lamp hangs over their heads.
+No spoken words.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
@@ -1634,32 +2726,72 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 11-04 · 8초
+### 11-04 · 3.5초
 
-참조: 보리스, 빅터, 책상
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 보리스, 책상
 
 ```text
-Camera: Handheld medium-wide shot, 35mm lens, from beside the desk. The camera watches Boris wade in and turns to Victor only after he has answered.
-Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) wades through knee-deep printed paper with a steaming bowl of soup in both hands. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits hollow-eyed at a plank desk, reading.
+Camera: Handheld medium-wide shot, 35mm lens, from beside the desk, watching Boris wade in.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) wades through knee-deep printed paper with a steaming bowl of soup in both hands.
 Setting: a plank desk in a steel warehouse, an old beige printer, one oil lamp, the floor buried knee-deep in printed paper.
 Action:
-[00:00.0-00:01.2] Boris pushes through the paper.
-[00:01.2-00:02.9] He asks, gentle for once, and stops beside the desk.
-[00:03.8-00:05.3] Victor answers without raising his eyes.
-[00:05.3-00:06.0] Boris sets the bowl down on the paper.
-[00:06.0-00:07.2] He asks again, carefully.
-[00:07.2-00:08.0] Victor's finger stops on the line.
+[00:00.0-00:01.2] He pushes through the paper.
+[00:01.2-00:02.9] He asks, gentle for once.
+[00:02.9-00:04.0] He stops beside the desk.
 Dialogue:
 [00:01.2-00:02.9] BORIS (gentle for once): "How far have you read?"
-[00:03.8-00:05.3] VICTOR (still reading): "November twentieth."
-[00:06.0-00:07.2] BORIS (careful): "And what's today?"
 SFX: legs pushing through deep paper.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 11-05 · 6초
+### 11-05 · 2.25초
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 빅터, 책상
+
+```text
+Camera: Handheld medium close-up, 50mm lens. Beside Victor an old printer works on, out of focus.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat), hollow-eyed, sits at a plank desk, reading a printed page.
+Setting: a plank desk in a steel warehouse, an old beige printer, one oil lamp, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:00.3] He reads.
+[00:00.3-00:01.8] He answers without raising his eyes.
+[00:01.8-00:04.0] His finger moves on to the next line.
+Dialogue:
+[00:00.3-00:01.8] VICTOR (still reading): "November twentieth."
+SFX: the printer going on and on.
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 11-06 · 2.25초
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 보리스, 책상
+
+```text
+Camera: Handheld close-up, 85mm lens, going down with the bowl and coming back up to Boris's face late.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) bends down beside a plank desk with a steaming bowl of soup in both hands.
+Setting: a plank desk in a steel warehouse, an old beige printer, one oil lamp, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:00.25] He sets the bowl down on the paper.
+[00:00.25-00:01.45] He asks, carefully. The camera comes up to his face.
+[00:01.45-00:04.0] He looks at the man behind the desk and waits.
+Dialogue:
+[00:00.25-00:01.45] BORIS (careful): "And what's today?"
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 11-07 · 6초
 
 참조: 빅터, 책상
 
@@ -1824,6 +2956,8 @@ No music, no narration, no subtitles, no captions, no titles.
 
 참조: 보리스, 소남, 난롯가
 
+겹치는 대사: 13-01의 빅터 [00:00.0-00:01.4] "The lake is coming down. Fifteen minutes."
+
 ```text
 Camera: Handheld medium shot, 35mm lens, whipping from the lower bunk up to the upper one.
 Scene: A plank bunk bed in a dark room, deep red light falling across it from a doorway. BORIS (huge man in his mid-60s, full gray beard, long wool nightshirt) lies in the lower bunk and SONAM (wiry Himalayan man, 37, black hair standing on end, long wool underwear) in the upper one, both under heavy blankets.
@@ -1864,6 +2998,8 @@ No music, no narration, no subtitles, no captions, no titles.
 만들 길이: 4초. 앞의 3초만 쓴다.
 
 참조: 보리스, 빅터, 골짜기와 창고
+
+겹치는 대사: 13-03의 소남 [00:00.0-00:00.75] "I'll empty the river! Give the water somewhere to go!"
 
 ```text
 Camera: Handheld medium two-shot, 35mm lens, off-angle, swinging from the shouting man to the door as it tears free.
@@ -1910,7 +3046,7 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ```text
 Camera: Handheld shot, 28mm lens, whipping round after Sonam and losing him for a moment.
-Scene: Inside a tiny stone power station at night, one bare bulb swinging from the ceiling, a green turbine, a big iron lever at the back.
+Scene: Inside a tiny stone power station at night, one bare bulb swinging from the ceiling, a green turbine, a rusty iron floodgate lever as tall as a man at the back.
 Action:
 [00:00.0-00:00.4] SONAM (wiry Himalayan man, 37, long wool underwear, unlaced boots, white hard hat covered in cartoon stickers) bursts in through the door.
 [00:00.4-00:01.4] He skids across the wet floor past the turbine.
@@ -1968,7 +3104,7 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ```text
 Camera: Handheld close shot, 50mm lens, past the cold curve of the turbine blurred on one side.
-Scene: SONAM (wiry Himalayan man, 37, long wool underwear, unlaced boots, white hard hat covered in cartoon stickers) hangs his whole weight on a big iron lever in a tiny stone power station, one bare bulb swinging above him.
+Scene: SONAM (wiry Himalayan man, 37, long wool underwear, unlaced boots, white hard hat covered in cartoon stickers) hangs his whole weight on a rusty iron floodgate lever as tall as a man in a tiny stone power station, one bare bulb swinging above him.
 Action:
 [00:00.0-00:00.8] The lever does not move.
 [00:00.8-00:02.0] It grinds down a hand's width, then all the way.
@@ -2051,7 +3187,7 @@ Action:
 [00:00.0-00:03.5] Windows light up one after another from the top of the hill downward.
 [00:01.5-00:04.0] Tiny figures begin to spill into the lanes. The three houses at the river stay dark.
 Dialogue:
-[00:00.4-00:03.4] BORIS (off-screen, bellowing, echoing across the valley): "Up! Everybody up! Get up the hill!"
+[00:00.4-00:03.4] BORIS (off-screen, a huge, gravelly male voice, bellowing, echoing across the valley): "Up! Everybody up! Get up the hill!"
 SFX: pots clanging and echoing, doors banging open, dogs barking.
 Ambient noise: night wind over snow.
 Style: photorealistic cinematic drama, moonlight on snow, deep blue-black shadows, small warm window lights, fine 35mm film grain, 24 fps.
@@ -2228,7 +3364,7 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ```text
 Camera: Handheld medium close-up, 50mm lens, close and unsteady.
-Scene: SONAM (wiry Himalayan man, 37, long wool underwear, unlaced boots, white hard hat covered in cartoon stickers) kneels alone on the wet floor of a tiny stone power station, holding a big iron lever down with both arms.
+Scene: SONAM (wiry Himalayan man, 37, long wool underwear, unlaced boots, white hard hat covered in cartoon stickers) kneels alone on the wet floor of a tiny stone power station, holding a tall, rusty iron floodgate lever down with both arms.
 Action:
 [00:00.0-00:00.5] He holds on, shaking with the effort.
 [00:00.5-00:01.25] He turns his head toward the small dark window.
@@ -2793,247 +3929,492 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ## 17씬. 지팡이
 
-### 17-01 · 6초
+### 17-01 · 3초 · 자리 D
 
-참조: 하다드, 책상, 전구와 종
+만들 길이: 6초. 그림은 앞의 3초만 쓰고, 대사는 4.4초까지 다음 컷 위에 깐다.
+
+참조: 하다드, 빅터, 책상, 전구와 종
 
 ```text
-Camera: Handheld low medium shot, 28mm lens, from the paper, the big dark lamp looming in the upper part of the frame.
-Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands knee-deep in printed paper in front of a plank desk, furious. A big unlit railway signal lamp hangs above the desk.
+Camera: Handheld low-angle shot, 28mm lens, from the level of the paper on the floor.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands knee-deep in printed paper in front of a plank desk, furious. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands behind the desk. A big unlit railway signal lamp hangs above it.
 Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
 Action:
 [00:00.0-00:00.8] Haddad stabs a finger up at the lamp.
 [00:00.8-00:02.0] Haddad shouts.
-[00:02.0-00:02.6] The shout echoes off the steel.
-[00:02.6-00:04.6] Haddad shouts again, the arm still up.
-[00:04.6-00:06.0] The arm drops. Paper scatters underfoot.
+[00:02.0-00:02.4] The shout echoes off the steel.
+[00:02.4-00:04.4] Haddad shouts again, the arm still up.
+[00:04.4-00:06.0] The arm drops.
 Dialogue:
 [00:00.8-00:02.0] HADDAD (furious): "Hang a bell!"
-[00:02.6-00:04.6] HADDAD (furious): "That's all you have to do!"
-SFX: paper scattering underfoot.
+[00:02.4-00:04.4] HADDAD (furious): "That's all you have to do!"
+SFX: paper scattering underfoot, an echo off steel walls.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-02 · 8초
+### 17-02 · 5초 · 자리 B
 
-참조: 빅터, 책상
+만들 길이: 6초. 앞의 5초만 쓴다.
+
+참조: 빅터, 책상, 하다드
+
+겹치는 대사: 17-01의 하다드 [00:00.0-00:01.4] "That's all you have to do!"
 
 ```text
-Camera: Handheld medium shot, 50mm lens, over the lamp flame blurred at the bottom of the frame. The camera rises with the sheet of paper, a little late.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat), hollow-eyed, stands knee-deep in printed paper behind a plank desk. Out of focus behind him an old printer keeps pushing out more.
+Camera: Handheld medium close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat), hollow-eyed, stands behind a plank desk. A person in a quilted vest stands in the near foreground with one shoulder to the camera.
 Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
 Action:
-[00:00.0-00:00.8] He picks a single sheet out of the paper around him.
-[00:00.8-00:02.8] He holds it up and explains, patient.
-[00:03.5-00:07.4] He goes on, eyes on the sheet.
-[00:07.4-00:08.0] Behind him the next sheet drops.
+[00:00.0-00:01.4] He takes the shouting without moving.
+[00:01.4-00:02.7] He waits until the echo has died away.
+[00:02.7-00:04.7] He answers, patient.
+[00:04.7-00:06.0] His eyes go to the printer.
 Dialogue:
-[00:00.8-00:02.8] VICTOR (patient): "A bell rings for one thing."
-[00:03.5-00:07.4] VICTOR (patient): "Zero sees ten thousand a night. I read one of them."
-SFX: printer clattering without pause.
+[00:02.7-00:04.7] VICTOR (patient): "A bell rings for one thing."
+SFX: an echo dying away between steel walls.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-03 · 8초
+### 17-03 · 2초
 
-참조: 빅터, 책상
+만들 길이: 4초. 앞의 2초만 쓴다.
+
+참조: 책상
+
+겹치는 대사: 17-04의 빅터 [00:00.1-00:02.0] "Zero sees ten thousand a night. I read one of them."
 
 ```text
-Camera: Handheld medium close-up, 85mm lens, slowly closing in.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands in a sea of printed paper and looks down over it as if it were a crowd of people.
-Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
+Camera: Close-up, 50mm lens, locked off. The camera does not move.
+Scene: An old beige industrial printer on a wooden box, printed paper heaped around it.
 Action:
-[00:00.0-00:00.6] His eyes move from sheet to sheet.
-[00:00.6-00:04.6] He speaks, level.
-[00:05.1-00:07.6] He speaks again, just as level.
-[00:07.6-00:08.0] He still has not looked up.
-Dialogue:
-[00:00.6-00:04.6] VICTOR (level): "The other nine thousand, nine hundred and ninety-nine have people in them."
-[00:05.1-00:07.6] VICTOR (level): "They die because I read too slowly."
+[00:00.0-00:01.6] It clatters and pushes out the next sheet.
+[00:01.6-00:04.0] The sheet drops onto the heap. Another one is already coming.
+No spoken words. Nobody on screen moves their lips.
 SFX: printer clattering.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-04 · 8초
+### 17-04 · 2.5초 · 자리 B
+
+만들 길이: 6초. 그림은 2.2초부터 4.7초까지 쓰고, 그 앞의 대사는 앞 컷 위에 깐다.
+
+참조: 빅터, 책상, 하다드
+
+```text
+Camera: Handheld medium close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest. The camera rises with the sheet of paper, a little late.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat), hollow-eyed, stands behind a plank desk. A person in a quilted vest stands in the near foreground with one shoulder to the camera.
+Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:00.3] He looks down at the paper around him.
+[00:00.3-00:04.2] He explains, patient.
+[00:02.4-00:03.4] He picks up a single sheet and holds it in front of him.
+[00:04.2-00:06.0] He looks at the sheet.
+Dialogue:
+[00:00.3-00:04.2] VICTOR (patient): "Zero sees ten thousand a night. I read one of them."
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17-05 · 3초 · 자리 D
+
+만들 길이: 6초. 그림은 앞의 3초만 쓰고, 대사는 4.1초까지 다음 컷 위에 깐다.
+
+참조: 빅터, 책상, 하다드
+
+```text
+Camera: Handheld low-angle shot, 28mm lens, from the level of the paper on the floor.
+Scene: Printed paper, knee-deep, runs from wall to wall down the whole length of a dim warehouse aisle. VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands in it, looking down over it as if it were a crowd of people. A gray-haired person in a quilted vest stands facing him.
+Action:
+[00:00.1-00:04.1] He speaks, level, his eyes moving from sheet to sheet.
+[00:04.1-00:06.0] One sheet slides down the heap.
+Dialogue:
+[00:00.1-00:04.1] VICTOR (level): "The other nine thousand, nine hundred and ninety-nine have people in them."
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17-06 · 3초 · 자리 A
+
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 하다드, 책상
+
+겹치는 대사: 17-05의 빅터 [00:00.0-00:01.1] "The other nine thousand, nine hundred and ninety-nine have people in them."
+
+겹치는 대사: 17-07의 빅터 [00:01.5-00:03.0] "They die because I read too slowly."
+
+```text
+Camera: Handheld medium close-up, 85mm lens, off-angle from the other side of the desk.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands knee-deep in printed paper in front of a plank desk, an unlit cigarette between two nicotine-stained fingers.
+Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:01.4] Haddad listens, jaw set.
+[00:01.4-00:03.0] Both eyes go down, unwillingly, to the paper underfoot.
+[00:03.0-00:04.0] Haddad shifts one boot off a sheet.
+No spoken words. Nobody on screen moves their lips.
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17-07 · 1.5초 · 자리 B
+
+만들 길이: 4초. 그림은 1.8초부터 3.3초까지 쓰고, 그 앞의 대사는 앞 컷 위에 깐다.
+
+참조: 빅터, 책상, 하다드
+
+```text
+Camera: Handheld medium close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat), hollow-eyed, stands behind a plank desk. A person in a quilted vest stands in the near foreground with one shoulder to the camera.
+Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:00.3] He does not look up.
+[00:00.3-00:02.8] He speaks, perfectly level.
+[00:02.8-00:04.0] His face does not change.
+Dialogue:
+[00:00.3-00:02.8] VICTOR (level): "They die because I read too slowly."
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17-08 · 4.75초 · 자리 A
+
+만들 길이: 8초. 그림은 앞의 4.75초만 쓰고, 대사는 6.8초까지 다음 컷 위에 깐다.
 
 참조: 하다드, 책상
 
 ```text
-Camera: Handheld medium close-up, 50mm lens, giving ground as Haddad comes closer.
-Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands knee-deep in printed paper, an unlit cigarette between two nicotine-stained fingers.
+Camera: Handheld medium close-up, 85mm lens, off-angle from the other side of the desk. The camera gives ground as Haddad comes closer.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands knee-deep in printed paper in front of a plank desk, an unlit cigarette between two nicotine-stained fingers.
 Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
 Action:
-[00:00.0-00:00.6] Haddad takes a step forward through the paper.
-[00:00.6-00:04.4] Haddad counts on the fingers of the same hand, sharp.
-[00:04.4-00:05.1] The hand opens.
-[00:05.1-00:07.4] Haddad speaks more softly.
+[00:00.0-00:00.3] Haddad takes a step forward through the paper.
+[00:00.3-00:04.1] Haddad counts on the fingers of the same hand, sharp.
+[00:04.1-00:04.5] The hand opens.
+[00:04.5-00:06.8] Haddad speaks more softly.
+[00:06.8-00:08.0] Haddad waits for it to sink in.
 Dialogue:
-[00:00.6-00:04.4] HADDAD (sharp): "The lake killed them. War does it. Hunger does it."
-[00:05.1-00:07.4] HADDAD (softer): "Not you, reading slowly."
+[00:00.3-00:04.1] HADDAD (sharp): "The lake killed them. War does it. Hunger does it."
+[00:04.5-00:06.8] HADDAD (softer): "Not you, reading slowly."
 SFX: paper crumpling underfoot.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-05 · 6초
+### 17-09 · 7.25초 · 자리 B
 
-참조: 빅터, 책상
+만들 길이: 8초. 앞의 7.25초만 쓴다.
+
+참조: 빅터, 책상, 하다드
+
+겹치는 대사: 17-08의 하다드 [00:00.0-00:02.05] "Not you, reading slowly."
 
 ```text
-Camera: Handheld close-up, 85mm lens, almost still.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands completely still, looking at the person across the desk.
+Camera: Handheld medium close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest. The camera is almost still.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat), hollow-eyed, stands completely still behind a plank desk. A person in a quilted vest stands in the near foreground with one shoulder to the camera.
 Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
 Action:
-[00:00.0-00:01.4] The printer behind him stops.
-[00:01.4-00:04.4] He answers as if stating a law of physics.
-[00:04.4-00:06.0] He does not even shake his head.
+[00:00.0-00:02.05] He listens.
+[00:02.05-00:03.2] The printer behind him stops.
+[00:03.2-00:03.85] He does not even shake his head.
+[00:03.85-00:06.85] He answers as if stating a law of physics.
+[00:06.85-00:08.0] He has nothing to add.
 Dialogue:
-[00:01.4-00:04.4] VICTOR (certain): "If I could have stopped it, I killed them."
+[00:03.85-00:06.85] VICTOR (certain): "If I could have stopped it, I killed them."
 SFX: an old printer clattering, then stopping.
 Ambient noise: low hum of cooling fans.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-06 · 8초
+### 17-10 · 4.5초 · 자리 A
+
+만들 길이: 8초. 그림은 앞의 4.5초만 쓰고, 대사는 6.3초까지 다음 컷 위에 깐다.
 
 참조: 하다드, 책상
 
 ```text
-Camera: Handheld medium close-up, 85mm lens, off-angle from across the desk. The camera drops to the lighter and comes back up when it does not light anything.
+Camera: Handheld medium close-up, 85mm lens, off-angle from the other side of the desk.
 Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands in front of a desk, an unlit cigarette between the lips, a lighter in one hand.
 Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
 Action:
-[00:00.0-00:00.8] Haddad strikes the lighter.
-[00:00.8-00:04.5] Haddad speaks over the small flame, dry and tired.
-[00:04.5-00:06.0] Haddad looks at the flame and thinks better of it.
-[00:06.0-00:06.4] The lid clicks shut.
-[00:06.4-00:08.0] Haddad takes the cigarette out of the mouth.
+[00:00.0-00:01.2] Haddad strikes the lighter and lifts the flame.
+[00:01.2-00:02.6] Haddad looks at the small flame and thinks better of it.
+[00:02.6-00:06.3] Haddad takes the cigarette out of the mouth and speaks, dry and tired.
+[00:06.3-00:08.0] The flame is still burning.
 Dialogue:
-[00:00.8-00:04.5] HADDAD (dry, tired): "If every doctor thought like that, the hospitals would be empty."
-SFX: lighter striking, then its lid clicking shut.
+[00:02.6-00:06.3] HADDAD (dry, tired): "If every doctor thought like that, the hospitals would be empty."
+SFX: lighter striking.
 Ambient noise: low hum of cooling fans.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-07 · 6초
+### 17-11 · 2.5초
 
-참조: 하다드, 빅터, 책상
+만들 길이: 4초. 앞의 2.5초만 쓴다.
+
+참조: 하다드
+
+겹치는 대사: 17-10의 하다드 [00:00.0-00:01.8] "If every doctor thought like that, the hospitals would be empty."
 
 ```text
-Camera: Handheld medium two-shot in profile, 50mm lens, from the side, a big unlit railway signal lamp hanging between the two at the top of the frame.
+Camera: Handheld extreme close-up, 85mm lens, coming down with the hand a little late.
+Scene: A lean, nicotine-stained hand holds a burning lighter, an unlit cigarette caught between two fingers.
+Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:01.3] The small flame burns.
+[00:01.3-00:01.7] The thumb snaps the lid shut.
+[00:01.7-00:04.0] The cigarette is still unlit.
+No spoken words. Nobody on screen moves their lips.
+SFX: a lighter lid clicking shut.
+Ambient noise: low hum of cooling fans.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17-12 · 4.5초 · 자리 C
+
+만들 길이: 8초. 그림은 앞의 4.5초만 쓰고, 대사는 6.8초까지 다음 컷 위에 깐다.
+
+참조: 하다드, 빅터, 책상, 전구와 종
+
+```text
+Camera: Handheld two-shot in profile, 50mm lens, from the side, a big unlit railway signal lamp hanging between the two at the top of the frame.
 Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) and VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) face each other across a plank desk in a sea of printed paper.
 Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
 Action:
-[00:00.0-00:00.6] Haddad taps one temple with two fingers.
-[00:00.6-00:05.0] Haddad asks, incredulous.
-[00:05.0-00:06.0] Behind them an old printer starts up. Victor does not deny it.
+[00:00.0-00:01.4] Neither of them speaks. Behind them an old printer starts up.
+[00:01.4-00:02.4] Haddad taps one temple with two fingers.
+[00:02.4-00:06.8] Haddad asks, incredulous.
+[00:06.8-00:08.0] Victor does not deny it.
 Dialogue:
-[00:00.6-00:05.0] HADDAD (incredulous): "So I'm to open a healthy head and plug it into a machine."
+[00:02.4-00:06.8] HADDAD (incredulous): "So I'm to open a healthy head and plug it into a machine."
 SFX: an old printer starting up.
 Ambient noise: low hum of cooling fans.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-08 · 8초
+### 17-13 · 6.5초 · 자리 B
 
-참조: 빅터, 책상
+만들 길이: 8초. 그림은 앞의 6.5초만 쓰고, 대사는 7.3초까지 다음 컷 위에 깐다.
+
+참조: 빅터, 책상, 하다드
+
+겹치는 대사: 17-12의 하다드 [00:00.0-00:02.3] "So I'm to open a healthy head and plug it into a machine."
 
 ```text
 Camera: Handheld medium close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest. When Victor leans in, the camera gives him room half a beat late.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands behind a plank desk, something close to hope in his unscarred left eye. A person in a quilted vest stands in the near foreground with one shoulder to the camera.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat), hollow-eyed, stands behind a plank desk. A person in a quilted vest stands in the near foreground with one shoulder to the camera.
 Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
 Action:
-[00:00.0-00:00.5] He leans forward over the desk.
-[00:00.5-00:03.3] He speaks with contained urgency.
-[00:03.7-00:05.0] He reasons it out.
-[00:05.3-00:07.6] He presses the point, one hand open.
-[00:07.6-00:08.0] He waits.
+[00:00.0-00:02.3] He listens. It was meant as mockery, but a light comes into his unscarred left eye.
+[00:02.3-00:02.8] He leans forward over the desk.
+[00:02.8-00:05.6] He speaks with contained urgency. It is close to hope.
+[00:06.0-00:07.3] He reasons it out.
+[00:07.3-00:08.0] He waits.
 Dialogue:
-[00:00.5-00:03.3] VICTOR (contained urgency): "I would not read. I would simply know."
-[00:03.7-00:05.0] VICTOR (reasoning): "It already exists."
-[00:05.3-00:07.6] VICTOR (reasoning): "Paralyzed people write with it."
+[00:02.8-00:05.6] VICTOR (contained urgency): "I would not read. I would simply know."
+[00:06.0-00:07.3] VICTOR (reasoning): "It already exists."
 SFX: printer in short bursts.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-09 · 8초
+### 17-14 · 2.25초 · 자리 A
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
 
 참조: 하다드, 책상
 
+겹치는 대사: 17-13의 빅터 [00:00.0-00:00.8] "It already exists."
+
+겹치는 대사: 17-15의 빅터 [00:01.2-00:02.25] "Paralyzed people write with it."
+
 ```text
-Camera: Handheld close-up, 85mm lens, off-angle from across the desk. The camera holds its ground.
-Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands in lamplight and does not give an inch.
+Camera: Handheld medium close-up, 85mm lens, off-angle from the other side of the desk.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands knee-deep in printed paper in front of a plank desk, an unlit cigarette between two nicotine-stained fingers.
 Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
 Action:
-[00:00.6-00:03.4] Haddad speaks, firm.
-[00:03.4-00:04.2] A pause.
-[00:04.2-00:07.4] Haddad speaks slowly, so that every word lands.
-[00:07.4-00:08.0] Haddad does not blink.
-Dialogue:
-[00:00.6-00:03.4] HADDAD (firm): "That's a crutch, for people who need one."
-[00:04.2-00:07.4] HADDAD (slow, absolute): "No doctor nails a crutch to a healthy leg."
+[00:00.0-00:01.0] Haddad is already saying no with a slow shake of the head.
+[00:01.0-00:04.0] The head goes on shaking.
+No spoken words. Nobody on screen moves their lips.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-10 · 6초
+### 17-15 · 1.75초 · 자리 B
 
-참조: 하다드, 빅터, 책상
+만들 길이: 4초. 그림은 1.35초부터 3.1초까지 쓰고, 그 앞의 대사는 앞 컷 위에 깐다.
+
+참조: 빅터, 책상, 하다드
+
+겹치는 대사: 17-16의 하다드 [00:02.8-00:03.1] "That's a crutch, for people who need one."
 
 ```text
-Camera: Handheld tight two-shot in profile, 85mm lens. The camera is almost still.
-Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) and VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) lean toward each other over a plank desk, their profiles edged with lamplight.
+Camera: Handheld medium close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat), hollow-eyed, stands behind a plank desk. A person in a quilted vest stands in the near foreground with one shoulder to the camera.
 Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
 Action:
-[00:00.0-00:01.2] Haddad looks him straight in the eye.
-[00:01.2-00:02.4] Haddad asks as if ticking a box.
-[00:02.8-00:03.7] Victor answers at once, too fast.
-[00:03.7-00:06.0] Haddad goes on looking at him.
+[00:00.0-00:00.3] He holds out one open hand.
+[00:00.3-00:02.6] He presses the point, the hand still open.
+[00:02.6-00:04.0] He is cut off. His mouth stays a little open.
 Dialogue:
-[00:01.2-00:02.4] HADDAD (routine, matter-of-fact): "Are you afraid?"
-[00:02.8-00:03.7] VICTOR (too fast): "No."
+[00:00.3-00:02.6] VICTOR (reasoning): "Paralyzed people write with it."
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17-16 · 5.25초 · 자리 A
+
+만들 길이: 8초. 그림은 0.6초부터 5.85초까지 쓰고, 그 앞뒤의 대사는 앞뒤 컷 위에 깐다.
+
+참조: 하다드, 책상
+
+```text
+Camera: Handheld medium close-up, 85mm lens, off-angle from the other side of the desk. This time the camera holds its ground.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands knee-deep in printed paper in front of a plank desk, an unlit cigarette between two nicotine-stained fingers.
+Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:00.3] Haddad raises a hand to stop him.
+[00:00.3-00:03.1] Haddad cuts in, firm.
+[00:03.1-00:03.9] A pause.
+[00:03.9-00:07.1] Haddad speaks slowly, so that every word lands.
+[00:07.1-00:08.0] Haddad does not blink.
+Dialogue:
+[00:00.3-00:03.1] HADDAD (firm): "That's a crutch, for people who need one."
+[00:03.9-00:07.1] HADDAD (slow, absolute): "No doctor nails a crutch to a healthy leg."
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17-17 · 2.75초 · 자리 B
+
+만들 길이: 4초. 앞의 2.75초만 쓴다.
+
+참조: 빅터, 책상, 하다드
+
+겹치는 대사: 17-16의 하다드 [00:00.0-00:01.25] "No doctor nails a crutch to a healthy leg."
+
+```text
+Camera: Handheld medium close-up, 85mm lens, off-angle past the blurred shoulder of a person in a quilted vest.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat), hollow-eyed, stands behind a plank desk. A person in a quilted vest stands in the near foreground with one shoulder to the camera.
+Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:01.25] He takes every word without looking away.
+[00:01.25-00:04.0] His open hand sinks to the desk.
+No spoken words. Nobody on screen moves their lips.
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17-18 · 6.5초 · 자리 C
+
+만들 길이: 8초. 앞의 6.5초만 쓴다.
+
+참조: 하다드, 빅터, 책상, 전구와 종
+
+```text
+Camera: Handheld two-shot in profile, 50mm lens, from the side, a big unlit railway signal lamp hanging between the two at the top of the frame. The camera is almost still.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) and VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) face each other across a plank desk in a sea of printed paper, their profiles edged with lamplight.
+Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:02.6] The printer stops. Haddad looks him straight in the eye.
+[00:02.6-00:03.8] Haddad asks in the tone of someone filling in a form.
+[00:03.9-00:04.8] Victor answers at once, too fast.
+[00:04.8-00:08.0] Haddad goes on looking at him.
+Dialogue:
+[00:02.6-00:03.8] HADDAD (routine, matter-of-fact): "Are you afraid?"
+[00:03.9-00:04.8] VICTOR (too fast): "No."
+SFX: an old printer stopping.
 Ambient noise: almost silent, cooling fans very faint.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-11 · 8초
+### 17-19 · 6초 · 자리 A
 
 참조: 하다드, 책상
 
 ```text
-Camera: Handheld medium close-up, 50mm lens. Haddad turns to leave before the camera is ready, and it catches up in time for the last sentence.
+Camera: Handheld medium close-up, 85mm lens, off-angle from the other side of the desk.
 Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands in front of a desk, holding an unlit cigarette and a worn silver cigarette case.
 Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
 Action:
-[00:00.0-00:01.2] Haddad puts the cigarette back into the case and snaps it shut.
-[00:01.4-00:03.0] Haddad speaks, flat.
-[00:03.0-00:03.8] Haddad turns away and takes two steps through the paper.
-[00:04.0-00:07.2] Haddad stops and speaks over one shoulder.
-[00:07.2-00:08.0] Haddad walks out of the frame.
+[00:00.0-00:02.2] Haddad looks at the man across the desk for a long time.
+[00:02.2-00:03.4] Haddad puts the cigarette back into the case.
+[00:03.4-00:03.8] The case snaps shut.
+[00:03.9-00:05.5] Haddad speaks, flat.
+[00:05.5-00:06.0] There is nothing left to discuss.
 Dialogue:
-[00:01.4-00:03.0] HADDAD (flat): "Then I won't do it."
-[00:04.0-00:07.2] HADDAD (over the shoulder): "Nobody who isn't afraid gets on my table."
+[00:03.9-00:05.5] HADDAD (flat): "Then I won't do it."
 SFX: silver cigarette case snapping shut.
+Ambient noise: almost silent, cooling fans very faint.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17-20 · 2.75초
+
+만들 길이: 4초. 그림은 앞의 2.75초만 쓰고, 대사는 3.7초까지 다음 컷 위에 깐다.
+
+참조: 하다드, 책상
+
+```text
+Camera: Handheld medium shot, 50mm lens. Haddad turns to leave before the camera is ready, and it barely keeps up with the back of the quilted vest.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) stands knee-deep in printed paper in front of a desk, already half turned away.
+Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:00.5] Haddad turns and starts wading off through the paper.
+[00:00.5-00:03.7] Haddad speaks over one shoulder without stopping.
+[00:03.7-00:04.0] Haddad walks out of the frame.
+Dialogue:
+[00:00.5-00:03.7] HADDAD (over the shoulder): "Nobody who isn't afraid gets on my table."
+SFX: legs pushing through deep paper.
 Ambient noise: low hum of cooling fans, an old printer working in short bursts.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 17-12 · 6초
+### 17-21 · 2.75초 · 자리 B
+
+만들 길이: 4초. 앞의 2.75초만 쓴다.
+
+참조: 빅터, 책상
+
+겹치는 대사: 17-20의 하다드 [00:00.0-00:00.95] "Nobody who isn't afraid gets on my table."
+
+```text
+Camera: Handheld medium close-up, 85mm lens, off-angle. The shoulder that blurred the foreground is gone, and the space in front of the desk is empty.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) stands alone behind a plank desk in a sea of printed paper.
+Setting: a dim steel warehouse by day, a plank desk, an old beige printer, the floor buried knee-deep in printed paper.
+Action:
+[00:00.0-00:01.5] He watches someone off-screen leave.
+[00:01.5-00:04.0] Behind him the printer pushes out another sheet. He does not turn around.
+No spoken words. Nobody on screen moves their lips.
+SFX: footsteps wading away through paper, a printer clattering.
+Ambient noise: low hum of cooling fans, an old printer working in short bursts.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17-22 · 6초
 
 참조: 빅터, 골짜기와 창고
 
@@ -3131,12 +4512,14 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 18-05 · 8초
+### 18-05 · 5.25초 · 자리 A
+
+만들 길이: 8초. 그림은 앞의 5.25초만 쓰고, 대사는 7초까지 다음 컷 위에 깐다.
 
 참조: 빅터, 책상
 
 ```text
-Camera: Handheld medium close-up, 85mm lens, low, off-angle, waiting for Victor to raise his head.
+Camera: Handheld medium close-up, 85mm lens, low, off-angle. The camera waits for Victor to raise his head.
 Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits at a plank desk, head bowed, one palm on a face-down page.
 Setting: a plank desk in a dark steel warehouse at night, one oil lamp, an old beige printer, the floor buried thigh-deep in printed paper.
 Action:
@@ -3154,19 +4537,41 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 18-06 · 4초
+### 18-06 · 3초 · 자리 C
+
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 책상, 빅터
+
+겹치는 대사: 18-05의 빅터 [00:00.0-00:01.75] "The speed Zero speaks. The speed I hear."
+
+```text
+Camera: High wide shot from the steel beam, 28mm lens, locked off, the dark edge of an old loudspeaker in the corner of the frame.
+Scene: From high on a steel beam, past the dark rim of an old loudspeaker: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits small and alone at a lamplit desk in a sea of paper far below, head bowed.
+Action:
+[00:00.0-00:01.75] His voice rises from far below. He does not move.
+[00:01.75-00:04.0] Nothing answers yet.
+No spoken words. Nobody on screen moves their lips.
+Ambient noise: low hum of cooling fans.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 18-07 · 3초 · 자리 B
+
+만들 길이: 4초. 앞의 3초만 쓴다.
 
 참조: 책상
 
-따로 녹음: 신시아 [00:00.9-00:02.8] "Four million to one."
+따로 녹음: 신시아 [00:00.65-00:02.55] "Four million to one."
 
 ```text
 Camera: Close-up, 85mm lens, low angle, locked off.
 Scene: An old gray horn loudspeaker bolted under a steel beam in the dark, lit from below by a single oil lamp far away.
 Action:
-[00:00.0-00:00.9] A faint crackle.
-[00:00.9-00:02.8] The voice speaks. Nothing moves.
-[00:02.8-00:04.0] Silence.
+[00:00.0-00:00.65] A faint crackle.
+[00:00.65-00:02.55] The voice speaks. Nothing moves.
+[00:02.55-00:04.0] Silence.
 No spoken words. Nobody on screen moves their lips.
 SFX: faint speaker crackle.
 Ambient noise: almost silent, cooling fans very faint.
@@ -3174,46 +4579,51 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 18-07 · 6초
+### 18-08 · 6.75초 · 자리 A
+
+만들 길이: 8초. 앞의 6.75초만 쓴다.
 
 참조: 빅터, 책상
 
-따로 녹음: 신시아 [00:03.4-00:04.7] "One to one."
+따로 녹음: 신시아 [00:04.15-00:05.45] "One to one."
 
 ```text
-Camera: Handheld close-up, 85mm lens, tilting up with Victor's head, a moment behind it.
+Camera: Handheld medium close-up, 85mm lens, low, off-angle. The camera tilts up with Victor's head, a moment behind it.
 Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits at a desk with his head bowed, lamplight on one side of his face.
 Setting: a plank desk in a dark steel warehouse at night, one oil lamp, an old beige printer, the floor buried thigh-deep in printed paper.
 Action:
-[00:00.0-00:00.8] He raises his head slowly toward the voice above him.
-[00:00.8-00:02.2] He asks, low.
-[00:02.2-00:03.4] Silence. A crackle.
-[00:03.4-00:04.7] He listens to the answer.
-[00:04.7-00:06.0] His lips part.
+[00:00.0-00:01.55] He raises his head slowly toward the voice above him.
+[00:01.55-00:02.95] He asks, low.
+[00:02.95-00:04.15] Silence. A crackle.
+[00:04.15-00:05.45] He listens to the answer.
+[00:05.45-00:08.0] His lips part. He does not move for a long moment.
 Dialogue:
-[00:00.8-00:02.2] VICTOR (low): "And if we connect?"
+[00:01.55-00:02.95] VICTOR (low): "And if we connect?"
 SFX: faint speaker crackle.
 Ambient noise: almost silent, cooling fans very faint.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 18-08 · 8초
+### 18-09 · 4.5초 · 자리 B
 
-참조: 책상, 빅터
+만들 길이: 8초. 그림은 앞의 4.5초만 쓰고, 대사는 6.7초까지 다음 컷 위에 깐다.
+
+참조: 책상
 
 따로 녹음: 신시아 [00:01.0-00:02.2] "One warning."
 
 따로 녹음: 신시아 [00:03.0-00:06.7] "After connection, cannot tell where you end."
 
 ```text
-Camera: High wide shot from the steel beam, 28mm lens, locked off, the dark edge of an old loudspeaker in the corner of the frame.
-Scene: From high on a steel beam, past the dark rim of an old loudspeaker: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits small and alone at a lamplit desk in a sea of paper far below, looking up.
+Camera: Close-up, 85mm lens, low angle, locked off.
+Scene: An old gray horn loudspeaker bolted under a steel beam in the dark, lit from below by a single oil lamp far away.
 Action:
 [00:00.0-00:01.0] A crackle.
 [00:01.0-00:02.2] The voice speaks.
-[00:03.0-00:06.7] It speaks again. He does not move.
-[00:06.7-00:08.0] Far below, he goes on looking up.
+[00:02.2-00:03.0] Silence.
+[00:03.0-00:06.7] It speaks again. Nothing moves.
+[00:06.7-00:08.0] Silence.
 No spoken words. Nobody on screen moves their lips.
 SFX: faint speaker crackle.
 Ambient noise: almost silent, cooling fans very faint.
@@ -3221,14 +4631,37 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 18-09 · 6초
+### 18-10 · 3.5초 · 자리 C
+
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 책상, 빅터
+
+겹치는 대사: 18-09의 신시아 [00:00.0-00:02.2] "After connection, cannot tell where you end."
+
+```text
+Camera: High wide shot from the steel beam, 28mm lens, locked off, the dark edge of an old loudspeaker in the corner of the frame.
+Scene: From high on a steel beam, past the dark rim of an old loudspeaker: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits small and alone at a lamplit desk in a sea of paper far below, looking up.
+Action:
+[00:00.0-00:02.2] A flat voice fills the empty hall. He does not move.
+[00:02.2-00:04.0] Far below, he goes on looking up.
+No spoken words. Nobody on screen moves their lips.
+SFX: the voice echoing in an empty steel hall.
+Ambient noise: almost silent, cooling fans very faint.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 18-11 · 5.75초 · 자리 A
+
+만들 길이: 6초. 앞의 5.75초만 쓴다.
 
 참조: 빅터, 책상
 
 따로 녹음: 신시아 [00:03.1-00:04.5] "Neither can I."
 
 ```text
-Camera: Handheld close-up, 85mm lens, off-angle, leaning in a little as Victor does.
+Camera: Handheld medium close-up, 85mm lens, low, off-angle. The camera leans in a little as Victor does.
 Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits in lamplight, frowning up at something above him.
 Setting: a plank desk in a dark steel warehouse at night, one oil lamp, an old beige printer, the floor buried thigh-deep in printed paper.
 Action:
@@ -3245,22 +4678,23 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 18-10 · 8초
+### 18-12 · 8초
 
 참조: 빅터
 
-따로 녹음: 신시아 [00:00.8-00:02.2] "Can tell now."
+따로 녹음: 신시아 [00:01.05-00:02.45] "Can tell now."
 
-따로 녹음: 신시아 [00:03.2-00:05.8] "The one speaking now is you."
+따로 녹음: 신시아 [00:03.45-00:06.05] "The one speaking now is you."
 
 ```text
 Camera: Handheld extreme close-up on Victor's left eye, 100mm lens, barely moving.
 Scene: The unscarred skin around the left eye of VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat), wet with lamplight.
 Action:
-[00:00.0-00:00.8] He listens.
-[00:00.8-00:02.2] The voice speaks. The eye does not blink.
-[00:03.2-00:05.8] The voice speaks again. The pupil widens a little.
-[00:05.8-00:08.0] He closes the eye, and opens it.
+[00:00.0-00:01.05] He listens.
+[00:01.05-00:02.45] The voice speaks. The eye does not blink.
+[00:02.45-00:03.45] Silence.
+[00:03.45-00:06.05] The voice speaks again. The pupil widens a little.
+[00:06.05-00:08.0] He closes the eye, and opens it.
 No spoken words. Nobody on screen moves their lips.
 SFX: faint speaker crackle.
 Ambient noise: almost silent, cooling fans very faint.
@@ -3268,22 +4702,44 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 18-11 · 8초
+### 18-13 · 4.5초 · 자리 B
+
+만들 길이: 6초. 앞의 4.5초만 쓴다.
 
 참조: 책상
 
-따로 녹음: 신시아 [00:00.8-00:03.6] "After connection, can still say stop."
-
-따로 녹음: 신시아 [00:04.6-00:06.7] "Will not know to whom."
+따로 녹음: 신시아 [00:01.05-00:03.85] "After connection, can still say stop."
 
 ```text
-Camera: Close-up on the loudspeaker, 85mm lens, very slow, steady push-in into the dark cone.
+Camera: Close-up, 85mm lens, low angle, a very slow, steady push-in into the dark cone.
 Scene: The frost-rimmed cone of an old gray horn loudspeaker, lit by a weak lamp from below.
 Action:
-[00:00.0-00:00.8] The camera creeps toward its black center.
-[00:00.8-00:03.6] The voice speaks.
-[00:04.6-00:06.7] It speaks once more.
-[00:06.7-00:08.0] A click. Silence.
+[00:00.0-00:01.05] The camera creeps toward its black center.
+[00:01.05-00:03.85] The voice speaks.
+[00:03.85-00:06.0] The frost glitters in the lamplight.
+No spoken words. Nobody on screen moves their lips.
+SFX: faint speaker crackle.
+Ambient noise: almost silent, cooling fans very faint.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 18-14 · 3.75초 · 자리 A
+
+만들 길이: 4초. 앞의 3.75초만 쓴다.
+
+참조: 빅터, 책상
+
+따로 녹음: 신시아 [00:00.35-00:02.45] "Will not know to whom."
+
+```text
+Camera: Handheld medium close-up, 85mm lens, low, off-angle. The camera is almost still.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits in lamplight at a plank desk, his eyes on nothing.
+Setting: a plank desk in a dark steel warehouse at night, one oil lamp, an old beige printer, the floor buried thigh-deep in printed paper.
+Action:
+[00:00.35-00:02.45] The voice above him speaks once more. He does not look up at it.
+[00:02.45-00:03.0] A click. Silence.
+[00:03.0-00:04.0] He does not move.
 No spoken words. Nobody on screen moves their lips.
 SFX: speaker crackle, then a click as it goes silent.
 Ambient noise: almost silent, cooling fans very faint.
@@ -3291,7 +4747,7 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 18-12 · 6초
+### 18-15 · 6초
 
 참조: 빅터, 창고 통로(켜짐)
 
@@ -3311,7 +4767,7 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 18-13 · 8초
+### 18-16 · 8초
 
 주의: 외투 속 아이의 얼굴은 나오지 않아야 한다.
 
@@ -3329,7 +4785,7 @@ Style: photorealistic memory fragment, soft faded 16mm film grain, very shallow 
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 18-14 · 6초
+### 18-17 · 6초
 
 참조: 빅터
 
@@ -3474,18 +4930,20 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ## 20씬. 라면 상자 뚜껑
 
-### 20-01 · 8초
+### 20-01 · 3.75초 · 자리 A
+
+만들 길이: 6초. 그림은 앞의 3.75초만 쓰고, 대사는 4.8초까지 다음 컷 위에 깐다.
 
 참조: 빅터, 하다드, 보리스, 소남, 규칙 뚜껑, 난롯가
 
 ```text
-Camera: Handheld medium-wide shot, 35mm lens, from across the table, slowly closing in, as if the camera were a fifth person squeezed in around the lamp.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) writes on the torn-off cardboard lid of a ramen box with a blue pen whose cap is covered in tooth marks. A huge bearded man in sheepskin, a man in a mustard-yellow jacket and a gray-haired woman sit close around the lamp and watch the pen.
+Camera: Handheld medium-wide shot, 35mm lens, from across the table, as if the camera were a fifth person squeezed in around the lamp.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) writes on the torn-off cardboard lid of a ramen box with a blue pen whose cap is covered in tooth marks. A huge bearded man in sheepskin, a man in a mustard-yellow jacket and a gray-haired woman sit around the lamp.
 Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
 Action:
-[00:00.0-00:01.4] The pen scratches out a number.
-[00:01.4-00:04.8] He reads aloud as he writes.
-[00:04.8-00:08.0] The other three lean in to see. The bearded man moves his lips as he reads.
+[00:00.0-00:01.4] The pen scratches out a number. The other three lean in around the lamp to see.
+[00:01.4-00:04.8] Victor reads aloud as he writes.
+[00:04.8-00:06.0] The pen moves down to the next line.
 Dialogue:
 [00:01.4-00:04.8] VICTOR (reading as he writes): "One. If Cynthia says stop, we stop."
 SFX: a pen scratching on cardboard.
@@ -3494,66 +4952,131 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-02 · 6초
+### 20-02 · 3.5초 · 자리 C
 
-참조: 하다드, 난롯가
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 보리스, 소남, 난롯가
+
+겹치는 대사: 20-01의 빅터 [00:00.0-00:01.05] "One. If Cynthia says stop, we stop."
 
 ```text
-Camera: Handheld close-up, 85mm lens, off-angle past the flame of the lamp, blurred on one side of the frame.
-Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sits with folded arms and watches someone off-screen write.
+Camera: Handheld close-up, 85mm lens, past the flame of the lamp, blurred on one side of the frame. The camera goes from Boris's face to Sonam's, a moment late.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) and SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) lean in side by side over a lamplit table, watching someone off-screen write.
 Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
 Action:
-[00:00.0-00:00.8] Haddad follows the pen.
-[00:00.8-00:03.9] Haddad listens.
-[00:03.9-00:04.6] One short nod.
-[00:04.6-00:06.0] Haddad's eyes stay on the pen.
-Dialogue:
-[00:00.8-00:03.9] VICTOR (off-screen, reading as he writes): "Two. We stop first, and argue after."
+[00:00.0-00:02.0] Boris moves his lips without a sound as he reads.
+[00:02.0-00:03.5] Beside him Sonam nods.
+[00:03.5-00:04.0] Both keep their eyes on the pen.
+No spoken words.
 SFX: a pen scratching on cardboard.
 Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-03 · 6초
+### 20-03 · 2.75초 · 자리 B
+
+만들 길이: 6초. 그림은 앞의 2.75초만 쓰고, 대사는 4.65초까지 다음 컷 위에 깐다.
 
 참조: 규칙 뚜껑
 
 ```text
-Camera: Extreme close-up on the pen tip, 100mm macro lens, locked off.
+Camera: Extreme close-up, 100mm macro lens, from just above the cardboard lid, locked off.
+Scene: The tip of a blue pen in a scarred hand on brown cardboard, starting a second short handwritten line under the first.
+Action:
+[00:00.0-00:01.55] It writes a number and a full stop.
+[00:01.55-00:04.65] It writes on while a low voice reads the words aloud.
+[00:04.65-00:06.0] It lifts at the end of the line.
+Dialogue:
+[00:01.55-00:04.65] VICTOR (off-screen, a low, dry male voice, reading as he writes): "Two. We stop first, and argue after."
+SFX: pen on cardboard.
+Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 20-04 · 4초 · 자리 C
+
+참조: 하다드, 난롯가
+
+겹치는 대사: 20-03의 빅터 [00:00.0-00:01.9] "Two. We stop first, and argue after."
+
+```text
+Camera: Handheld close-up, 85mm lens, past the flame of the lamp, blurred on one side of the frame.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sits with folded arms and watches someone off-screen write.
+Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
+Action:
+[00:00.0-00:01.9] Haddad follows the pen and listens.
+[00:01.9-00:02.6] One short nod.
+[00:02.6-00:04.0] Haddad's eyes stay on the pen.
+No spoken words. Nobody on screen moves their lips.
+SFX: a pen scratching on cardboard.
+Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 20-05 · 4초 · 자리 B
+
+참조: 규칙 뚜껑
+
+```text
+Camera: Extreme close-up, 100mm macro lens, from just above the cardboard lid, locked off.
 Scene: The tip of a blue pen in a scarred hand on brown cardboard, at the end of a short handwritten line. Two finished lines above it; an empty line below.
 Action:
-[00:00.0-00:02.8] It writes the last word.
+[00:00.0-00:00.8] The pen moves steadily along the line.
+[00:00.8-00:02.8] It writes the last words while a low voice reads them aloud.
 [00:02.8-00:03.2] It sets down a firm full stop.
-[00:03.2-00:04.4] It moves to the beginning of the empty line below.
-[00:04.4-00:06.0] It waits there.
+[00:03.2-00:04.0] It moves to the beginning of the empty line below.
 Dialogue:
-[00:00.8-00:02.8] VICTOR (off-screen, reading as he writes): "Three. No exceptions."
+[00:00.8-00:02.8] VICTOR (off-screen, a low, dry male voice, reading as he writes): "Three. No exceptions."
 SFX: pen on cardboard, one firm tap.
 Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-04 · 6초
+### 20-06 · 4.5초 · 자리 D
 
-참조: 빅터, 규칙 뚜껑
+만들 길이: 6초. 앞의 4.5초만 쓴다.
+
+참조: 빅터, 난롯가
 
 ```text
-Camera: Close-up on Victor's face, 85mm lens, steady, then a slow tilt and rack focus down to the pen.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits at a low table by lamplight. He has stopped writing. The tip of his blue pen rests on the empty fourth line of a cardboard lid.
+Camera: Close-up, 85mm lens, steady, from across the lamp.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits at a low table by lamplight, looking down. He has stopped writing.
 Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
 Action:
-[00:00.0-00:02.5] He knows what comes next. He does not write it.
-[00:02.5-00:03.8] The shot goes down to the pen.
-[00:03.8-00:06.0] A small dot of ink slowly spreads around the tip.
+[00:00.0-00:02.5] The pen in his hand does not move. His eyes stay on the cardboard.
+[00:02.5-00:06.0] He knows what comes next. He does not write it.
 No spoken words.
 Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-05 · 6초
+### 20-07 · 3.5초 · 자리 C
+
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 보리스, 소남, 하다드, 난롯가
+
+```text
+Camera: Handheld close-up, 85mm lens, past the flame of the lamp, blurred on one side of the frame. The camera goes from face to face, a moment late each time.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat), SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) and HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sit close together at a lamplit table, looking down at something off-screen.
+Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
+Action:
+[00:00.0-00:01.2] Three pairs of eyes rest on a pen that has stopped.
+[00:01.2-00:03.5] One after another they look up at the writer's face, off-screen.
+[00:03.5-00:04.0] Nobody asks.
+No spoken words.
+Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 20-08 · 6초
 
 따로 녹음: 벤 [00:01.2-00:04.4] "Four. If it's just the bulb, everybody laughs."
 
@@ -3571,12 +5094,12 @@ Style: photorealistic memory fragment, soft faded 16mm film grain, very shallow 
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-06 · 4초
+### 20-09 · 4초 · 자리 B
 
 참조: 규칙 뚜껑
 
 ```text
-Camera: Extreme close-up, 100mm macro lens, locked off.
+Camera: Extreme close-up, 100mm macro lens, from just above the cardboard lid, locked off.
 Scene: The tip of a blue pen rests on an empty line of brown cardboard.
 Action:
 [00:00.0-00:01.0] It does not move.
@@ -3589,7 +5112,7 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-07 · 8초
+### 20-10 · 8초
 
 참조: 규칙 뚜껑, 난롯가
 
@@ -3607,28 +5130,51 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-08 · 8초
+### 20-11 · 3.5초
+
+만들 길이: 4초. 앞의 3.5초만 쓴다.
 
 참조: 소남, 규칙 뚜껑, 난롯가
 
 ```text
-Camera: Handheld medium close-up, 50mm lens, tilting from the thumbprint up to Sonam's grin a moment late.
-Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket), his hands black with turbine grease, sits at a low table and signs a cardboard lid.
+Camera: Handheld close shot, 50mm lens, following the signing hand.
+Scene: The right hand of SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket), black with turbine grease, holds a blue pen over a cardboard lid with three handwritten lines and three signatures.
 Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
 Action:
-[00:00.0-00:02.2] He signs, the tip of his tongue between his teeth.
-[00:02.2-00:03.4] He lifts his hand and finds a perfect black thumbprint beside his name. He clicks his tongue.
-[00:04.0-00:06.3] He looks up at the others with an apologetic grin and speaks.
-[00:06.3-00:08.0] Nobody answers. The grin stays a moment too long.
-Dialogue:
-[00:04.0-00:06.3] SONAM (sheepish): "Oops. Thumbprint and all."
-SFX: a pen scribbling, a click of the tongue.
+[00:00.0-00:02.4] He signs.
+[00:02.4-00:03.5] He lifts his hand. Beside his name there is a perfect black thumbprint.
+[00:03.5-00:04.0] He lays the pen down.
+No spoken words.
+SFX: a pen scribbling.
 Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-09 · 4초
+### 20-12 · 4.5초 · 자리 C
+
+만들 길이: 6초. 앞의 4.5초만 쓴다.
+
+참조: 소남, 난롯가
+
+```text
+Camera: Handheld close-up, 85mm lens, past the flame of the lamp, blurred on one side of the frame. The camera finds Sonam's face a beat late.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits at a lamplit table, looking at his own black thumb.
+Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
+Action:
+[00:00.0-00:00.5] He clicks his tongue.
+[00:00.5-00:02.8] He looks up at the others with an apologetic grin and speaks.
+[00:02.8-00:04.5] Nobody answers. The grin stays a moment too long.
+[00:04.5-00:06.0] He looks from one face to another.
+Dialogue:
+[00:00.5-00:02.8] SONAM (sheepish): "Oops. Thumbprint and all."
+SFX: a click of the tongue.
+Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 20-13 · 4초
 
 따로 녹음: 벤 [00:00.6-00:03.3] "Thumbprint and all. That makes it law."
 
@@ -3646,29 +5192,48 @@ Style: photorealistic memory fragment, soft faded 16mm film grain, very shallow 
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-10 · 8초
+### 20-14 · 3.25초 · 자리 D
+
+만들 길이: 4초. 앞의 3.25초만 쓴다.
+
+참조: 빅터, 규칙 뚜껑, 난롯가
+
+```text
+Camera: Close-up, 85mm lens, steady, from across the lamp.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits at a low table by lamplight, staring down at a black thumbprint on a torn-off cardboard lid.
+Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
+Action:
+[00:00.0-00:04.0] He is the only one not smiling. He does not take his eyes off the thumbprint.
+No spoken words.
+Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 20-15 · 4.75초 · 자리 A
+
+만들 길이: 6초. 앞의 4.75초만 쓴다.
 
 참조: 빅터, 규칙 뚜껑, 난롯가, 보리스, 소남, 하다드
 
 ```text
-Camera: Handheld medium-wide shot, 35mm lens, across the table. When Victor stands up the camera stays on his empty stool a moment, then looks for him.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits at a low table with HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest), BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) and SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket), staring without moving at a black thumbprint on a torn-off cardboard lid.
+Camera: Handheld medium-wide shot, 35mm lens, from across the table, as if the camera were a fifth person squeezed in around the lamp. When Victor stands up the camera stays on his empty stool a moment, then looks for him.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, cropped dark hair, long dark-green felted-wool overcoat) sits at a low table, a blue pen in his hand. Around the lamp with him sit HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest), BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) and SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket).
 Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
 Action:
-[00:00.0-00:02.4] He looks at the thumbprint.
-[00:02.4-00:03.4] He lays the blue pen down very gently.
-[00:03.4-00:05.2] He speaks, carefully steady.
-[00:05.2-00:06.2] He stands up and turns away from the lamp.
-[00:06.2-00:08.0] The other three watch him go and ask nothing.
+[00:00.0-00:00.35] He lays the pen down very gently.
+[00:00.35-00:02.15] He speaks, carefully steady.
+[00:02.15-00:03.2] He stands up and turns away from the lamp.
+[00:03.2-00:06.0] The other three watch him go and ask nothing.
 Dialogue:
-[00:03.4-00:05.2] VICTOR (carefully steady): "I need some air."
+[00:00.35-00:02.15] VICTOR (carefully steady): "I need some air."
 SFX: a stool scraping on boards.
 Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-11 · 8초
+### 20-16 · 8초
 
 참조: 빅터, 골짜기와 창고
 
@@ -3684,7 +5249,7 @@ Style: photorealistic cinematic drama, moonlight on snow, deep blue-black shadow
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-12 · 6초
+### 20-17 · 6초
 
 참조: 소남, 책상, 전구와 종, 규칙 뚜껑
 
@@ -3705,7 +5270,7 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 20-13 · 6초
+### 20-18 · 6초
 
 참조: 빅터, 책상, 전구와 종, 규칙 뚜껑
 
@@ -3805,7 +5370,7 @@ Action:
 [00:05.4-00:06.4] He answers. He does not hide from it.
 [00:06.4-00:08.0] His eyes are clear.
 Dialogue:
-[00:00.8-00:02.0] HADDAD (off-screen, routine, matter-of-fact): "Are you afraid?"
+[00:00.8-00:02.0] HADDAD (off-screen, a husky, smoke-worn woman's voice, routine, matter-of-fact): "Are you afraid?"
 [00:05.4-00:06.4] VICTOR (simple, true): "Yes."
 SFX: one slow breath.
 Ambient noise: quiet stone room, wind at the window.
@@ -3937,33 +5502,58 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ## 22씬. 종
 
-### 22-01 · 8초
+### 22-01 · 4.75초
 
-참조: 소남, 보리스, 골짜기와 창고
+만들 길이: 6초. 앞의 4.75초만 쓴다.
+
+참조: 소남, 골짜기와 창고
 
 화면 글자: [00:00.4-00:02.0] "MARCH"
 
 ```text
-Camera: Handheld medium-wide shot, 35mm lens, from the snow in front of the door. The camera is still looking at the knee when Boris roars, and turns to him late.
-Scene: Blue dusk, deep snow. SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands in front of the open door of a steel warehouse with the snow exactly up to his kneecaps. BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stands in the lit doorway behind him.
+Camera: Handheld medium-wide shot, 35mm lens, from the snow in front of the door, starting at knee height.
+Scene: Blue dusk, deep snow. SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) stands in front of the open door of a steel warehouse with the snow exactly up to his kneecaps.
 Action:
-[00:00.0-00:02.0] Sonam wades one step and stops.
+[00:00.0-00:02.0] He wades one step and stops.
 [00:02.0-00:02.6] He puts his flat hand level with his own knee, exactly where the snow ends.
 [00:02.6-00:04.4] He shouts in triumph.
-[00:05.2-00:06.4] Boris throws both arms into the air and roars.
-[00:06.4-00:08.0] The roar echoes down the valley.
+[00:04.4-00:06.0] He looks back at the door, beaming.
 Dialogue:
 [00:02.6-00:04.4] SONAM (triumphant): "Look! Up to here!"
-[00:05.2-00:06.4] BORIS (overjoyed): "Finally!"
-SFX: boots in deep snow, a roar of joy echoing down the valley.
+SFX: boots in deep snow.
 Ambient noise: steady high-altitude wind, nothing else.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 22-02 · 8초
+### 22-02 · 3.25초
+
+만들 길이: 4초. 앞의 3.25초만 쓴다.
+
+참조: 보리스, 골짜기와 창고
+
+```text
+Camera: Handheld medium shot, 50mm lens, whipping round to the doorway only after the roar has started.
+Scene: Blue dusk. BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stands in the lit doorway of a steel warehouse, deep snow in front of him.
+Action:
+[00:00.0-00:00.35] The camera is still on the snow.
+[00:00.35-00:01.55] Boris throws both arms into the air and roars.
+[00:01.55-00:04.0] The roar echoes down the valley. His arms stay up.
+Dialogue:
+[00:00.35-00:01.55] BORIS (overjoyed): "Finally!"
+SFX: a roar of joy echoing down the valley.
+Ambient noise: steady high-altitude wind, nothing else.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 22-03 · 3.5초
+
+만들 길이: 6초. 앞의 3.5초만 쓴다.
 
 참조: 소남, 보리스, 하다드, 빅터(붕대), 난롯가
+
+겹치는 대사: 22-04의 소남 [00:01.6-00:03.5] "So. Twenty years he's been searching that load."
 
 ```text
 Camera: Handheld wide shot, 28mm lens, slowly closing in from the window side; through the open plank door behind them a big unlit lamp hangs in the dark.
@@ -3972,7 +5562,7 @@ Setting: the lived-in corner of a steel warehouse on a winter evening, an iron w
 Action:
 [00:00.0-00:01.6] Sonam rubs his hands. A log settles in the stove.
 [00:01.6-00:05.0] He picks up his tale.
-[00:05.0-00:08.0] Boris leans in. Victor has not taken his eyes off Sonam.
+[00:05.0-00:06.0] Boris leans in. Victor has not taken his eyes off Sonam.
 Dialogue:
 [00:01.6-00:05.0] SONAM (picking up the tale): "So. Twenty years he's been searching that load."
 SFX: a log settling in the stove.
@@ -3981,35 +5571,96 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 22-03 · 6초
+### 22-04 · 3초 · 자리 A
 
-참조: 보리스, 소남, 난롯가
+만들 길이: 6초. 그림은 2.2초부터 5.2초까지 쓰고, 그 앞의 대사는 앞 컷 위에 깐다.
+
+참조: 소남, 난롯가, 보리스
 
 ```text
-Camera: Handheld medium two-shot, 50mm lens, across the stove, the stovepipe blurred between the two men. The camera swings to Sonam half a beat late.
-Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) and SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sit on crates around an iron stove in firelight.
+Camera: Handheld medium shot, 85mm lens, past the sheepskin shoulder of a huge man blurred on the right.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor by the stove, firelight on his face. A huge man in sheepskin sits in the near foreground with his back to the camera.
 Setting: the lived-in corner of a steel warehouse on a winter evening, an iron wood stove, a low wooden table, an oil lantern, bunks with heavy blankets.
 Action:
-[00:00.0-00:00.9] Boris leans so far over the stove that his beard is nearly in it.
-[00:00.9-00:02.3] He cries out, in agony.
-[00:02.3-00:03.4] Sonam opens his empty hands with deep sympathy.
-[00:03.4-00:04.7] He answers, sorry for everyone.
-[00:04.7-00:06.0] Boris sinks back.
+[00:00.0-00:00.3] He looks around at his listeners.
+[00:00.3-00:03.7] He picks up his tale.
+[00:03.7-00:06.0] He rubs his hands and lets them wait.
 Dialogue:
-[00:00.9-00:02.3] BORIS (in agony): "Twenty years!"
-[00:03.4-00:04.7] SONAM (sorry for everyone): "Only hay."
+[00:00.3-00:03.7] SONAM (picking up the tale): "So. Twenty years he's been searching that load."
 Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
 Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 22-04 · 4초
+### 22-05 · 2.75초 · 자리 B
+
+만들 길이: 4초. 앞의 2.75초만 쓴다.
+
+참조: 보리스, 난롯가
+
+```text
+Camera: Handheld close-up, 100mm lens, low, over the top of a white hard hat blurred along the bottom edge.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) sits on a crate in the firelight, leaning so far forward that his beard is nearly in the stove.
+Setting: the lived-in corner of a steel warehouse on a winter evening, an iron wood stove, a low wooden table, an oil lantern, bunks with heavy blankets.
+Action:
+[00:00.0-00:00.4] He leans in even further.
+[00:00.4-00:01.8] He cries out, in agony.
+[00:01.8-00:04.0] He waits, his mouth open.
+Dialogue:
+[00:00.4-00:01.8] BORIS (in agony): "Twenty years!"
+Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 22-06 · 2.5초 · 자리 A
+
+만들 길이: 4초. 앞의 2.5초만 쓴다.
+
+참조: 소남, 난롯가, 보리스
+
+```text
+Camera: Handheld medium shot, 85mm lens, past the sheepskin shoulder of a huge man blurred on the right.
+Scene: SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) sits cross-legged on the floor by the stove, firelight on his face. A huge man in sheepskin sits in the near foreground with his back to the camera.
+Setting: the lived-in corner of a steel warehouse on a winter evening, an iron wood stove, a low wooden table, an oil lantern, bunks with heavy blankets.
+Action:
+[00:00.0-00:00.45] He opens his empty hands with deep sympathy.
+[00:00.45-00:01.75] He answers, sorry for everyone.
+[00:01.75-00:04.0] He leaves the empty hands in the air.
+Dialogue:
+[00:00.45-00:01.75] SONAM (sorry for everyone): "Only hay."
+Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 22-07 · 2.25초
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 하다드, 난롯가
+
+```text
+Camera: Handheld close-up, 100mm lens, past the black stovepipe blurred at the edge of the frame.
+Scene: HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sits in the firelight, a cigarette between the lips.
+Setting: the lived-in corner of a steel warehouse on a winter evening, an iron wood stove, a low wooden table, an oil lantern, bunks with heavy blankets.
+Action:
+[00:00.0-00:01.2] Haddad is trying not to laugh.
+[00:01.2-00:02.25] Haddad turns away and studies the wall.
+[00:02.25-00:04.0] Smoke comes out in short puffs.
+No spoken words.
+Ambient noise: wood stove crackling, low hum of cooling fans beyond the wall.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 22-08 · 4초 · 자리 D
 
 참조: 빅터(붕대), 난롯가
 
 ```text
-Camera: Handheld close-up, 85mm lens, off-angle past the dark stovepipe blurred at the edge of the frame, almost still.
-Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, shaved head with a clean white gauze dressing around brow and temples, long dark-green felted-wool overcoat) sits in full firelight, elbows on his knees, openly listening.
+Camera: Handheld shot, 100mm lens, through the gap between two blurred men by the stove. The camera is almost still.
+Scene: VICTOR (gaunt man, 32, pale healed burn scars over most of his face, shaved head with a clean white gauze dressing around brow and temples, long dark-green felted-wool overcoat) sits in full firelight, elbows on his knees, openly listening. Two men by the stove, one in sheepskin and one in a mustard-yellow jacket, blur both sides of the frame.
 Setting: the lived-in corner of a steel warehouse on a winter evening, an iron wood stove, a low wooden table, an oil lantern, bunks with heavy blankets.
 Action:
 [00:00.0-00:01.8] He listens.
@@ -4020,7 +5671,7 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 22-05 · 8초
+### 22-09 · 8초
 
 참조: 소남, 난롯가
 
@@ -4043,7 +5694,7 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 22-06 · 6초
+### 22-10 · 6초
 
 참조: 전구와 종
 
@@ -4062,7 +5713,7 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 22-07 · 6초
+### 22-11 · 6초
 
 참조: 빅터(붕대), 소남, 보리스, 하다드, 난롯가
 
@@ -4081,7 +5732,7 @@ Style: photorealistic cinematic drama, warm firelight giving way to deep signal-
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 22-08 · 6초
+### 22-12 · 6초
 
 참조: 빅터(붕대), 책상
 
@@ -4100,7 +5751,7 @@ Style: photorealistic cinematic drama, lit only by a deep signal-red lamp, heavy
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 22-09 · 8초
+### 22-13 · 8초
 
 참조: 빅터(붕대), 책상
 
@@ -4118,7 +5769,7 @@ Style: photorealistic cinematic drama, lit only by a deep signal-red lamp, heavy
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 22-10 · 6초
+### 22-14 · 6초
 
 참조: 빅터(붕대)
 
@@ -4136,6 +5787,6 @@ Style: photorealistic cinematic drama, lit only by a deep signal-red lamp, heavy
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
-### 22-11 · 4초
+### 22-15 · 4초
 
 검은 화면이다. 영상을 만들지 않고 편집에서 소리만 깐다.
