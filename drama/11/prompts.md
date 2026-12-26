@@ -4432,6 +4432,237 @@ Style: photorealistic cinematic drama, natural light, shallow depth of field, sl
 No music, no narration, no subtitles, no captions, no titles.
 ```
 
+## 17A씬. 노새
+
+### 17A-01 · 4초
+
+참조: 마을, 보리스, 소남
+
+```text
+Camera: Extreme wide shot, 28mm lens, locked off, from across the river.
+Scene: Gray winter afternoon. A wide gap of frozen mud, boulders and broken timber lies along the bank of a low, clear river. Higher up the snowy slope, small stone houses stand untouched. In the middle of the mud, very small, BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) and SONAM (wiry Himalayan man, 37, white hard hat covered in cartoon stickers with one clean bare patch where a sticker is missing, mustard-yellow padded jacket smeared with dried mud) stand on a long flat steel door and chop at the ground with iron bars. A yak with broken rafters tied to its back waits beside them.
+Action:
+[00:00.0-00:04.0] The two bars rise and fall in turn. Neither man speaks. The yak does not move.
+No spoken words.
+SFX: iron bars striking frozen ground, small and far away.
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17A-02 · 4초
+
+참조: 마을, 보리스, 소남
+
+```text
+Camera: Close shot at ground level, 50mm lens, locked off.
+Scene: A new cast-iron wood stove is stuck upside down in frozen mud, its four legs in the air. Two men, one in shaggy sheepskin and one in a mustard-yellow jacket, stand over it on a long flat steel door and lean on iron bars wedged under its rim. Their faces are out of the frame.
+Setting: the frozen mud bank of a low, clear mountain river on a gray winter afternoon, boulders and broken timber, small stone houses on the snowy slope above.
+Action:
+[00:00.0-00:01.2] They put their weight on the bars.
+[00:01.2-00:01.8] The ice cracks. The stove tears loose.
+[00:01.8-00:03.2] They heave it over and set it down on its four legs.
+[00:03.2-00:04.0] Its small iron door swings open by itself and rattles.
+No spoken words.
+SFX: ice cracking, two men grunting with effort, a stove door rattling.
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17A-03 · 4초
+
+참조: 소남, 마을
+
+```text
+Camera: Extreme close-up, 100mm macro lens, locked off.
+Scene: The edge of a hole in dark frozen mud. A plain silver bracelet, half buried, is frozen into it.
+Action:
+[00:00.0-00:01.2] Oil-stained fingers break the bracelet loose from the ice.
+[00:01.2-00:02.8] A thumb rubs the mud off the silver.
+[00:02.8-00:04.0] The thumb stops. The hand does not move again.
+No spoken words.
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17A-04 · 5.5초 · 자리 B
+
+만들 길이: 8초. 그림은 앞의 5.5초만 쓰고, 대사는 6초까지 다음 컷 위에 깐다.
+
+참조: 보리스, 마을
+
+```text
+Camera: Close-up, 85mm lens, over the top of an upright iron stove blurred along the bottom edge of the frame, locked off.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stands on the far side of a muddy iron stove, breathing hard, an iron bar in one hand, looking down at a man who crouches off-screen.
+Setting: the frozen mud bank of a low, clear mountain river on a gray winter afternoon, boulders and broken timber, small stone houses on the snowy slope above.
+Action:
+[00:00.0-00:01.2] He sees what the man below him is holding.
+[00:01.2-00:02.0] He opens his mouth, and closes it again.
+[00:02.0-00:02.6] He clears his throat.
+[00:02.6-00:06.0] He speaks to the stove, not to the man, as if it had asked him something.
+[00:06.0-00:08.0] He waits, his eyes still on the stove.
+Dialogue:
+[00:02.6-00:06.0] BORIS (gruff, a little too casual): "Every day, an old man walks a mule across the border."
+SFX: a throat being cleared.
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17A-05 · 4.5초 · 자리 A
+
+만들 길이: 6초. 앞의 4.5초만 쓴다.
+
+참조: 소남, 마을
+
+겹치는 대사: 17A-04의 보리스 [00:00.0-00:00.5] "Every day, an old man walks a mule across the border."
+
+```text
+Camera: Close-up, 85mm lens, from beside the stove, at the eye level of a crouching man, off-angle, locked off.
+Scene: SONAM (wiry Himalayan man, 37, white hard hat covered in cartoon stickers with one clean bare patch where a sticker is missing, mustard-yellow padded jacket smeared with dried mud) crouches in frozen mud beside an iron stove, looking down at a silver bracelet in his palm.
+Setting: the frozen mud bank of a low, clear mountain river on a gray winter afternoon, boulders and broken timber, small stone houses on the snowy slope above.
+Action:
+[00:00.0-00:03.0] He looks only at the bracelet. He does not seem to have heard.
+[00:03.0-00:03.9] He speaks without raising his head.
+[00:03.9-00:06.0] He goes on looking at the bracelet. His face does not change.
+Dialogue:
+[00:03.0-00:03.9] SONAM (flat, barely audible): "Yak."
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17A-06 · 1.75초 · 자리 B
+
+만들 길이: 4초. 앞의 1.75초만 쓴다.
+
+참조: 보리스, 마을
+
+```text
+Camera: Handheld close-up, 85mm lens, over the top of an upright iron stove blurred along the bottom edge of the frame.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stands on the far side of a muddy iron stove, an iron bar in one hand, his eyes on the stove.
+Setting: the frozen mud bank of a low, clear mountain river on a gray winter afternoon, boulders and broken timber, small stone houses on the snowy slope above.
+Action:
+[00:00.0-00:00.4] He turns his eyes to the man who crouches off-screen below him.
+[00:00.4-00:01.4] He insists, very quietly.
+[00:01.4-00:04.0] He waits and does not give way.
+Dialogue:
+[00:00.4-00:01.4] BORIS (very quiet, stubborn): "Mule."
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17A-07 · 2.25초 · 자리 A
+
+만들 길이: 4초. 앞의 2.25초만 쓴다.
+
+참조: 소남, 마을
+
+```text
+Camera: Handheld close-up, 85mm lens, from beside the stove, at the eye level of a crouching man, off-angle.
+Scene: SONAM (wiry Himalayan man, 37, white hard hat covered in cartoon stickers with one clean bare patch where a sticker is missing, mustard-yellow padded jacket smeared with dried mud) crouches in frozen mud beside an iron stove, a silver bracelet in his palm, his head bowed.
+Setting: the frozen mud bank of a low, clear mountain river on a gray winter afternoon, boulders and broken timber, small stone houses on the snowy slope above.
+Action:
+[00:00.0-00:00.55] He raises his head and looks up at the man above him, off-screen.
+[00:00.55-00:01.55] He corrects him again.
+[00:01.55-00:04.0] He holds the man's eyes. He does not smile.
+Dialogue:
+[00:00.55-00:01.55] SONAM (quiet, a little firmer): "Yak."
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17A-08 · 2.5초
+
+만들 길이: 4초. 앞의 2.5초만 쓴다.
+
+참조: 마을
+
+```text
+Camera: Close-up, 85mm lens, square-on, locked off, deadpan.
+Scene: Gray winter light. The broad shaggy face of a black-brown yak, a wisp of dry grass hanging from its mouth, the ends of broken rafters showing above its back.
+Setting: the frozen mud bank of a low, clear mountain river on a gray winter afternoon, boulders and broken timber, small stone houses on the snowy slope above.
+Action:
+[00:00.0-00:00.6] It chews.
+[00:00.6-00:01.0] It stops chewing.
+[00:01.0-00:01.7] Its eyes move slowly to the left.
+[00:01.7-00:04.0] Its eyes move slowly to the right.
+No spoken words.
+SFX: chewing that stops.
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17A-09 · 3.5초
+
+만들 길이: 4초. 앞의 3.5초만 쓴다.
+
+참조: 보리스, 소남, 마을
+
+```text
+Camera: Handheld two-shot, 50mm lens, across the iron stove. When Sonam stands up, the camera rises after him a little late.
+Scene: An iron stove stands upright in frozen mud. On one side of it stands BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat). On the other side SONAM (wiry Himalayan man, 37, white hard hat covered in cartoon stickers with one clean bare patch where a sticker is missing, mustard-yellow padded jacket smeared with dried mud) crouches with a silver bracelet in his hand.
+Setting: the frozen mud bank of a low, clear mountain river on a gray winter afternoon, boulders and broken timber, small stone houses on the snowy slope above.
+Action:
+[00:00.0-00:01.0] Boris gives one short nod, as if the matter were settled, and lifts his iron bar again.
+[00:01.0-00:02.0] Sonam puts the bracelet into his jacket pocket.
+[00:02.0-00:02.8] Sonam stands up.
+[00:02.8-00:04.0] Sonam lets out one long breath. He does not smile.
+No spoken words.
+SFX: one long breath out.
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17A-10 · 3초 · 자리 A
+
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 소남, 마을
+
+```text
+Camera: Handheld close-up, 85mm lens, from beside the stove, at the eye level of a crouching man, off-angle. The camera stays on Sonam's face and does not follow his eyes.
+Scene: SONAM (wiry Himalayan man, 37, white hard hat covered in cartoon stickers with one clean bare patch where a sticker is missing, mustard-yellow padded jacket smeared with dried mud) bends down beside an iron stove, one hand on the handle of a shovel.
+Setting: the frozen mud bank of a low, clear mountain river on a gray winter afternoon, boulders and broken timber, small stone houses on the snowy slope above.
+Action:
+[00:00.0-00:00.9] He stops halfway and looks up toward the top of the slope.
+[00:00.9-00:02.3] He asks without turning to the man beside him.
+[00:02.3-00:04.0] He keeps looking up the slope, the shovel still in his hand.
+Dialogue:
+[00:00.9-00:02.3] SONAM (quiet, worried about someone else): "Is he sleeping?"
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
+### 17A-11 · 3초 · 자리 B
+
+만들 길이: 4초. 앞의 3초만 쓴다.
+
+참조: 보리스, 마을
+
+주의: 끝에 들어오는 프린터 소리는 18-01에서 만든 소리를 편집에서 조금 앞당겨 깐다.
+
+```text
+Camera: Handheld close-up, 85mm lens, over the top of an upright iron stove blurred along the bottom edge of the frame, almost still.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) stands on the far side of a muddy iron stove, an iron bar in one hand.
+Setting: the frozen mud bank of a low, clear mountain river on a gray winter afternoon, boulders and broken timber, small stone houses on the snowy slope above.
+Action:
+[00:00.0-00:01.2] He looks up toward the top of the slope, the same way as the man beside him.
+[00:01.2-00:04.0] He does not answer. His breath hangs white in the air.
+No spoken words.
+SFX: a gust of wind.
+Ambient noise: shallow river running over stones, light wind.
+Style: photorealistic cinematic drama, natural light, shallow depth of field, slate-blue and amber palette, fine 35mm film grain, 24 fps.
+No music, no narration, no subtitles, no captions, no titles.
+```
+
 ## 18씬. 사백만 대 일
 
 ### 18-01 · 8초
@@ -4962,7 +5193,7 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ```text
 Camera: Handheld close-up, 85mm lens, past the flame of the lamp, blurred on one side of the frame. The camera goes from Boris's face to Sonam's, a moment late.
-Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) and SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) lean in side by side over a lamplit table, watching someone off-screen write.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat) and SONAM (wiry Himalayan man, 37, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) lean in side by side over a lamplit table, watching someone off-screen write.
 Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
 Action:
 [00:00.0-00:02.0] Boris moves his lips without a sound as he reads.
@@ -5064,7 +5295,7 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ```text
 Camera: Handheld close-up, 85mm lens, past the flame of the lamp, blurred on one side of the frame. The camera goes from face to face, a moment late each time.
-Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat), SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) and HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sit close together at a lamplit table, looking down at something off-screen.
+Scene: BORIS (huge man in his mid-60s, full gray beard, shaggy sheepskin coat), SONAM (wiry Himalayan man, 37, white hard hat covered in cartoon stickers, mustard-yellow padded jacket) and HADDAD (Levantine woman, 56, short iron-gray hair, sharp tired eyes, charcoal cardigan under a quilted vest) sit close together at a lamplit table, looking down at something off-screen.
 Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
 Action:
 [00:00.0-00:01.2] Three pairs of eyes rest on a pen that has stopped.
@@ -5138,7 +5369,7 @@ No music, no narration, no subtitles, no captions, no titles.
 
 ```text
 Camera: Handheld close shot, 50mm lens, following the signing hand.
-Scene: The right hand of SONAM (wiry Himalayan man, 37, quick grin, white hard hat covered in cartoon stickers, mustard-yellow padded jacket), black with turbine grease, holds a blue pen over a cardboard lid with three handwritten lines and three signatures.
+Scene: The right hand of SONAM (wiry Himalayan man, 37, white hard hat covered in cartoon stickers, mustard-yellow padded jacket), black with turbine grease, holds a blue pen over a cardboard lid with three handwritten lines and three signatures.
 Setting: the lived-in corner of a steel warehouse on a winter night, a low wooden table under one oil lamp, an iron wood stove glowing behind.
 Action:
 [00:00.0-00:02.4] He signs.

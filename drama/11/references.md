@@ -46,7 +46,7 @@ Character reference sheet, photorealistic. The same fictional person in three fu
 
 ### 소남
 
-37세. 이 년쯤 뒤인 17장에서 서른아홉 살이다. 안전모의 스티커 가운데 웃는 오리가 하나 있어야 한다(15-02).
+37세. 이 년쯤 뒤인 17장에서 서른아홉 살이다. 안전모의 스티커 가운데 웃는 오리가 하나 있어야 한다(15-02). 15-10에서 떼어 내므로 17A씬부터는 오리 자리가 하얗게 빈 이미지를 따로 만들어 쓴다.
 
 ```text
 Character reference sheet, photorealistic. The same fictional person in three full-body views (front, three-quarter, profile) plus one face close-up, plain gray background, soft even light. A wiry Himalayan man of 37 with a quick grin and laugh lines, sun-darkened skin, oil-stained fingers. White hard hat covered in cartoon animal stickers, one of them a smiling yellow duck. Mustard-yellow padded work jacket, tool belt, worn boots.
@@ -70,7 +70,7 @@ Character reference sheet, photorealistic. The same fictional person in three fu
 
 ### 페마
 
-소남의 어머니. 9-02에 나오고, 13-19에서는 창문에 그림자로만 비친다. 은팔찌는 14-03의 진흙 속에 다시 보인다.
+소남의 어머니. 9-02에 나오고, 13-19에서는 창문에 그림자로만 비친다. 은팔찌는 14-03의 진흙 속에 다시 보이고, 17A-03에서 소남이 찾는다.
 
 ```text
 Character reference sheet, photorealistic. The same fictional person in three full-body views (front, three-quarter, profile) plus one face close-up, plain gray background, soft even light. A small, upright Himalayan woman in her late 60s with long silver braids and an amused, seen-it-all smile. Dark wool dress, striped woven apron, one plain silver bracelet.
@@ -144,7 +144,7 @@ Photorealistic location still, no people, 35mm lens, slate-blue and amber palett
 
 ### 마을
 
-쓰는 곳: 9, 13, 14, 15, 19씬. 강가의 세 채가 14씬부터 없다. 마지막 집 창문의 기도 깃발을 눈에 띄게 둔다.
+쓰는 곳: 9, 13, 14, 15, 17A, 19씬. 강가의 세 채가 14씬부터 없다. 17A씬에서는 진흙이 얼어 있다. 마지막 집 창문의 기도 깃발을 눈에 띄게 둔다.
 
 13씬까지
 
